@@ -141,13 +141,4 @@ Every theme has its own distinct geometry, instrumentation, and both **Analog** 
 
 ---
 
-## Credits & License
 
-Released under the **[MIT License](LICENSE)** (with preserved third-party MIT notices).
-
-- **LiquidIce** — [Coastline Speedometer](https://gta6-mods.fr/en/coastline-speedometer/): Original inspiration and Coastline Land analog dial design (included with permission).
-- **LoronsoDev & SpurgtFuglen** *(MIT License)* — Auto Indicators, Immersive Brake Lights, and Radio Volume Control.
-- **garuspl** — On-Screen GPS Turn Arrows & Overhead Turn Signs (`GpsArrows`).
-- **nilszh** *(MIT License)* — Emergency Make Way.
-- **Nosee** — Flash-to-Pass (`nosee_flash_to_pass`).
-- See [`CREDITS.txt`](CREDITS.txt) and [`LICENSE`](LICENSE) for full acknowledgments and license details.
