@@ -2,7 +2,7 @@
 <img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/1world_dashboard_banner.png" alt="1World-Dashboard Banner" width="100%" />
 </p>
 
-<h1 align="center">1World-Dashboard <code>v1.4.0</code></h1>
+<h1 align="center">1World-Dashboard <code>v1.4.1</code></h1>
 
 <p align="center">
 <strong>Modular Land, Sea &amp; Air Vehicle Dashboard + Native Immersion Suite &amp; Quick Pit-Stop GPS for build <code>1.0.2.1</code> (VISE / ViceHook)</strong>
@@ -104,7 +104,7 @@ Six driving & immersion features running natively on the same script fiber with 
 ## Quick Pit-Stop Secondary GPS Popup
 
 - Press `PageUp` anytime in-game *(or rebind live to any keyboard key or optional 1–2 button controller combo inside **Menu -> System**)* to open the compact **Quick Pit-Stop** popup.
-- Scans your live, story-aware map blips and one-click plots a pink **Secondary Pit-Stop route** (Slot 1, VISE `v0.9.8+`) to the **closest** active **Safehouse**, **Gun Shop / Pawn**, **Clothing Store**, **Gas Station**, **Garage / Auto**, **Barber**, **Tattoo Parlor**, or **Food & Stores** — **without erasing your Primary purple waypoint**.
+- Scans your live, story-aware map blips and one-click plots a yellow **Secondary Pit-Stop route** (Slot 1, VISE `v0.9.8+`) to the **closest** active **Safehouse**, **Gun Shop / Pawn**, **Clothing Store**, **Gas Station**, **Garage / Auto**, **Barber**, **Tattoo Parlor**, or **Food & Stores** — **without erasing your Primary waypoint**.
 - Displays a live `PIT STOP` badge on the Land GPS Nav Bar and automatically hands back to your Primary route on arrival (`< 28m`) or via **Clear Pit-Stop Route**.
 
 ---
