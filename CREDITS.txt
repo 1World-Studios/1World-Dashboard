@@ -1,0 +1,40 @@
+1World-Dashboard v1.4.0 — Credits & Acknowledgments
+===================================================
+
+CORE INSPIRATION & COASTLINE THEME CREDIT
+-----------------------------------------
+LiquidIce — Creator of Coastline Speedometer
+
+1World-Dashboard builds on 1World-SpeedHUD, which was originally inspired by
+LiquidIce's Coastline Speedometer. The "Coastline" theme's Land analog circular
+speedometer dial is a tribute to LiquidIce's original Coastline design (included
+with permission from LiquidIce), expanded with custom Throttle/Brake pedal gauges,
+a custom Digital pill counterpart, and all-new custom Coastline Land secondary
+modules, Sea marine helm instruments, and Air cockpit avionics designed for
+1World-Dashboard. Full credit for the original Coastline speedometer dial design
+goes to LiquidIce.
+
+
+MIT-LICENSED IMMERSION MODULES (SEE THIRD-PARTY-LICENSES.txt)
+-------------------------------------------------------------
+The following optional modules inside the Immersion tab incorporate and adapt
+open-source code licensed under the MIT License (original copyright notices and
+license text are preserved in THIRD-PARTY-LICENSES.txt):
+
+1. Auto Indicators — LoronsoDev (MIT License)
+   GPS-guided automatic turn signals at upcoming junctions, forks, and exits.
+
+2. Immersive Brake Lights — LoronsoDev (MIT License)
+   Realistically holds brake lights illuminated while stopped or idling.
+
+3. Radio Volume Control — LoronsoDev & SpurgtFuglen (MIT License)
+   Smooth in-vehicle radio volume adjustment and 1.0.2.1 media/radio-wheel offsets.
+
+4. Emergency Make Way — nilszh (MIT License)
+   Prompts NPC traffic to pull over and yield for active emergency sirens.
+
+
+MOD PLATFORM & RUNTIME
+----------------------
+- VISE / ViceHook — Plugin host, in-process DX12 overlay, scripted GPS routing,
+  input coordination, and script runtime for build 1.0.2.1.
