@@ -1,0 +1,21 @@
+1World-Dashboard v1.2.0 — Credits & Acknowledgments
+===================================================
+
+CORE INSPIRATION & COASTLINE THEME CREDIT
+-----------------------------------------
+LiquidIce — Creator of Coastline Speedometer
+
+1World-Dashboard builds on 1World-SpeedHUD, which was originally inspired by
+LiquidIce's Coastline Speedometer. The "Coastline" theme's Land analog circular
+speedometer dial is a tribute to LiquidIce's original Coastline design (included
+with permission from LiquidIce), expanded with custom Throttle/Brake pedal gauges,
+a custom Digital pill counterpart, and all-new custom Coastline Land secondary
+modules, Sea marine helm instruments, and Air cockpit avionics designed for
+1World-Dashboard. Full credit for the original Coastline speedometer dial design
+goes to LiquidIce.
+
+
+MOD PLATFORM & COMMUNITY REFERENCES
+-----------------------------------
+- VISE / ViceHook — Plugin host, input coordination, and script runtime
+- RadioVolume (LoronsoDev) — Community reference for 1.0.2.1 radio-wheel state
