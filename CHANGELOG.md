@@ -1,3 +1,10 @@
+### v1.4.2
+- **Fixed Raw Input (`WM_INPUT`) Cleanup Breaking Mouse Camera in TrueKeys & Other Raw Input Mods:** Snapshots existing process-wide Mouse and Keyboard Raw Input registrations via `GetRegisteredRawInputDevices` before opening the Quick Menu, Quick Pit-Stop popup, or Layout Editor, and restores them cleanly back to their original window/owner on close instead of calling process-wide `RIDEV_REMOVE`.
+
+### v1.4.1
+- **Fixed `LB` / `RB` Controller Tab Switching Leaking to Character:** Upgraded menu control isolation to disable all weapon wheel, quick-draw, cover, melee, and combat action controls across both control groups `0` and `2` (`disableRelatedActions = true`) alongside full VISE XInput button suppression while the Quick Menu, Quick Pit-Stop popup, or Layout Editor is open — cycling tabs with `LB` / `RB` will no longer draw weapons, take cover, or attack NPCs.
+- **Distinct Yellow Pit-Stop GPS Color (`COLOR_YELLOW`):** Changed Secondary Quick Pit-Stop routes, their map blips, the Land GPS Nav Bar `PIT STOP` tag, and matching 3D On-Screen GPS Arrows to bright **Yellow** (`COLOR_YELLOW`) so they stand out cleanly from both your default **Cyan** Primary map waypoint and **Pink** story missions.
+
 ### v1.4.0
 - **Native Driving & Immersion QoL Suite (`Immersion` Tab):** Built-in driving & immersion toggles running directly inside `1World-Dashboard` on the same script fiber with zero cross-mod conflicts, individual toggles (all defaulting to **Off**), and contextual `[i]` Info cards:
   - **Auto Indicators** *(LoronsoDev — MIT)*: GPS-guided automatic turn signals sharing our read-only GPS slot reader, with live **Signal Warn Time** tuning in the menu.
@@ -9,7 +16,7 @@
 - **Standalone Quick Pit-Stop Secondary GPS Popup:**
   - Dedicated compact popup (`PageUp` by default) for one-click Secondary Pit-Stop routing without digging through settings menus (main settings menu streamlined to 4 clean tabs: **Profiles**, **Display**, **Immersion**, **System**).
   - Scans the game's live, story-aware map blips so every category automatically routes to the **closest** active location on your current map: **Safehouse**, **Gun Shop / Pawn**, **Clothing Store**, **Gas Station**, **Garage / Auto**, **Barber**, **Tattoo Parlor**, and **Food & Stores** — plus **Clear Pit-Stop Route**.
-  - Uses Secondary GPS Slot 1 (VISE `v0.9.8+`) to plot a pink detour route without erasing your Primary purple waypoint, displays a live `PIT STOP` badge on the Land GPS Nav Bar, and automatically hands back to your Primary route on arrival (`< 28m`).
+  - Uses Secondary GPS Slot 1 (VISE `v0.9.8+`) to plot an independent detour route without erasing your Primary map waypoint, displays a live `PIT STOP` badge on the Land GPS Nav Bar, and automatically hands back to your Primary route on arrival (`< 28m`).
 - **Live In-Menu Keybind & Controller Combo Rebinding + DualSense Menu Support (`System` Tab):**
   - Rebind both the Quick Menu and Quick Pit-Stop keyboard keys directly inside **Menu -> System** — no `.ini` editing required.
   - Bind optional 1- or 2-button controller combos (e.g. `RB + D-RIGHT`, `LB + D-DOWN`) for either menu (`None` by default so there are zero mod conflicts).
