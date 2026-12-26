@@ -95,7 +95,7 @@ Six driving & immersion features running natively on the same script fiber with 
 - **Auto Indicators:** GPS-guided automatic turn signals at upcoming junctions, forks, and exits with live **Signal Warn Time** tuning.
 - **Immersive Brake Lights:** Realistically holds brake lights illuminated while stopped at traffic lights or idling.
 - **Radio Volume Control:** Smoothly adjust in-vehicle radio volume (hold `Q` + `Up`/`Down` on keyboard, hold `D-Pad Left` + `Y`/`B` on controller, or use the live menu slider) with a sleek volume bar positioned directly below the radio wheel.
-- **On-Screen GPS Arrows:** Native glowing 3D race-style road chevrons and overhead turn arrows along your active GPS route.
+- **On-Screen GPS Arrows:** Native glowing 3D race-style road chevrons along your active GPS route.
 - **Emergency Make Way:** Prompts NPC traffic to pull aside cleanly when driving emergency vehicles with active sirens.
 - **Flash-to-Pass:** Tap `D-Pad Down` while driving to double-flash your high beams — cooperative traffic smoothly glides into an open paved right lane without stopping, sports/stubborn drivers and police react with distinct personalities, fast approaches (`> 72 km/h`) trigger passive mirror yields, and roadway pedestrians step clear *(strictly menu-safe so navigating the dashboard menu never flashes headlights)*.
 
