@@ -260,7 +260,7 @@ Six driving & immersion features running natively on the same script fiber with 
 
 ## Roadmap & Upcoming Releases
 
-- **Per-Owned-Vehicle Garage Presets *(Planned)*:** Bespoke per-owned-vehicle dashboard customization that auto-populates owned cars and cleans up sold cars.
+- **Per-Owned-Vehicle Garage Presets *(In-Development)*:** Bespoke per-owned-vehicle dashboard customization that auto-populates owned cars and cleans up sold cars.
 - **`v2.2.0` — Trains & Locomotive Cab Dashboard:** Dedicated rail instrumentation with native train controls.
 - **`v2.3.0` — Theme Expansion Pack:** 5–6 brand-new structurally unique themes across every finalized vehicle domain.
 
