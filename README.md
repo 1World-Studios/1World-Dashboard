@@ -2,7 +2,7 @@
 <img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/1world_dashboard_v2_banner.jpg" alt="1World-Dashboard v2 Banner" width="100%" />
 </p>
 
-<h1 align="center">1World-Dashboard <code>v2.0.0</code></h1>
+<h1 align="center">1World-Dashboard <code>v2.0.1</code></h1>
 
 <p align="center">
 <strong>7 Dedicated Vehicle Dashboards (Land Petrol/EV, Sea, Planes, Helicopters, Motorcycles, Commercial &amp; Emergency) + Native Immersion Suite &amp; Quick Pit-Stop GPS for build <code>1.0.2.1</code> (VISE / ViceHook)</strong>
@@ -134,7 +134,7 @@ Six driving & immersion features running natively on the same script fiber with 
 - **Emergency Make Way (Differentiated Code 2 vs. Code 3):** In **Code 2** (lights only), same-lane NPCs ahead smoothly glide into an open paved lane; in **Code 3** (active siren or momentary burst), traffic performs full multi-lane parting, oncoming yields, and cross-traffic intersection halts.
 - **Auto Indicators:** GPS-guided automatic turn signals at upcoming junctions, forks, and exits with live **Signal Warn Time** tuning.
 - **Immersive Brake Lights:** Realistically holds brake lights illuminated while stopped at traffic lights or idling.
-- **Radio Volume Control:** Smoothly adjust in-vehicle radio volume (hold `Q` + `Up`/`Down` on keyboard, hold `D-Pad Left` + `Y`/`B` on controller, or use the live menu slider) with a sleek volume bar positioned directly below the radio wheel.
+- **Radio Volume Control:** Smoothly adjust in-vehicle radio volume (hold your **Radio Volume Key** [default `Q`, live-rebindable to any key or `None` in **Menu -> Immersion**] + `Up`/`Down` on keyboard, hold `D-Pad Left` + `Y`/`B` on controller, or use the live menu slider) with a sleek volume bar positioned directly below the radio wheel.
 - **On-Screen GPS Arrows:** Native glowing 3D race-style road chevrons along your active GPS route.
 - **Flash-to-Pass:** Tap `D-Pad Down` while driving to double-flash your high beams — cooperative traffic smoothly glides into an open paved right lane without stopping, sports/stubborn drivers and police react with distinct personalities, fast approaches (`> 72 km/h`) trigger passive mirror yields, and roadway pedestrians step clear *(strictly menu-safe so navigating the dashboard menu never flashes headlights)*.
 
