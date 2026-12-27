@@ -2,7 +2,7 @@
 <img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/1world_dashboard_v2_banner.jpg" alt="1World-Dashboard v2 Banner" width="100%" />
 </p>
 
-<h1 align="center">1World-Dashboard <code>v2.0.1</code></h1>
+<h1 align="center">1World-Dashboard <code>v2.0.2</code></h1>
 
 <p align="center">
 <strong>7 Dedicated Vehicle Dashboards (Land Petrol/EV, Sea, Planes, Helicopters, Motorcycles, Commercial &amp; Emergency) + Native Immersion Suite &amp; Quick Pit-Stop GPS for build <code>1.0.2.1</code> (VISE / ViceHook)</strong>
@@ -44,12 +44,12 @@ Prefer a classic, minimal car speedometer? Strip it down in seconds by hiding ex
 ### 1. Land Vehicles — Petrol & Dedicated EV Split (5 Independent Modules)
 
 <p align="center">
-<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/7.png" alt="Land Dashboard Preview 1" width="49%" />
-<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/8.png" alt="Land Dashboard Preview 2" width="49%" />
+<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/Gas-Digital.png" alt="Land Petrol Digital Dashboard" width="49%" />
+<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/Gas-Analog.png" alt="Land Petrol Analog Dashboard" width="49%" />
 </p>
 <p align="center">
-<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/3.png" alt="Land Dashboard Preview 3" width="49%" />
-<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/4.png" alt="Land Dashboard Preview 4" width="49%" />
+<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/EV-Digital.png" alt="Land EV Digital Dashboard" width="49%" />
+<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/EV-Analog.png" alt="Land EV Analog Dashboard" width="49%" />
 </p>
 
 - **Primary Speed Cluster (Petrol & Dedicated EV):**
@@ -63,8 +63,8 @@ Prefer a classic, minimal car speedometer? Strip it down in seconds by hiding ex
 ### 2. Sea Vehicles — Boats & Watercraft (5 Independent Modules)
 
 <p align="center">
-<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/3-5.png" alt="Sea Dashboard Preview 1" width="49%" />
-<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/3-6.png" alt="Sea Dashboard Preview 2" width="49%" />
+<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/Boat-Digital.png" alt="Sea Digital Dashboard" width="49%" />
+<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/Boat-Analog.png" alt="Sea Analog Dashboard" width="49%" />
 </p>
 
 - **Marine Knot Log & Propulsion:** Authentic nautical speed log (`Knots` default, or match Land units), RPM, throttle & trim gauges, and Fuel, Engine, and Hull integrity meters.
@@ -76,8 +76,8 @@ Prefer a classic, minimal car speedometer? Strip it down in seconds by hiding ex
 ### 3. Planes — Fixed-Wing Aircraft (6 Independent Modules)
 
 <p align="center">
-<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/2-1.png" alt="Air Dashboard Preview 1" width="49%" />
-<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/2-2.png" alt="Air Dashboard Preview 2" width="49%" />
+<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/Plane-Digital.png" alt="Plane Digital Dashboard" width="49%" />
+<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/Plane-Analog.png" alt="Plane Analog Dashboard" width="49%" />
 </p>
 
 - **Airspeed Indicator (`KIAS`):** Aviation ASI dial with V-speed arcs (Analog) or vertical scrolling glass-cockpit / transparent collimated fighter HUD `KIAS` tape (Digital).
