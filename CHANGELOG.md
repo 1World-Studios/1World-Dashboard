@@ -1,3 +1,7 @@
+### v2.0.3 — Helicopter Crash Fix
+- **Fixed Crash When Spawning or Entering Helicopters:** Strictly gated `VEHICLE::_GET_NUM_AVAILABLE_VEHICLE_GEARS` so it only runs on standard 4-wheel road cars (`Land` domain, non-bicycle, non-known-EV, `vehClass 0-12`). Helicopters do not have an automotive transmission component in memory, which caused a null-pointer crash (`0xc0000005` at `+0xE4`) when entering rotorcraft in `v2.0.0`-`v2.0.2`.
+- **Clean Rotorcraft & Road Native Isolation:** Separated Helicopter slow telemetry cleanly from Fixed-Wing Plane natives (so helicopters no longer query plane-only wing, propeller, control-panel, or autopilot checks) and limited nitrous checks to wheeled road domains.
+
 ### v2.0.2 — Electric Vehicle (EV) Auto-Detection Fix
 - **Fixed Electric Vehicles (e.g. `neon`) Falling Back to the Petrol Cluster in Auto Mode:** Build `1.0.2.1` EVs like the `neon` natively report multi-speed gears (`gears=3`) and a non-zero energy tank (`pcap=50.0`), which bypassed the previous `gears == 1` / `petrolCap == 0` check. Added verified 64-bit `MurmurHash3_x64_128` EV model hash detection (`neon`, `raiden`, `caddy`, `caddy2`, `airtug`, `golfcarthotrod`, `vivanite`, `mobilityscooter`, plus classic EV hashes) alongside the dynamic fallback so electric vehicles switch cleanly to the dedicated EV Primary Cluster (with live Battery `%` SOC) automatically in `EV Cluster Mode = Auto`.
 
