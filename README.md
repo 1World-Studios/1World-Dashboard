@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-<sub>Jump to: <a href="#screenshots--dedicated-cockpits">Screenshots</a> &middot; <a href="#customization-that-scales-with-you">3-Layer Customization</a> &middot; <a href="#four-structurally-unique-themes">Themes</a> &middot; <a href="#built-in-driving--immersion-suite">Immersion &amp; Pit-Stop GPS</a> &middot; <a href="#controls--layout-editor">Controls</a> &middot; <a href="#installation--requirements">Install</a></sub>
+<sub>Jump to: <a href="#roadmap--upcoming-releases">Roadmap</a> &middot; <a href="#screenshots--dedicated-cockpits">Screenshots</a> &middot; <a href="#customization-that-scales-with-you">3-Layer Customization</a> &middot; <a href="#four-structurally-unique-themes">Themes</a> &middot; <a href="#built-in-driving--immersion-suite">Immersion &amp; Pit-Stop GPS</a> &middot; <a href="#controls--layout-editor">Controls</a> &middot; <a href="#installation--requirements">Install</a></sub>
 </p>
 
 ---
@@ -38,6 +38,15 @@ Tired of a futuristic supercar dash breaking immersion in your rusty beater — 
 > **New in `v2.2.0`:** **`My Garage`** (always-visible 5th tab for per-owned-vehicle presets with automatic owned/garaged discovery, license plates, duplicate numbering, live preview, and sold-car auto-cleanup) + fixed `ESC` opening the Pause Menu when closing our menus. See [`CHANGELOG.md`](CHANGELOG.md) for the full history.
 
 *Official downloads are **GitHub Releases** and **[gta6-mods.io](https://gta6-mods.io/mods/1world-dashboard)** only. Please send all bug reports and feature ideas to [GitHub Issues](https://github.com/1World-Studios/1World-Dashboard/issues).*
+
+---
+
+## Roadmap & Upcoming Releases
+
+- **`v2.3.0` — Trains & Locomotive Cab Dashboard *(In Investigation / Prototyping)*:** Dedicated rail instrumentation with optional native train controls.
+- **`v2.4.0` — Theme Expansion Pack:** 5–6 brand-new structurally unique themes across every finalized vehicle domain.
+
+Have an idea for a future release? Drop it in [GitHub Issues](https://github.com/1World-Studios/1World-Dashboard/issues)!
 
 ---
 
@@ -337,13 +346,6 @@ Click **Edit** on any Profile, Class Preset, or Owned Vehicle to open the intera
 - **Controller Support:** Both **XInput** and **DualSense / DualShock** controllers support full live telemetry, menu navigation, and custom controller combos via SDL3 + XInput.
 
 </details>
-
----
-
-## Roadmap & Upcoming Releases
-
-- **`v2.3.0` — Trains & Locomotive Cab Dashboard (Investigating):** Dedicated rail instrumentation with native train controls.
-- **`v2.4.0` — Theme Expansion Pack:** 5–6 brand-new structurally unique themes across every finalized vehicle domain.
 
 ---
 
