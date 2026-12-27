@@ -2,7 +2,7 @@
 <img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/1world_dashboard_v2_banner.jpg" alt="1World-Dashboard v2 Banner" width="100%" />
 </p>
 
-<h1 align="center">1World-Dashboard <code>v2.1.0</code></h1>
+<h1 align="center">1World-Dashboard <code>v2.2.0</code></h1>
 
 <p align="center">
 <strong>7 Dedicated Vehicle Dashboards (Land Petrol/EV, Sea, Planes, Helicopters, Motorcycles, Commercial &amp; Emergency) + Native Immersion Suite &amp; Quick Pit-Stop GPS for build <code>1.0.2.1</code> (VISE / ViceHook)</strong>
@@ -21,7 +21,7 @@
 
 **1World-Dashboard** is a complete, modular multi-domain vehicle instrument suite and driving QoL toolkit for build `1.0.2.1` (Windows x64, VISE / ViceHook) — evolving `1World-SpeedHUD` into **7 purpose-built vehicle cockpits** plus a **Petrol vs. EV split**, a native **Driving & Immersion QoL Suite** (including a zero-keybind **Code 2 / Code 3 Siren Controller** and differentiated **Emergency Make Way**), and a live **Quick Pit-Stop Secondary GPS** popup.
 
-Prefer a classic, minimal car speedometer? Strip it down in seconds by hiding extra modules or disabling profiles right inside the in-game menu. Every one of the 7 vehicle domains has its own independent profile — and with optional **Vehicle Class Presets (`v2.1.0`)**, you can customize separate themes, Analog/Digital styles, opacity, and layouts for all **17 vehicle classes** (`Super`, `Sports`, `Sports Classics`, `Muscle`, `Coupes`, `Sedans`, `Compacts`, `SUVs`, `Off-Road`, `Vans`, `Utility`, `Motorcycles`, `Commercial`, `Emergency`, `Sea`, `Planes`, and `Helicopters`) while keeping your classic setup safely preserved. Every individual module can be freely dragged, snapped to a fine `128x72` square alignment grid, resized (`50%`–`220%`), hidden, opacity-tuned (`20%`–`100%`), or independently customized with its own **Theme** and **Analog / Digital** style.
+Prefer a classic, minimal car speedometer? Strip it down in seconds by hiding extra modules or disabling profiles right inside the in-game menu. Every one of the 7 vehicle domains has its own independent profile — with optional **Vehicle Class Presets (`v2.1.0`)** covering all **17 vehicle classes** (`Super`, `Sports`, `Sports Classics`, `Muscle`, `Coupes`, `Sedans`, `Compacts`, `SUVs`, `Off-Road`, `Vans`, `Utility`, `Motorcycles`, `Commercial`, `Emergency`, `Sea`, `Planes`, and `Helicopters`), plus an always-available **`My Garage` (`v2.2.0`)** tab for bespoke per-owned-vehicle dashboard overrides while keeping your classic setup safely preserved. Every individual module can be freely dragged, snapped to a fine `128x72` square alignment grid, resized (`50%`–`220%`), hidden, opacity-tuned (`20%`–`100%`), or independently customized with its own **Theme** and **Analog / Digital** style.
 
 ### Official Alternate Downloads & Bug Reports
 - **Bug Reports & Feature Requests:** [GitHub Issues](https://github.com/1World-Studios/1World-Dashboard/issues)
@@ -150,15 +150,26 @@ In `v2.0.0`, every theme has its own **genuinely distinct geometry, silhouette, 
 
 ---
 
-## Vehicle Class Presets (*New in `v2.1.0`*)
+## Vehicle Class Presets (`v2.1.0`)
 
 Want your Supercars to rock a sleek digital `Street Scene` setup, your Muscle cars and Classics to run analog `Bauhaus GT`, and your Motorcycles, Boats, or Helicopters to each keep their own custom layout? Enable **Vehicle Class Presets** (suggested by **Tencer386**) right inside the Quick Menu:
 
 - **All 17 Vehicle Classes Covered:** Configure an independent theme, Analog/Digital style, opacity, module visibility, scale, and layout for **`Super`**, **`Sports`**, **`Sports Classics`**, **`Muscle`**, **`Coupes`**, **`Sedans`**, **`Compacts`**, **`SUVs`**, **`Off-Road`**, **`Vans`**, **`Utility`**, **`Motorcycles`**, **`Commercial`**, **`Emergency`**, **`Sea`**, **`Planes`**, and **`Helicopters`** (Electric Vehicles automatically share their car's class preset while rendering the dedicated EV cluster).
-- **Off by Default & Clean 4-Tab Swap:** Fresh installs and upgrades stay in classic **`Profiles`** mode (`ClassPresetsEnabled=0`) so nothing changes unexpectedly. Clicking **`Land Class Presets -> Enable Mode >`** inside `Profiles` opens an explanation & confirmation prompt (with a **Do not show this again** checkbox). Once confirmed, the `Profiles` tab seamlessly turns into **`Presets`** (keeping the menu at 4 clean tabs).
+- **Off by Default & Clean `Profiles <-> Presets` Swap:** Fresh installs and upgrades stay in classic **`Profiles`** mode (`ClassPresetsEnabled=0`) so nothing changes unexpectedly. Clicking **`Land Class Presets -> Enable Mode >`** inside `Profiles` opens an explanation & confirmation prompt (with a **Do not show this again** checkbox). Once confirmed, the `Profiles` tab seamlessly turns into **`Presets`**.
 - **Live Vehicle Detection & Inline Controls:** Displays your **Master HUD (`ON/OFF`)** toggle and one-click **Disable** switch at the top, followed by a live **`CURRENT VEHICLE`** strip (with a **`LIVE`** badge highlighting the exact class you are currently sitting in) and a scrollable 17-class list where every row has inline **`On/Off`**, **`Edit`**, and **`Reset`** controls.
 - **Drag-and-Drop Grid Editing (Zero Menu Bloat):** To keep the menu clean without dozens of nested sub-menus, Presets mode edits directly in the interactive `128x72` Layout Editor — with the control bar always pinned at the top of the screen and a **`CURRENTLY EDITING: <CLASS> PRESET`** badge right underneath.
 - **100% Reversible & Non-Destructive:** All class presets save to their own separate `1World-Dashboard-Presets.ini` file while your original classic setup stays untouched in `1World-Dashboard.ini`. Toggling Class Presets back **Off** immediately restores the classic `Profiles` tab and your old layout, and turning it back **On** brings your saved class presets right back.
+
+---
+
+## `My Garage` — Per-Owned-Vehicle Presets (*New in `v2.2.0`*)
+
+Want a hero car you own to have its own completely bespoke cockpit — without changing how every other car of the same class or NPC traffic cars look? Open the always-available **`My Garage`** tab right inside the Quick Menu:
+
+- **Automatic Owned & Garaged Vehicle Discovery:** Automatically lists every vehicle owned or stored in garages across all playable characters — displaying each vehicle's proper model title (all 327 build `1.0.2.1` models), license plate, vehicle class / EV tag, `Active` / `Garaged` status, and a **`LIVE`** badge when you are seated in it.
+- **Duplicate Ownership Numbering:** Own more than one of the same model? The first keeps its clean name (`Sultan`), while additional copies are numbered automatically (`2 Sultan`, `3 Sultan`, etc.) alongside their plates, and every car is tracked independently by its unique persistent ID.
+- **Pure Inheritance — Zero Master Toggle Needed:** Every owned vehicle automatically inherits your active Profile or Class Preset (`Default (...)`) until you click **`Edit`**. Clicking **`Edit`** clones a starting copy from its current Profile/Preset and opens the top-pinned `128x72` Layout Editor (`CURRENTLY EDITING: <VEHICLE> [<PLATE>] (MY GARAGE)`). Scrolling through `My Garage` previews each vehicle's resolved HUD live on screen.
+- **One-Click Reset & Smart Auto-Cleanup:** Click **`Reset`** (or press `Del` / `X`) anytime to delete a car's custom override from `1World-Dashboard-Garage.ini` and immediately return it to Profile/Class inheritance. Newly acquired cars appear automatically, NPC traffic cars of the same model never trigger your personal overrides, and vehicles you sell or lose mid-session are auto-cleaned cleanly (multi-save safe).
 
 ---
 
@@ -184,13 +195,14 @@ Six driving & immersion features running natively on the same script fiber with 
 
 ---
 
-## Controls, 4-Tab Quick Menu & Interactive Layout Editor
+## Controls, 5-Tab Quick Menu & Interactive Layout Editor
 
 - **Open Quick Menu:** Press `PageDown` anytime in-game *(rebindable live to any keyboard key or optional 1–2 button controller combo inside **Menu -> System** — no `.ini` editing needed)*.
-- **4-Tab Quick Menu:** Navigate with Keyboard, Mouse, or XInput / DualSense controllers (`Q` / `E`, `LB` / `RB`, or click top tabs; press `I` / `Y` or click `[i]` for plain-English Info cards):
+- **5-Tab Quick Menu:** Navigate with Keyboard, Mouse, or XInput / DualSense controllers (`Q` / `E`, `LB` / `RB`, or click top tabs; press `I` / `Y` or click `[i]` for plain-English Info cards):
   - **Profiles / Presets:**
     - **Classic `Profiles` Mode (Default):** Master toggle, 7-domain Vehicle Profile selector (**Land**, **Sea**, **Planes**, **Helicopters**, **Motorcycles**, **Commercial**, **Emergency**), **Land Class Presets** mode switcher, Edit Layout launcher, Opacity (`20%`–`100%`), Set All Styles / Themes, per-module Visibility / Style / Theme / Scale, and Reset Defaults.
-    - **Optional `Presets` Mode (`v2.1.0` — Clean 4-Tab Swap):** Enabling **Land Class Presets** replaces `Profiles` with a unified **`Presets`** tab (keeping Master HUD On/Off and Disable at the top, a live `CURRENT VEHICLE` banner, and a scrollable list covering all **17 vehicle classes**: `Super`, `Sports`, `Sports Classics`, `Muscle`, `Coupes`, `Sedans`, `Compacts`, `SUVs`, `Off-Road`, `Vans`, `Utility`, `Motorcycles`, `Commercial`, `Emergency`, `Sea`, `Planes`, and `Helicopters`, each with inline `On/Off`, `Edit`, and `Reset`). To avoid menu bloat, Presets mode edits directly via the drag-and-drop grid editor (with a top-pinned `CURRENTLY EDITING: <CLASS> PRESET` pill), stores presets separately in `1World-Dashboard-Presets.ini`, and instantly restores your original classic layout anytime you toggle it back Off. EVs share their car's class preset automatically.
+    - **Optional `Presets` Mode (`v2.1.0` — Clean `Profiles <-> Presets` Swap):** Enabling **Land Class Presets** replaces `Profiles` with a unified **`Presets`** tab (keeping Master HUD On/Off and Disable at the top, a live `CURRENT VEHICLE` banner, and a scrollable list covering all **17 vehicle classes**: `Super`, `Sports`, `Sports Classics`, `Muscle`, `Coupes`, `Sedans`, `Compacts`, `SUVs`, `Off-Road`, `Vans`, `Utility`, `Motorcycles`, `Commercial`, `Emergency`, `Sea`, `Planes`, and `Helicopters`, each with inline `On/Off`, `Edit`, and `Reset`). To avoid menu bloat, Presets mode edits directly via the drag-and-drop grid editor (with a top-pinned `CURRENTLY EDITING: <CLASS> PRESET` pill), stores presets separately in `1World-Dashboard-Presets.ini`, and instantly restores your original classic layout anytime you toggle it back Off. EVs share their car's class preset automatically.
+  - **My Garage (`v2.2.0` — Always Available):** Lists all owned and garaged vehicles across playable characters with live model names, plates, `LIVE` badge, and inline `Edit` / `Reset` buttons. Every owned vehicle inherits your active Profile or Class Preset until customized in the drag-and-drop grid (stored cleanly in `1World-Dashboard-Garage.ini` and auto-cleaned if sold).
   - **Display:** Land units (`KM/H` or `MPH`), Max Gauge Speed, Sea/Air units (Knots/Feet or Match Land), **EV Cluster Mode** (`Auto` / `Off` / `Always (Preview)`), Preview on Foot, Hide in Cinematics / First Person, and Nitro visibility.
   - **Immersion:** Individual toggles and live tuning for all 6 built-in Driving & Immersion features.
   - **System:** Installed version, Update Checker toggle, one-click **Open GitHub Releases** & **Report a Bug (GitHub Issues)** buttons, live Keyboard & Controller Combo rebinding for both menus, Active Renderer readout, and compatibility switches.
@@ -229,7 +241,7 @@ Six driving & immersion features running natively on the same script fiber with 
 
 ### Updating From an Earlier Version
 - **Drop-In Update:** Replace `1World-Dashboard.asi` in your VISE / ViceHook plugins folder (`plugins/` on native `0.9.x` installs, or `bin/plugins/` on legacy hosted installs).
-- **Preserve Your Settings:** Keep your existing `1World-Dashboard.ini` and `1World-Dashboard-Odometer.ini` — all saved layouts, per-cluster themes, keybinds, controller combos, preferences, and owned-vehicle odometers carry over automatically (`1World-Dashboard-Presets.ini` is only created if you enable Class Presets).
+- **Preserve Your Settings:** Keep your existing `1World-Dashboard.ini`, `1World-Dashboard-Odometer.ini`, `1World-Dashboard-Presets.ini`, and `1World-Dashboard-Garage.ini` — all saved layouts, class presets, per-vehicle garage overrides, per-cluster themes, keybinds, controller combos, preferences, and owned-vehicle odometers carry over automatically (`1World-Dashboard-Presets.ini` and `1World-Dashboard-Garage.ini` are only created if you use those features).
 - **Optional Immersion Cleanup:** All 6 built-in Immersion features default to **Off**. Remove any standalone copies before enabling the integrated versions in **Menu -> Immersion**.
 
 ### Upgrading From `1World-SpeedHUD`
@@ -260,9 +272,8 @@ Six driving & immersion features running natively on the same script fiber with 
 
 ## Roadmap & Upcoming Releases
 
-- **Per-Owned-Vehicle Garage Presets *(In-Development)*:** Bespoke per-owned-vehicle dashboard customization that auto-populates owned cars and cleans up sold cars.
-- **`v2.2.0` — Trains & Locomotive Cab Dashboard:** Dedicated rail instrumentation with native train controls.
-- **`v2.3.0` — Theme Expansion Pack:** 5–6 brand-new structurally unique themes across every finalized vehicle domain.
+- **`v2.3.0` — Trains & Locomotive Cab Dashboard:** Dedicated rail instrumentation with native train controls.
+- **`v2.4.0` — Theme Expansion Pack:** 5–6 brand-new structurally unique themes across every finalized vehicle domain.
 
 ---
 
