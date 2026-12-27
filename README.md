@@ -25,7 +25,7 @@ Prefer a classic, minimal car speedometer? Strip it down in seconds by hiding ex
 
 ### Official Alternate Downloads & Bug Reports
 - **Bug Reports & Feature Requests:** [GitHub Issues](https://github.com/1World-Studios/1World-Dashboard/issues)
-- **Official Alternate Download Mirrors:** Aside from this repository, the only other official downloads for **1World-Dashboard** are on [gta6-mods.io](https://gta6-mods.io/mods/1world-dashboard) and [gta6-mods.fr](https://gta6-mods.fr/en/1world-dashboard).
+- **Official Alternate Download Mirror:** Aside from this repository, the only other official download for **1World-Dashboard** is on [gta6-mods.io](https://gta6-mods.io/mods/1world-dashboard).
 
 ---
 
