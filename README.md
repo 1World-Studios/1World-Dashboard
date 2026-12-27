@@ -272,7 +272,7 @@ Six driving & immersion features running natively on the same script fiber with 
 
 ## Roadmap & Upcoming Releases
 
-- **`v2.3.0` — Trains & Locomotive Cab Dashboard:** Dedicated rail instrumentation with native train controls.
+- **`v2.3.0` — Trains & Locomotive Cab Dashboard (Investigating):** Dedicated rail instrumentation with native train controls.
 - **`v2.4.0` — Theme Expansion Pack:** 5–6 brand-new structurally unique themes across every finalized vehicle domain.
 
 ---
