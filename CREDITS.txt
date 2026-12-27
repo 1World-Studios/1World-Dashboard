@@ -1,4 +1,4 @@
-1World-Dashboard v2.0.3 — Credits & Acknowledgments
+1World-Dashboard v2.1.0 — Credits & Acknowledgments
 ===================================================
 
 CORE INSPIRATION & COASTLINE THEME CREDIT
@@ -41,3 +41,9 @@ MOD PLATFORM & RUNTIME
 ----------------------
 - VISE / ViceHook — Plugin host, in-process DX12 overlay, scripted GPS routing,
   input coordination, and script runtime for build 1.0.2.1.
+
+
+COMMUNITY SUGGESTIONS
+---------------------
+- Tencer386 — Community feature suggestion behind Land Vehicle Class Presets
+  (introduced in v2.1.0).

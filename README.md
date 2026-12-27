@@ -2,7 +2,7 @@
 <img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/1world_dashboard_v2_banner.jpg" alt="1World-Dashboard v2 Banner" width="100%" />
 </p>
 
-<h1 align="center">1World-Dashboard <code>v2.0.3</code></h1>
+<h1 align="center">1World-Dashboard <code>v2.1.0</code></h1>
 
 <p align="center">
 <strong>7 Dedicated Vehicle Dashboards (Land Petrol/EV, Sea, Planes, Helicopters, Motorcycles, Commercial &amp; Emergency) + Native Immersion Suite &amp; Quick Pit-Stop GPS for build <code>1.0.2.1</code> (VISE / ViceHook)</strong>
@@ -21,7 +21,7 @@
 
 **1World-Dashboard** is a complete, modular multi-domain vehicle instrument suite and driving QoL toolkit for build `1.0.2.1` (Windows x64, VISE / ViceHook) — evolving `1World-SpeedHUD` into **7 purpose-built vehicle cockpits** plus a **Petrol vs. EV split**, a native **Driving & Immersion QoL Suite** (including a zero-keybind **Code 2 / Code 3 Siren Controller** and differentiated **Emergency Make Way**), and a live **Quick Pit-Stop Secondary GPS** popup.
 
-Prefer a classic, minimal car speedometer? Strip it down in seconds by hiding extra modules or disabling profiles right inside the in-game menu. Every one of the 7 vehicle domains has its own independent profile — and every individual module can be freely dragged, snapped to a fine `128x72` square alignment grid, resized (`50%`–`220%`), hidden, opacity-tuned (`20%`–`100%`), or independently customized with its own **Theme** and **Analog / Digital** style.
+Prefer a classic, minimal car speedometer? Strip it down in seconds by hiding extra modules or disabling profiles right inside the in-game menu. Every one of the 7 vehicle domains has its own independent profile — and with optional **Land Vehicle Class Presets (`v2.1.0`)**, you can even customize separate themes, styles, opacity, and layouts for all **11 Land car classes** (`Super`, `Sports`, `Sports Classics`, `Muscle`, `Coupes`, `Sedans`, `Compacts`, `SUVs`, `Off-Road`, `Vans`, and `Utility`) while keeping your classic single Land layout safely preserved. Every individual module can be freely dragged, snapped to a fine `128x72` square alignment grid, resized (`50%`–`220%`), hidden, opacity-tuned (`20%`–`100%`), or independently customized with its own **Theme** and **Analog / Digital** style.
 
 ### Official Alternate Downloads & Bug Reports
 - **Bug Reports & Feature Requests:** [GitHub Issues](https://github.com/1World-Studios/1World-Dashboard/issues)
@@ -175,7 +175,9 @@ Six driving & immersion features running natively on the same script fiber with 
 
 - **Open Quick Menu:** Press `PageDown` anytime in-game *(rebindable live to any keyboard key or optional 1–2 button controller combo inside **Menu -> System** — no `.ini` editing needed)*.
 - **4-Tab Quick Menu:** Navigate with Keyboard, Mouse, or XInput / DualSense controllers (`Q` / `E`, `LB` / `RB`, or click top tabs; press `I` / `Y` or click `[i]` for plain-English Info cards):
-  - **Profiles:** Master toggle, 7-domain Vehicle Profile selector (**Land**, **Sea**, **Planes**, **Helicopters**, **Motorcycles**, **Commercial**, **Emergency**), Edit Layout launcher, Opacity (`20%`–`100%`), Set All Styles / Themes, per-module Visibility / Style / Theme / Scale, and Reset Defaults.
+  - **Profiles / Presets:**
+    - **Classic `Profiles` Mode (Default):** Master toggle, 7-domain Vehicle Profile selector (**Land**, **Sea**, **Planes**, **Helicopters**, **Motorcycles**, **Commercial**, **Emergency**), **Land Class Presets** mode switcher, Edit Layout launcher, Opacity (`20%`–`100%`), Set All Styles / Themes, per-module Visibility / Style / Theme / Scale, and Reset Defaults.
+    - **Optional `Presets` Mode (`v2.1.0` — Clean 4-Tab Swap):** Enabling **Land Class Presets** replaces `Profiles` with a unified **`Presets`** tab (keeping Master HUD On/Off and Disable at the top, a live `CURRENT VEHICLE` banner, and a scrollable list covering all **17 vehicle classes**: `Super`, `Sports`, `Sports Classics`, `Muscle`, `Coupes`, `Sedans`, `Compacts`, `SUVs`, `Off-Road`, `Vans`, `Utility`, `Motorcycles`, `Commercial`, `Emergency`, `Sea`, `Planes`, and `Helicopters`, each with inline `On/Off`, `Edit`, and `Reset`). To avoid menu bloat, Presets mode edits directly via the drag-and-drop grid editor (with a top-pinned `CURRENTLY EDITING: <CLASS> PRESET` pill), stores presets separately in `1World-Dashboard-Presets.ini`, and instantly restores your original classic layout anytime you toggle it back Off. EVs share their car's class preset automatically.
   - **Display:** Land units (`KM/H` or `MPH`), Max Gauge Speed, Sea/Air units (Knots/Feet or Match Land), **EV Cluster Mode** (`Auto` / `Off` / `Always (Preview)`), Preview on Foot, Hide in Cinematics / First Person, and Nitro visibility.
   - **Immersion:** Individual toggles and live tuning for all 6 built-in Driving & Immersion features.
   - **System:** Installed version, Update Checker toggle, one-click **Open GitHub Releases** & **Report a Bug (GitHub Issues)** buttons, live Keyboard & Controller Combo rebinding for both menus, Active Renderer readout, and compatibility switches.
@@ -210,7 +212,7 @@ Six driving & immersion features running natively on the same script fiber with 
 ### Requirements & Compatibility
 - **Target Build:** Build `1.0.2.1` on Windows x64.
 - **Plugin Host:** VISE / ViceHook (standard `.asi` plugin — no port-specific features required). **VISE `v0.9.8+` (`ABI 1.10`)** recommended for native in-process DX12 rendering and Secondary Quick Pit-Stop GPS routing.
-- **Tested On:** Confirmed working on `larp-more-better v0.8.1` (VISE + ViceHook). Other `1.0.2.1` ports/runtimes running VISE / ViceHook are expected to work, though they have not been directly tested.
+- **Tested On:** Confirmed working on `larp-more-better v0.9.1` native runtime + `VISE v1.1.0` (as well as `v0.8.1` hosted + `VISE v0.9.8+`). Other `1.0.2.1` ports/runtimes running VISE / ViceHook are expected to work, though they have not been directly tested.
 
 ### Updating From an Earlier Version
 - **Drop-In Update:** Replace `1World-Dashboard.asi` in your VISE / ViceHook plugins folder (typically `bin/plugins/`).
@@ -245,7 +247,7 @@ Six driving & immersion features running natively on the same script fiber with 
 
 ## Roadmap & Upcoming Releases
 
-- **`v2.1.0` — Smart Presets:** Optional `Auto-Theme by Vehicle Class` and one-click `Save Preset for This Car` for owned vehicles.
+- **Per-Owned-Vehicle Garage Presets *(Planned)*:** Bespoke per-owned-vehicle dashboard customization that auto-populates owned cars and cleans up sold cars.
 - **`v2.2.0` — Trains & Locomotive Cab Dashboard:** Dedicated rail instrumentation with native train controls.
 - **`v2.3.0` — Theme Expansion Pack:** 5–6 brand-new structurally unique themes across every finalized vehicle domain.
 
@@ -254,6 +256,7 @@ Six driving & immersion features running natively on the same script fiber with 
 ## Credits & Third-Party Licenses
 
 - **LiquidIce** — [Coastline Speedometer](https://gta6-mods.fr/en/coastline-speedometer/): Original inspiration and Coastline Land analog dial design (included with permission).
+- **Tencer386** — Community feature suggestion behind **Land Vehicle Class Presets** (`v2.1.0`).
 - **LoronsoDev & SpurgtFuglen** *(MIT License)* — Auto Indicators, Immersive Brake Lights, and Radio Volume Control.
 - **nilszh** *(MIT License)* — Emergency Make Way.
 - See [`CREDITS.txt`](CREDITS.txt) and [`THIRD-PARTY-LICENSES.txt`](THIRD-PARTY-LICENSES.txt) for full acknowledgments and third-party MIT license notices.
