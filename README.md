@@ -274,13 +274,13 @@ Not "the same box in 15 paint colors" — every single theme is architected **do
 | **4** | **Bauhaus GT** | Dark-Slate Endurance Precision | Asymmetric interlocking dark dials with `3px` cream contours & quarter-fans (A) / kinked 3-level ribbon & inverted cream blocks (D) |
 | **5** | **Phosphor 84** | 80s Phosphor-Green CRT | Sweeping open top fan-arc speedo over an S-curve wave tach (A) / boxed 7-seg & S-curve vertical equalizer (D) |
 | **6** | **Autobahn** | Modern German Virtual Cockpit | Brushed-silver twin rings with RS-Crimson redline wedges & rim pointers (A) / 45° angled "Hockey-Stick" rising tach (D) |
-| **7** | **Corsa** | Italian Exotic Hex-Carbon | Hex-carbon glass, multi-pass Ice-Cyan halo, 4 light-slashes & slanted Rosso gear (A) / angular Italian hex cockpit (D) |
-| **8** | **Cyber 86** | 80s Corvette C4 / Retro Digital | Interlocking open C-arcs with zero closed circles & flaring wedge fuel bar (A) / emerald & crimson boxed VFD matrix (D) |
+| **7** | **Corsa** | Italian Exotic Hex-Carbon | Hex-carbon glass, multi-pass Rosso Corsa crimson halo, 4 light-slashes & champagne-gold gear (A) / angular Italian hex cockpit (D) |
+| **8** | **Cyber 86** | 80s Corvette C4 / Retro Digital | Unified ice-white & 80s tangerine-orange VFD — interlocking open C-arcs & wedge fuel bar (A) / boxed VFD multi-pane matrix (D) |
 | **9** | **Nordic Glass** | Minimalist Scandinavian EV | Airy frosted slate ring with dual-tone cyan/amber arc & eco-sage bar (A) / wide tapered panoramic glass wing (D) |
-| **10** | **Rustbelt** | Beaters, Hoopties & Workhorses | Riveted matte oil-black enamel dial, warm dim tungsten glow & stubby orange needles (A) / 90s olive-amber dot-matrix LCD with bezel LEDs (D) |
+| **10** | **Rustbelt** | Beaters, Hoopties & Workhorses | Riveted cast-iron enamel dial, oxidized patina verdigris glow, ivory ticks & burnt-rust needles (A) / 90s patina verdigris dot-matrix LCD with bezel LEDs (D) |
 | **11** | **Retro Chrome** | 60s/70s Muscle & Classics | Twin brushed metallic chrome pods, ivory numeral rings & crimson sword needles (A) / turquoise & amber VFD under smoked-acrylic hood (D) |
-| **12** | **Apex F1** | GT3 & Formula Motorsport | High-vis GT3 racing-yellow chronometer & overhanging 15-LED rainbow shift brow (A) / carbon Formula steering-wheel grid & inverted Gear (D) |
-| **13** | **Outback** | Off-Road 4x4 & Overland | Knurled compass-bezel dial, desert-sand ticks, tritium pips & inclinometer (A) / rugged basalt overland trail computer (D) |
+| **12** | **Apex F1** | GT3 & Formula Motorsport | Stealth matte-carbon GT3 chronometer in motorsport sector purple & overhanging 15-LED FIA shift brow (A) / carbon Formula wheel grid & purple inverted Gear (D) |
+| **13** | **Outback** | Off-Road 4x4 & Overland | Knurled compass-bezel dial, Baja terracotta & sun-bleached limestone ticks & inclinometer (A) / rugged basalt terracotta trail computer (D) |
 | **14** | **Tactical MIL** | Military Cockpit & Night-Vision | Vintage screw-lug gunmetal steam gauges with yellow/black hazard striping (A) / frameless collimated phosphor-green NVG HUD (D) |
 | **15** | **Tokyo 88** | 80s/90s JDM Drift & Touge | Bright pearl-white Defi/Nismo pod with dark carbon sun-visor hood & vermilion needle (A) / 12° italic-sheared rainbow equalizer & ghosted zeros (D) |
 
@@ -289,12 +289,12 @@ Not "the same box in 15 paint colors" — every single theme is architected **do
 
 <p align="center">
 <strong>Analog Cross-Domain Matrix (Themes 5–15 × All Vehicle Domains)</strong><br />
-<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/v25_matrix_analog_92.jpg" alt="1World-Dashboard v2.5.0 Analog Cross-Domain Matrix" width="100%" />
+<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/v25_matrix_analog_92_v2.jpg" alt="1World-Dashboard v2.5.0 Analog Cross-Domain Matrix" width="100%" />
 </p>
 
 <p align="center">
 <strong>Digital Cross-Domain Matrix (Themes 5–15 × All Vehicle Domains)</strong><br />
-<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/v25_matrix_digital_92.jpg" alt="1World-Dashboard v2.5.0 Digital Cross-Domain Matrix" width="100%" />
+<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/v25_matrix_digital_92_v2.jpg" alt="1World-Dashboard v2.5.0 Digital Cross-Domain Matrix" width="100%" />
 </p>
 
 </details>
