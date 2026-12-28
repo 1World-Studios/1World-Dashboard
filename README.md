@@ -44,9 +44,10 @@ Tired of a futuristic supercar dash breaking immersion in your rusty beater — 
 
 ## Roadmap & Upcoming Releases
 
-`v2.5.0` completes the flagship **8-Domain + 15-Theme + Immersion** milestone! From here, future releases will be shaped directly by community feedback:
+`v2.5.0` completes the flagship **8-Domain + 15-Theme + Immersion** milestone — and something even bigger is already around the corner:
 
-- **`v2.6.0+` — Community-Driven Polish, Widgets & Theme Additions:** Ongoing refinements, additional cockpit telemetry where natives allow, and top-upvoted ideas from the community.
+- **`v3.0.0` — Next Major Milestone *(In Development — Details Coming Soon)*:** A huge customization breakthrough designed to take **1World-Dashboard** far beyond the 15 built-in themes and open up a whole new level of personalization for every player's cockpit. Stay tuned!
+- **Ongoing Polish & Community Ideas:** Refinements, new cockpit telemetry where natives allow, and top-upvoted quality-of-life suggestions from players.
 
 Have an idea for a future feature, widget, or theme aesthetic? Share and upvote suggestions in **[GitHub Discussions (Ideas)](https://github.com/1World-Studios/1World-Dashboard/discussions/categories/ideas)** — or report bugs in **[GitHub Issues](https://github.com/1World-Studios/1World-Dashboard/issues)**!
 
