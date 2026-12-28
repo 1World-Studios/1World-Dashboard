@@ -1,3 +1,9 @@
+### v2.3.1 — In-Vehicle Interaction Menu Auto-Hide & Flash-to-Pass Headlight State Fix
+- **Auto-Hide Dashboard During In-Vehicle NPC / Environment Interaction Menu:** Hooked `PLAYER::_IS_PLAYER_INTERACTIVE_FOCUSING` (works on both controller and keyboard) alongside `D-Pad Up` hold detection (`>= 220ms` with `150ms` release grace, leaving quick taps for the phone untouched) so the dashboard cleanly hides out of the way whenever the bottom-right NPC/environment interaction prompt menu is opened from inside a vehicle and pops right back on release.
+- **Fixed `Flash-to-Pass` Headlight Behavior Across All 4 Headlight Modes:**
+  - **Headlights Switched Off:** Temporarily wakes the master headlight state during the double-flash pulses so Flash-to-Pass now flashes crisply even when your headlights are turned off, then cleanly returns them to Off.
+  - **Manual Low Beam & Manual High Beam:** Snapshots the full headlight state (`headlightState`, `lowBeam`, `highBeam`) before flashing and restores the exact prior state before releasing control-input ownership — fixing the bug where Flash-to-Pass left Manual Low Beam stuck on High Beam or Manual High Beam stuck on Low Beam, while keeping Automatic mode (day/night) and normal headlight cycling intact.
+
 ### v2.3.0 — 8th Domain: Trains / Locomotive Cab, Native Railroad Engineer & Auto-Scaling Speedometer Dials
 - **8th Dedicated Vehicle Domain — Trains / Locomotive Cab (`Profiles` & 18th Class in `Presets`):**
   - Built 4 genuinely bespoke **Locomotive Control Stands** across all 4 themes in both Analog & Digital (zero recycled car or aviation dials, full `20%–100%` glass opacity compliance):

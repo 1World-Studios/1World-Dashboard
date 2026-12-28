@@ -2,7 +2,7 @@
 <img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/1world_dashboard_v2_banner.jpg" alt="1World-Dashboard v2 Banner" width="100%" />
 </p>
 
-<h1 align="center">1World-Dashboard <code>v2.3.0</code></h1>
+<h1 align="center">1World-Dashboard <code>v2.3.1</code></h1>
 
 <p align="center">
 <strong>Every vehicle deserves its own cockpit. Zero FPS stutter. 100% customizable in-game.</strong><br />
@@ -35,7 +35,7 @@ Tired of a futuristic supercar dash breaking immersion in your rusty beater — 
 - **Zero FPS or Frame Gen stutter:** Renders natively in-process on VISE `v0.9.8+` DX12 with automatic **HDR10 / scRGB** compositing — no external overlay windows fighting DirectFlip or VRR.
 
 > [!TIP]
-> **New in `v2.3.0`:** **8th Vehicle Domain — Trains / Locomotive Cab** (4 bespoke rail control stands in Analog & Digital) + native **Railroad Engineer** immersion module (weighty physics, relative-speed boarding, Emergency Air-Brake with built-in pneumatic & rail-screech audio, whistle & AI pull-away), **Automatic Per-Vehicle & Per-Class Speedometer Dial Scaling** (no manual max-speed slider needed!), unified **Emergency Code 2/3 & Make Way** toggle, collapsible `Immersion` sub-settings, and reload-save-safe `My Garage` persistence. See [`CHANGELOG.md`](CHANGELOG.md) for the full history.
+> **New in `v2.3.1`:** Auto-hides the dashboard cleanly whenever the in-vehicle NPC / environment interaction menu (`D-Pad Up` hold / interact focus) is open, and fixes **Flash-to-Pass** across all 4 headlight modes (**Off**, **Manual Low Beam**, **Manual High Beam**, and **Auto Day/Night**) so lights flash from Off and always return cleanly to their exact previous state. Building on `v2.3.0`'s **8th Vehicle Domain (Trains / Locomotive Cab)**, native **Railroad Engineer**, and **Auto-Scaling Speedometer Dials** — see [`CHANGELOG.md`](CHANGELOG.md) for the full history.
 
 *Official downloads are **GitHub Releases** and **[gta6-mods.io](https://gta6-mods.io/mods/1world-dashboard)** only. Please send all bug reports and feature ideas to [GitHub Issues](https://github.com/1World-Studios/1World-Dashboard/issues).*
 
