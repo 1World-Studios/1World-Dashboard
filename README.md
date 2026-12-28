@@ -44,7 +44,7 @@ Tired of a futuristic supercar dash breaking immersion in your rusty beater — 
 
 ## Roadmap & Upcoming Releases
 
-- **`v2.4.0` — Native Autopilot & Free Cruise *(In Development)*:** Optional instant-toggle road autopilot & scenic Free Cruise (wheeled road vehicles only) adapted from MIT-licensed *Piloto Automatico* (`Matiasdelbulla`), featuring **4 curated driving modes** (`Calm`, `Normal`, `Fast`, `Extreme`), live-rebindable zero-F-key keyboard & 1–2 button controller shortcuts, smooth pedal takeover, **Quick Pit-Stop** auto-park & disengage synergy, and bespoke per-theme **GPS Nav Bar** integration across all 4 themes (Analog & Digital).
+- **`v2.4.0` — Native Autopilot & Free Cruise *(In Development)*:** Optional instant-toggle road autopilot & scenic Free Cruise (wheeled road vehicles only) adapted from MIT-licensed *Piloto Automatico* (`Matiasdelbulla`), featuring **4 curated driving modes** (`Calm`, `Normal`, `Fast`, `Extreme`), live-rebindable keyboard & 1–2 button controller shortcuts, smooth pedal takeover, **Quick Pit-Stop** auto-park & disengage synergy, and bespoke per-theme **GPS Nav Bar** integration across all 4 themes (Analog & Digital).
 - **`v2.5.0` — Major Theme Expansion *(In Design)*:** Expanding from 4 launch themes to **10–15 total structurally unique themes** across every vehicle domain (each with genuinely distinct Analog & Digital silhouettes).
 
 Have an idea for a future release or a theme you'd love to see? Share and upvote suggestions in [GitHub Discussions (Ideas)](https://github.com/1World-Studios/1World-Dashboard/discussions/categories/ideas) — or report bugs in [GitHub Issues](https://github.com/1World-Studios/1World-Dashboard/issues)!
