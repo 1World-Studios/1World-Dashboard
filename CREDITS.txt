@@ -1,4 +1,4 @@
-1World-Dashboard v2.2.0 — Credits & Acknowledgments
+1World-Dashboard v2.3.0 — Credits & Acknowledgments
 ===================================================
 
 CORE INSPIRATION & COASTLINE THEME CREDIT
@@ -11,9 +11,10 @@ speedometer dial is a tribute to LiquidIce's original Coastline design (included
 with permission from LiquidIce), expanded with custom Throttle/Brake pedal gauges,
 a custom Digital pill counterpart, and all-new custom Coastline dashboards across
 Land (Petrol & EV), Sea marine helms, Fixed-Wing aviation cockpits, Helicopter
-rotorcraft suites, Motorcycle rider clusters, Commercial heavy-rig gauges, and
-Emergency pursuit consoles designed for 1World-Dashboard. Full credit for the
-original Coastline speedometer dial design goes to LiquidIce.
+rotorcraft suites, Motorcycle rider clusters, Commercial heavy-rig gauges,
+Emergency pursuit consoles, and Locomotive rail control stands designed for
+1World-Dashboard. Full credit for the original Coastline speedometer dial design
+goes to LiquidIce.
 
 
 MIT-LICENSED IMMERSION MODULES (SEE THIRD-PARTY-LICENSES.txt)
@@ -35,6 +36,12 @@ license text are preserved in THIRD-PARTY-LICENSES.txt):
    Prompts NPC traffic to pull over and yield for active emergency sirens
    (expanded in v2.0.0 with differentiated Code 2 lane-yield vs. Code 3 full-part
    traffic behavior).
+
+5. Railroad Engineer — The Railroad Engineer authors (MIT License)
+   Driveable ambient locomotive cab boarding and train speed control foundation
+   (expanded in v2.3.0 with relative-speed boarding, weighty train physics,
+   Emergency Air-Brake with built-in pneumatic & rail-screech audio, locomotive
+   whistle, disabled forced station braking, and abandoned-train AI pull-away).
 
 
 MOD PLATFORM & RUNTIME

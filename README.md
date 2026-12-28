@@ -2,7 +2,7 @@
 <img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/1world_dashboard_v2_banner.jpg" alt="1World-Dashboard v2 Banner" width="100%" />
 </p>
 
-<h1 align="center">1World-Dashboard <code>v2.2.0</code></h1>
+<h1 align="center">1World-Dashboard <code>v2.3.0</code></h1>
 
 <p align="center">
 <strong>Every vehicle deserves its own cockpit. Zero FPS stutter. 100% customizable in-game.</strong><br />
@@ -29,13 +29,13 @@ Tired of a futuristic supercar dash breaking immersion in your rusty beater — 
 **1World-Dashboard** replaces all of that with one lightweight `.asi` plugin built to match *how you actually play*:
 
 - **Minimalist?** Strip it down to a single sleek, translucent speedometer in 10 seconds inside the `PageDown` menu.
-- **Immersion junkie?** Get **7 purpose-built cockpits** (Cars & auto-detected EVs, Motorcycles, Commercial Rigs, Emergency Cruisers, Boats, Planes, and Helicopters), **4 completely different themes** in both **Analog & Digital**, and **100% live drag-and-drop customization**.
-- **Style every ride differently:** Run one layout per vehicle type, enable **17 Vehicle Class Presets** (so your Muscle cars look nothing like your Supercars), or open **`My Garage`** to give any specific car you own its own signature cockpit.
-- **Built-in driving immersion (all optional & Off by default):** Zero-keybind Code 2 / Code 3 sirens, differentiated Emergency Make Way, Auto Indicators, Immersive Brake Lights, Flash-to-Pass, On-Screen 3D GPS Arrows, Radio Volume Control, and a `PageUp` **Quick Pit-Stop Secondary GPS** that never erases your main waypoint.
+- **Immersion junkie?** Get **8 purpose-built cockpits** (Cars & auto-detected EVs, Motorcycles, Commercial Rigs, Emergency Cruisers, Boats, Planes, Helicopters, and Trains / Locomotive Cabs), **4 completely different themes** in both **Analog & Digital**, automatic per-vehicle speedometer dial scaling, and **100% live drag-and-drop customization**.
+- **Style every ride differently:** Run one layout per vehicle type, enable **18 Vehicle Class Presets** (so your Muscle cars look nothing like your Supercars), or open **`My Garage`** to give any specific car you own its own signature cockpit.
+- **Built-in driving immersion (all optional & Off by default):** Driveable **Railroad Engineer** trains (with Emergency Air-Brake + built-in Westinghouse air-dump & rail-screech audio), unified **Emergency Code 2/3 & Make Way**, Auto Indicators, Immersive Brake Lights, Flash-to-Pass, On-Screen 3D GPS Arrows, Radio Volume Control, and a `PageUp` **Quick Pit-Stop Secondary GPS** that never erases your main waypoint.
 - **Zero FPS or Frame Gen stutter:** Renders natively in-process on VISE `v0.9.8+` DX12 with automatic **HDR10 / scRGB** compositing — no external overlay windows fighting DirectFlip or VRR.
 
 > [!TIP]
-> **New in `v2.2.0`:** **`My Garage`** (always-visible 5th tab for per-owned-vehicle presets with automatic owned/garaged discovery, license plates, duplicate numbering, live preview, and sold-car auto-cleanup) + fixed `ESC` opening the Pause Menu when closing our menus. See [`CHANGELOG.md`](CHANGELOG.md) for the full history.
+> **New in `v2.3.0`:** **8th Vehicle Domain — Trains / Locomotive Cab** (4 bespoke rail control stands in Analog & Digital) + native **Railroad Engineer** immersion module (weighty physics, relative-speed boarding, Emergency Air-Brake with built-in pneumatic & rail-screech audio, whistle & AI pull-away), **Automatic Per-Vehicle & Per-Class Speedometer Dial Scaling** (no manual max-speed slider needed!), unified **Emergency Code 2/3 & Make Way** toggle, collapsible `Immersion` sub-settings, and reload-save-safe `My Garage` persistence. See [`CHANGELOG.md`](CHANGELOG.md) for the full history.
 
 *Official downloads are **GitHub Releases** and **[gta6-mods.io](https://gta6-mods.io/mods/1world-dashboard)** only. Please send all bug reports and feature ideas to [GitHub Issues](https://github.com/1World-Studios/1World-Dashboard/issues).*
 
@@ -43,8 +43,8 @@ Tired of a futuristic supercar dash breaking immersion in your rusty beater — 
 
 ## Roadmap & Upcoming Releases
 
-- **`v2.3.0` — Trains & Locomotive Cab Dashboard *(In Investigation / Prototyping)*:** Dedicated rail instrumentation with optional native train controls.
-- **`v2.4.0` — Theme Expansion Pack:** 5–6 brand-new structurally unique themes across every finalized vehicle domain.
+- **`v2.4.0` — Upcoming Immersion Expansion *(Investigating / Early Concept)*:** A brand-new native driving immersion feature currently being researched and scoped — details stay under wraps while we lock in the design!
+- **`v2.5.0` — Major Theme Expansion *(In Design)*:** Expanding from 4 launch themes to **10–15 total structurally unique themes** across every vehicle domain (each with genuinely distinct Analog & Digital silhouettes).
 
 Have an idea for a future release? Drop it in [GitHub Issues](https://github.com/1World-Studios/1World-Dashboard/issues)!
 
@@ -54,17 +54,17 @@ Have an idea for a future release? Drop it in [GitHub Issues](https://github.com
 
 Start simple and go as deep as you want — every single widget can be dragged on a `128x72` snap grid, resized (`50%`–`220%`), opacity-tuned (`20%` translucent glass to `100%` solid), hidden, or given its own independent **Theme** and **Analog / Digital** style:
 
-1. **Out of the Box — 7 Dedicated Profiles:** Works immediately on install. Land Cars (with automatic Petrol vs. EV swap), Motorcycles, Commercial Rigs, Emergency Cruisers, Boats, Planes, and Helicopters each keep their own independent layout and styling.
-2. **Want Variety by Car Class? — Vehicle Class Presets (Optional):** Flip on **Class Presets** (suggested by **Tencer386**) to style all **17 vehicle classes** independently — run analog `Bauhaus GT` on Classics & Muscle, sleek digital `Street Scene` on Supercars, and neon `Coastline` on Sports cars. Stored in its own `.ini` so toggling it off restores your original setup instantly.
+1. **Out of the Box — 8 Dedicated Profiles:** Works immediately on install. Land Cars (with automatic Petrol vs. EV swap), Motorcycles, Commercial Rigs, Emergency Cruisers, Boats, Planes, Helicopters, and Trains each keep their own independent layout, styling, and auto-scaled speedometer dial range.
+2. **Want Variety by Car Class? — Vehicle Class Presets (Optional):** Flip on **Class Presets** (suggested by **Tencer386**) to style all **18 vehicle classes** independently — run analog `Bauhaus GT` on Classics & Muscle, sleek digital `Street Scene` on Supercars, and neon `Coastline` on Sports cars. Stored in its own `.ini` so toggling it off restores your original setup instantly.
 3. **Want Your Personal Ride to Feel Truly Yours? — `My Garage` (Always Available):** Open the **`My Garage`** tab to see every vehicle you own or store in a garage across all playable characters. Every car inherits your Profile or Class Preset until you click **Edit** to give that exact owned car its own bespoke cockpit (random NPC cars of the same model stay untouched).
 
 <details>
 <summary><strong>Deep Dive: How Vehicle Class Presets &amp; <code>My Garage</code> Work</strong></summary>
 
 ### Vehicle Class Presets (Optional)
-- **All 17 Vehicle Classes Covered:** Configure an independent theme, Analog/Digital style, opacity, module visibility, scale, and layout for **`Super`**, **`Sports`**, **`Sports Classics`**, **`Muscle`**, **`Coupes`**, **`Sedans`**, **`Compacts`**, **`SUVs`**, **`Off-Road`**, **`Vans`**, **`Utility`**, **`Motorcycles`**, **`Commercial`**, **`Emergency`**, **`Sea`**, **`Planes`**, and **`Helicopters`** (Electric Vehicles automatically share their car's class preset while rendering the dedicated EV cluster).
+- **All 18 Vehicle Classes Covered:** Configure an independent theme, Analog/Digital style, opacity, module visibility, scale, and layout for **`Super`**, **`Sports`**, **`Sports Classics`**, **`Muscle`**, **`Coupes`**, **`Sedans`**, **`Compacts`**, **`SUVs`**, **`Off-Road`**, **`Vans`**, **`Utility`**, **`Motorcycles`**, **`Commercial`**, **`Emergency`**, **`Sea`**, **`Planes`**, **`Helicopters`**, and **`Trains`** (Electric Vehicles automatically share their car's class preset while rendering the dedicated EV cluster).
 - **Off by Default & Clean `Profiles <-> Presets` Swap:** Fresh installs and upgrades stay in classic **`Profiles`** mode (`ClassPresetsEnabled=0`) so nothing changes unexpectedly. Clicking **`Land Class Presets -> Enable Mode >`** inside `Profiles` opens an explanation & confirmation prompt (with a **Do not show this again** checkbox). Once confirmed, the `Profiles` tab seamlessly turns into **`Presets`**.
-- **Live Vehicle Detection & Inline Controls:** Displays your **Master HUD (`ON/OFF`)** toggle and one-click **Disable** switch at the top, followed by a live **`CURRENT VEHICLE`** strip (with a **`LIVE`** badge highlighting the exact class you are currently sitting in) and a scrollable 17-class list where every row has inline **`On/Off`**, **`Edit`**, and **`Reset`** controls.
+- **Live Vehicle Detection & Inline Controls:** Displays your **Master HUD (`ON/OFF`)** toggle and one-click **Disable** switch at the top, followed by a live **`CURRENT VEHICLE`** strip (with a **`LIVE`** badge highlighting the exact class you are currently sitting in) and a scrollable 18-class list where every row has inline **`On/Off`**, **`Edit`**, and **`Reset`** controls.
 - **Drag-and-Drop Grid Editing (Zero Menu Bloat):** To keep the menu clean without dozens of nested sub-menus, Presets mode edits directly in the interactive `128x72` Layout Editor — with the control bar always pinned at the top of the screen and a **`CURRENTLY EDITING: <CLASS> PRESET`** badge right underneath.
 - **100% Reversible & Non-Destructive:** All class presets save to their own separate `1World-Dashboard-Presets.ini` file while your original classic setup stays untouched in `1World-Dashboard.ini`. Toggling Class Presets back **Off** immediately restores the classic `Profiles` tab and your old layout, and turning it back **On** brings your saved class presets right back.
 
@@ -72,7 +72,7 @@ Start simple and go as deep as you want — every single widget can be dragged o
 - **Automatic Owned & Garaged Vehicle Discovery:** Automatically lists every vehicle owned or stored in garages across all playable characters — displaying each vehicle's proper model title (all 327 build `1.0.2.1` models), license plate, vehicle class / EV tag, `Active` / `Garaged` status, and a **`LIVE`** badge when you are seated in it.
 - **Duplicate Ownership Numbering:** Own more than one of the same model? The first keeps its clean name (`Sultan`), while additional copies are numbered automatically (`2 Sultan`, `3 Sultan`, etc.) alongside their plates, and every car is tracked independently by its unique persistent ID.
 - **Pure Inheritance — Zero Master Toggle Needed:** Every owned vehicle automatically inherits your active Profile or Class Preset (`Default (...)`) until you click **`Edit`**. Clicking **`Edit`** clones a starting copy from its current Profile/Preset and opens the top-pinned `128x72` Layout Editor (`CURRENTLY EDITING: <VEHICLE> [<PLATE>] (MY GARAGE)`). Scrolling through `My Garage` previews each vehicle's resolved HUD live on screen.
-- **One-Click Reset & Smart Auto-Cleanup:** Click **`Reset`** (or press `Del` / `X`) anytime to delete a car's custom override from `1World-Dashboard-Garage.ini` and immediately return it to Profile/Class inheritance. Newly acquired cars appear automatically, NPC traffic cars of the same model never trigger your personal overrides, and vehicles you sell or lose mid-session are auto-cleaned cleanly (multi-save safe).
+- **One-Click Reset & Reload-Save-Safe Persistence:** Click **`Reset`** (or press `Del` / `X`) anytime to clear a car's custom override from `1World-Dashboard-Garage.ini` and immediately return it to Profile/Class inheritance. Newly acquired cars appear automatically, NPC traffic cars of the same model never trigger your personal overrides, and sold cars disappear from the list immediately while keeping their saved preset on disk so reloading an earlier save restores your bespoke setup automatically.
 
 </details>
 
@@ -221,7 +221,7 @@ Low-RPM `0–3,000 RPM` heavy diesel tachometer with eco-torque band, Air-Brake 
 
 ### 7. Emergency — Police, EMS & Fire Pursuit Cockpit
 
-High-contrast pursuit gauges with live **Peak Speed Capture**, animated **Code 2 / Code 3** strobe bar, live **Make Way** yielding vehicle counter, and built-in zero-keybind siren control right on your horn button.
+High-contrast pursuit gauges with live **Peak Speed Capture**, animated lightbar strobe, and either a clean vanilla **`STANDBY` / `SIREN ON`** display (default) or full **Code 2 / Code 3 & Make Way** readout when enabled in **Menu -> Immersion**.
 
 <p align="center">
 <img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/Emergency-Digital-v2.jpg" alt="Emergency Digital Dashboard" width="49%" />
@@ -231,10 +231,29 @@ High-contrast pursuit gauges with live **Peak Speed Capture**, animated **Code 2
 <details>
 <summary>View all 6 Emergency modules &amp; live telemetry details</summary>
 
-- **Pursuit Speed, RPM & Peak Capture Cluster:** High-contrast pursuit speedometer & tach with live **Peak Pursuit Speed Capture**, gear, fuel, engine health, and active Code-2/Code-3 pursuit lighting accents.
-- **Siren Code 2 / Code 3 & Make Way Module:** Live **`STANDBY` / `CODE 2` (Lights Only) / `CODE 3` (Lights + Siren)** status readout, animated dual-zone red/blue lightbar strobe, live **Make Way Yielding Vehicle Counter**, and 3-lane highway parting indicator.
+- **Pursuit Speed, RPM & Peak Capture Cluster:** High-contrast pursuit speedometer & tach with live **Peak Pursuit Speed Capture**, gear, fuel, engine health, and active pursuit lighting accents.
+- **Siren & Make Way Module:** Shows a clean **`STANDBY` / `SIREN ON`** (`BEACON`) status when vanilla sirens are used, or expands to live **`STANDBY` / `CODE 2` / `CODE 3`** status, animated dual-zone red/blue strobe, live **Make Way Yielding Vehicle Counter**, and 3-lane highway parting indicator when **Emergency Code 2/3 & Make Way** is enabled in **Menu -> Immersion**.
 - **Patrol Warnings:** Dedicated `SIREN`, `CODE 2/3`, `LIGHTS`, `BRAKE`, `ENG`, and `FUEL` annunciator strip.
 - **Speed Limit & Odo, GPS Nav Bar & Infotainment Bar:** Shared pursuit navigation and trip suite.
+
+</details>
+
+### 8. Trains — Dedicated Locomotive Cab Cockpit *(New in `v2.3.0`)*
+
+Four genuinely bespoke **Locomotive Control Stands** (Swiss 180° arched rail dome & ETCS DMI on `Default`, 80s Vice Monorail neon tube console on `Coastline`, armored octagonal heavy-freight PTC desk on `Street Scene`, and a 1960s German TEE Deuta-Hasler square tachograph & ICE notch ruler on `Bauhaus GT`) paired with our optional native **Railroad Engineer** immersion module.
+
+<p align="center">
+<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/Train-Digital-v2.jpg" alt="Train Digital Dashboard" width="49%" />
+<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/Train-Analog-v2.jpg" alt="Train Analog Dashboard" width="49%" />
+</p>
+
+<details>
+<summary>View all 4 Train modules &amp; live telemetry details</summary>
+
+- **Loco Speed, Notch Gate & Westinghouse Air-Brake (`0–90 PSI`):** Live speed, yellow target-speed setpoint bug, mechanical throttle notch (`N8..N1 / IDLE / BRK / EMER`), `FWD / N / REV` reverser indicator, and Westinghouse brake-pipe pressure manometer.
+- **Consist, Track Grade `%` & 3-Lens Railway Signal Mast:** Live tilting locomotive & trailing consist silhouette with carriage count, real-time track grade `%`, and a 3-lens signal mast reacting live to cab state (Green `CLEAR LINE`, Amber `SERV BRAKE` / `REVERSE LINE`, Red `E-BRAKE HOLD`).
+- **Cab Signal Annunciators:** Dedicated `E-BRK`, `HORN`, `REV`, `BRK`, and `AIR` locomotive warning strip.
+- **Infotainment Bar:** Shared radio, clock, compass, and temperature.
 
 </details>
 
@@ -242,7 +261,7 @@ High-contrast pursuit gauges with live **Peak Speed Capture**, animated **Code 2
 
 ## Four Structurally Unique Themes
 
-Not "the same box in 4 paint colors" — every theme has its own **distinct silhouette, geometry, and separate Analog & Digital layouts** across all 7 vehicle domains with full `20%`–`100%` translucent glass opacity scaling (and you can mix themes freely on individual widgets):
+Not "the same box in 4 paint colors" — every theme has its own **distinct silhouette, geometry, and separate Analog & Digital layouts** across all 8 vehicle domains with full `20%`–`100%` translucent glass opacity scaling and **automatic per-vehicle / per-class speedometer dial scaling** (and you can mix themes freely on individual widgets):
 
 1. **Default:** Minimal architectural monochrome — unboxed floating matte-obsidian circular dials with continuous smooth sweep arcs & thin crescent wings (Analog), and sharp hairline-divided dark-glass cards with smooth bars (Digital).
 2. **Coastline:** Smoked-glass Vice synthwave — unboxed dual-concentric neon rings with skewed 7-segment LCD numerals, orbiting side-ear arc wings & corner mini-cards (Analog), and heavy-radius `r=18` smoked-glass pills with recessed square-LED strips & glowing liquid tubes (Digital) *(Land analog dial inspired by LiquidIce's Coastline Speedometer, included with permission)*.
@@ -253,10 +272,10 @@ Not "the same box in 4 paint colors" — every theme has its own **distinct silh
 
 ## Built-In Driving & Immersion Suite
 
-Six optional driving QoL features running natively on the same script fiber with zero cross-mod conflicts *(all default to **Off** so standalone mods never double-run — remove overlapping standalone mods before enabling here)*, plus built-in **Zero-Keybind Code 2 / Code 3 Siren Control** in emergency vehicles:
+Seven optional driving QoL features running natively on the same script fiber with zero cross-mod conflicts *(all default to **Off** so standalone mods never double-run — remove overlapping standalone mods before enabling here; sub-settings stay neatly collapsed until their parent feature is turned **On**)*:
 
-- **Zero-Keybind Code 2 / Code 3 Sirens (Emergency Vehicles):** Uses your normal horn button (`LS` / `E`) — **Single Tap** toggles `OFF <-> CODE 3`, **Double-Tap** drops into silent lights-only **Code 2**, **Hold in Code 2** gives a momentary Code 3 siren burst (returning to Code 2 on release), and **Hold in `OFF`** keeps the normal horn.
-- **Emergency Make Way (Code 2 vs. Code 3):** In **Code 2**, same-lane traffic ahead smoothly shifts into an open lane; in **Code 3** (or a momentary burst), traffic parts wide and cross-traffic halts at intersections.
+- **Railroad Engineer — Driveable Trains *(New in `v2.3.0`)*:** Hold Enter Vehicle (`F` / `Y`) near a slow/stopped train (or while riding on its roof matching speed) to take the locomotive cab — `W/RT` & `S/LT` set target cruise speed (`0–126 km/h` / `0–78 mph`) with weighty locomotive inertia, hold **`Space` / `A`** (rebindable) for the **Emergency Air-Brake** (with built-in Westinghouse pneumatic air-dump & steel rail-screech audio), tap **`R` / `X`** (rebindable) for **Reverser (`FWD`/`REV`)**, and press **`H` / `LS`** for the **Locomotive Whistle**. Disables forced AI station stops while driving, and automatically restores the NPC engineer to pull abandoned trains smoothly away once you walk `> 65m` clear. *(Note: rail crossings and drawbridges remain on the game's automated schedules.)*
+- **Emergency Code 2/3 & Make Way (Unified Toggle):** When **On**, upgrades your existing horn button (`LS` / `E`) in emergency vehicles with zero extra keybinds (**Single Tap** `OFF <-> CODE 3`, **Double-Tap** silent lights-only **Code 2**, **Hold in Code 2** momentary Code 3 burst, **Hold in `OFF`** vanilla horn) paired with differentiated traffic yielding (smooth same-lane shift in Code 2, full traffic parting & intersection halts in Code 3). When **Off**, sirens stay 100% vanilla and the Emergency HUD simplifies to `STANDBY` / `SIREN ON`.
 - **Auto Indicators:** GPS-guided automatic turn signals at upcoming junctions, forks, and exits with live **Signal Warn Time** tuning.
 - **Immersive Brake Lights:** Keeps brake lights illuminated realistically while stopped at traffic lights or idling.
 - **Radio Volume Control:** Adjust in-car radio volume on the fly (hold your **Radio Volume Key** [default `Q`, live-rebindable to any key or `None` in **Menu -> Immersion**] + `Up`/`Down` on keyboard, `D-Pad Left` + `Y`/`B` on controller, or the live menu slider).
@@ -286,11 +305,11 @@ Need gas, a safehouse, or a shop mid-drive without losing your long-distance way
 
 ### 5-Tab Quick Menu
 - **Profiles / Presets:**
-  - **Classic `Profiles` Mode (Default):** Master toggle, 7-domain Vehicle Profile selector (**Land**, **Sea**, **Planes**, **Helicopters**, **Motorcycles**, **Commercial**, **Emergency**), **Land Class Presets** mode switcher, Edit Layout launcher, Opacity (`20%`–`100%`), Set All Styles / Themes, per-module Visibility / Style / Theme / Scale, and Reset Defaults.
-  - **Optional `Presets` Mode:** Enabling **Land Class Presets** replaces `Profiles` with a unified **`Presets`** tab featuring Master HUD On/Off, Disable, a live `CURRENT VEHICLE` banner, and a scrollable list of all **17 vehicle classes** with inline `On/Off`, `Edit`, and `Reset` buttons. Stored separately in `1World-Dashboard-Presets.ini`.
-- **My Garage (Always Available):** Lists all owned and garaged vehicles across playable characters with live model names, plates, `LIVE` badge, and inline `Edit` / `Reset` buttons. Stored cleanly in `1World-Dashboard-Garage.ini` and auto-cleaned if sold.
-- **Display:** Land units (`KM/H` or `MPH`), Max Gauge Speed, Sea/Air units (Knots/Feet or Match Land), **EV Cluster Mode** (`Auto` / `Off` / `Always (Preview)`), Preview on Foot, Hide in Cinematics / First Person, and Nitro visibility.
-- **Immersion:** Individual toggles and live tuning for all 6 built-in Driving & Immersion features.
+  - **Classic `Profiles` Mode (Default):** Master toggle, 8-domain Vehicle Profile selector (**Land**, **Sea**, **Planes**, **Helicopters**, **Motorcycles**, **Commercial**, **Emergency**, **Trains**), **Land Class Presets** mode switcher, Edit Layout launcher, Opacity (`20%`–`100%`), Set All Styles / Themes, per-module Visibility / Style / Theme / Scale, and Reset Defaults.
+  - **Optional `Presets` Mode:** Enabling **Land Class Presets** replaces `Profiles` with a unified **`Presets`** tab featuring Master HUD On/Off, Disable, a live `CURRENT VEHICLE` banner, and a scrollable list of all **18 vehicle classes** with inline `On/Off`, `Edit`, and `Reset` buttons. Stored separately in `1World-Dashboard-Presets.ini`.
+- **My Garage (Always Available):** Lists all owned and garaged vehicles across playable characters with live model names, plates, `LIVE` badge, and inline `Edit` / `Reset` buttons. Stored cleanly in `1World-Dashboard-Garage.ini` with reload-save-safe persistence.
+- **Display:** Land units (`KM/H` or `MPH` — speedometer dial ranges auto-scale cleanly to every vehicle and grow dynamically on the fly!), Sea/Air units (Knots/Feet or Match Land), **EV Cluster Mode** (`Auto` / `Off` / `Always (Preview)`), Preview on Foot, Hide in Cinematics / First Person, and Nitro visibility.
+- **Immersion:** Individual toggles and collapsible live tuning/keybinds for all 7 built-in Driving & Immersion features.
 - **System:** Installed version, Update Checker toggle, one-click **Open GitHub Releases** & **Report a Bug (GitHub Issues)** buttons, live Keyboard & Controller Combo rebinding for both menus, Active Renderer readout, and compatibility switches.
 
 ### Interactive `128x72` Layout Editor
@@ -303,7 +322,7 @@ Click **Edit** on any Profile, Class Preset, or Owned Vehicle to open the intera
 - `T` **Theme:** Cycle Theme (selected module or all)
 - `A` **Link All / One:** Switch `S` or `T` between all clusters vs. single
 - `H` **Hide / Show:** Hide or restore the selected module
-- `V` **Domain:** Cycle across all 7 vehicle domains *(locked to vehicle when editing in `My Garage`)*
+- `V` **Domain:** Cycle across all 8 vehicle domains *(locked to vehicle when editing in `My Garage`)*
 - `G` **Snap:** Toggle pixel-flush grid snapping
 - `F` **Hidden:** Show/hide ghost outlines for hidden modules
 - `Tab` / `X`: Cycle selected module
@@ -331,7 +350,7 @@ Click **Edit** on any Profile, Class Preset, or Owned Vehicle to open the intera
 
 ### Updating From an Earlier Version
 - **Drop-In Update:** Replace only `1World-Dashboard.asi` in your plugins folder and keep your existing `1World-Dashboard.ini`, `1World-Dashboard-Odometer.ini`, `1World-Dashboard-Presets.ini`, and `1World-Dashboard-Garage.ini` — all saved layouts, class presets, garage overrides, keybinds, controller combos, and odometers carry over automatically.
-- **Optional Immersion Cleanup:** All 6 built-in Immersion features default to **Off**. Remove any standalone copies before enabling the integrated versions in **Menu -> Immersion**.
+- **Optional Immersion Cleanup:** All 7 built-in Immersion features default to **Off**. Remove any standalone copies (including `railroad_engineer.luau`) before enabling the integrated versions in **Menu -> Immersion**.
 
 ---
 
@@ -355,4 +374,5 @@ Click **Edit** on any Profile, Class Preset, or Owned Vehicle to open the intera
 - **Tencer386** — Community feature suggestion behind **Vehicle Class Presets**.
 - **LoronsoDev & SpurgtFuglen** *(MIT License)* — Auto Indicators, Immersive Brake Lights, and Radio Volume Control.
 - **nilszh** *(MIT License)* — Emergency Make Way.
+- **The Railroad Engineer authors** *(MIT License)* — Driveable train foundation behind the native **Railroad Engineer** module.
 - See [`CREDITS.txt`](CREDITS.txt) and [`THIRD-PARTY-LICENSES.txt`](THIRD-PARTY-LICENSES.txt) for full acknowledgments and third-party MIT license notices.
