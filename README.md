@@ -1,8 +1,8 @@
 <p align="center">
-<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/1world_dashboard_v2_banner.jpg" alt="1World-Dashboard v2 Banner" width="100%" />
+<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/1world_dashboard_v25_banner.jpg" alt="1World-Dashboard v2.5* Banner" width="100%" />
 </p>
 
-<h1 align="center">1World-Dashboard <code>v2.4.0</code></h1>
+<h1 align="center">1World-Dashboard <code>v2.5.0</code></h1>
 
 <p align="center">
 <strong>Every vehicle deserves its own cockpit. Zero FPS stutter. 100% customizable in-game.</strong><br />
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-<sub>Jump to: <a href="#roadmap--upcoming-releases">Roadmap</a> &middot; <a href="#screenshots--dedicated-cockpits">Screenshots</a> &middot; <a href="#customization-that-scales-with-you">3-Layer Customization</a> &middot; <a href="#four-structurally-unique-themes">Themes</a> &middot; <a href="#built-in-driving--immersion-suite">Immersion &amp; Pit-Stop GPS</a> &middot; <a href="#controls--layout-editor">Controls</a> &middot; <a href="#installation--requirements">Install</a></sub>
+<sub>Jump to: <a href="#roadmap--upcoming-releases">Roadmap</a> &middot; <a href="#screenshots--dedicated-cockpits">Screenshots</a> &middot; <a href="#customization-that-scales-with-you">3-Layer Customization</a> &middot; <a href="#fifteen-structurally-unique-themes">15 Themes</a> &middot; <a href="#built-in-driving--immersion-suite">Immersion &amp; Pit-Stop GPS</a> &middot; <a href="#controls--layout-editor">Controls</a> &middot; <a href="#installation--requirements">Install</a></sub>
 </p>
 
 ---
@@ -30,32 +30,34 @@ Tired of a futuristic supercar dash breaking immersion in your rusty beater — 
 **1World-Dashboard** replaces all of that with one lightweight `.asi` plugin built to match *how you actually play*:
 
 - **Minimalist?** Strip it down to a single sleek, translucent speedometer in 10 seconds inside the `PageDown` menu.
-- **Immersion junkie?** Get **8 purpose-built cockpits** (Cars & auto-detected EVs, Motorcycles, Commercial Rigs, Emergency Cruisers, Boats, Planes, Helicopters, and Trains / Locomotive Cabs), **4 completely different themes** in both **Analog & Digital**, automatic per-vehicle speedometer dial scaling, and **100% live drag-and-drop customization**.
-- **Style every ride differently:** Run one layout per vehicle type, enable **18 Vehicle Class Presets** (so your Muscle cars look nothing like your Supercars), or open **`My Garage`** to give any specific car you own its own signature cockpit.
-- **Built-in driving immersion (all optional & Off by default):** Native **Autopilot & Free Cruise** (4 modes, Pit-Stop auto-park & bespoke per-theme GPS Nav integration), driveable **Railroad Engineer** trains (with Emergency Air-Brake + built-in Westinghouse air-dump & rail-screech audio), unified **Emergency Code 2/3 & Make Way**, Auto Indicators, Immersive Brake Lights, Flash-to-Pass, On-Screen 3D GPS Arrows, Radio Volume Control, and a `PageUp` **Quick Pit-Stop Secondary GPS** that never erases your main waypoint.
+- **Immersion junkie?** Get **8 purpose-built cockpits** (Cars & auto-detected EVs, Motorcycles, Commercial Rigs, Emergency Cruisers, Boats, Planes, Helicopters, and Trains / Locomotive Cabs), **15 completely different themes** in both **Analog & Digital**, automatic per-vehicle speedometer dial scaling, and **100% live drag-and-drop customization**.
+- **Style every ride differently:** Run one layout per vehicle type, enable **18 Vehicle Class Presets** (so your rusted beaters run `Rustbelt`, your Muscle cars run `Retro Chrome`, your JDM tuners run `Tokyo 88`, and your Supercars run `Corsa` or `Apex F1`), or open **`My Garage`** to give any specific car you own its own signature cockpit.
+- **Built-in driving immersion (all optional & Off by default):** Native **Autopilot & Free Cruise** (4 modes, Pit-Stop auto-park & bespoke per-theme GPS Nav integration across all 15 themes), driveable **Railroad Engineer** trains (with Emergency Air-Brake + built-in Westinghouse air-dump & rail-screech audio), unified **Emergency Code 2/3 & Make Way**, Auto Indicators, Immersive Brake Lights, Flash-to-Pass, On-Screen 3D GPS Arrows, Radio Volume Control, and a `PageUp` **Quick Pit-Stop Secondary GPS** that never erases your main waypoint.
 - **Zero FPS or Frame Gen stutter:** Renders natively in-process on VISE `v0.9.8+` DX12 with automatic **HDR10 / scRGB** compositing — no external overlay windows fighting DirectFlip or VRR.
 
 > [!TIP]
-> **New in `v2.4.0`:** Native **Autopilot & Free Cruise** (`Menu -> Immersion`, Off by default, wheeled road vehicles only) — instant-toggle self-driving (`J` / `RB + RS`) and live mode cycling (`K` / `RB + LS`) across **4 curated modes** (`Calm`, `Normal`, `Fast`, `Extreme`), scenic Free Cruise when no waypoint is set, **Quick Pit-Stop** auto-park & disengage synergy, smooth pedal takeover, and **8 bespoke per-theme × Analog/Digital GPS Nav Bar integrations**. See [`CHANGELOG.md`](CHANGELOG.md) for the full history.
+> **New in `v2.5.0`:** **Major Theme Expansion — 15 Structurally Unique Themes Total** (11 brand-new themes: `Phosphor 84`, `Autobahn`, `Corsa`, `Cyber 86`, `Nordic Glass`, `Rustbelt`, `Retro Chrome`, `Apex F1`, `Outback`, `Tactical MIL`, and `Tokyo 88`) architected **domain-first** across every single vehicle type + EV + GPS Autopilot in both Analog & Digital, paired with new live theme color-swatch dots and `(X/15)` counters in the Quick Menu & Layout Editor! See [`CHANGELOG.md`](CHANGELOG.md) for the full history.
 
-*Official downloads are **GitHub Releases** and **[gta6-mods.io](https://gta6-mods.io/mods/1world-dashboard)** only. Please send all bug reports and feature ideas to [GitHub Issues](https://github.com/1World-Studios/1World-Dashboard/issues).*
+*Official downloads are **GitHub Releases** and **[gta6-mods.io](https://gta6-mods.io/mods/1world-dashboard)** only. Please send all bug reports to [GitHub Issues](https://github.com/1World-Studios/1World-Dashboard/issues) and feature/theme ideas to [GitHub Discussions](https://github.com/1World-Studios/1World-Dashboard/discussions/categories/ideas).*
 
 ---
 
 ## Roadmap & Upcoming Releases
 
-- **`v2.5.0` — Major Theme Expansion *(In Design)*:** Expanding from 4 launch themes to **10–15 total structurally unique themes** across every vehicle domain (each with genuinely distinct Analog & Digital silhouettes).
+`v2.5.0` completes the flagship **8-Domain + 15-Theme + Immersion** milestone! From here, future releases will be shaped directly by community feedback:
 
-Have an idea for a future release or a theme you'd love to see? Share and upvote suggestions in [GitHub Discussions (Ideas)](https://github.com/1World-Studios/1World-Dashboard/discussions/categories/ideas) — or report bugs in [GitHub Issues](https://github.com/1World-Studios/1World-Dashboard/issues)!
+- **`v2.6.0+` — Community-Driven Polish, Widgets & Theme Additions:** Ongoing refinements, additional cockpit telemetry where natives allow, and top-upvoted ideas from the community.
+
+Have an idea for a future feature, widget, or theme aesthetic? Share and upvote suggestions in **[GitHub Discussions (Ideas)](https://github.com/1World-Studios/1World-Dashboard/discussions/categories/ideas)** — or report bugs in **[GitHub Issues](https://github.com/1World-Studios/1World-Dashboard/issues)**!
 
 ---
 
 ## Customization That Scales With You
 
-Start simple and go as deep as you want — every single widget can be dragged on a `128x72` snap grid, resized (`50%`–`220%`), opacity-tuned (`20%` translucent glass to `100%` solid), hidden, or given its own independent **Theme** and **Analog / Digital** style:
+Start simple and go as deep as you want — every single widget can be dragged on a `128x72` snap grid, resized (`50%`–`220%`), opacity-tuned (`20%` translucent glass to `100%` solid), hidden, or given its own independent **Theme (15 choices)** and **Analog / Digital** style:
 
 1. **Out of the Box — 8 Dedicated Profiles:** Works immediately on install. Land Cars (with automatic Petrol vs. EV swap), Motorcycles, Commercial Rigs, Emergency Cruisers, Boats, Planes, Helicopters, and Trains each keep their own independent layout, styling, and auto-scaled speedometer dial range.
-2. **Want Variety by Car Class? — Vehicle Class Presets (Optional):** Flip on **Class Presets** (suggested by **Tencer386**) to style all **18 vehicle classes** independently — run analog `Bauhaus GT` on Classics & Muscle, sleek digital `Street Scene` on Supercars, and neon `Coastline` on Sports cars. Stored in its own `.ini` so toggling it off restores your original setup instantly.
+2. **Want Variety by Car Class? — Vehicle Class Presets (Optional):** Flip on **Class Presets** (suggested by **Tencer386**) to style all **18 vehicle classes** independently — run `Retro Chrome` on Muscle & Classics, `Rustbelt` on Vans & Utility, `Tokyo 88` on Sports, `Outback` on Off-Road, `Corsa` or `Apex F1` on Supercars, and `Tactical MIL` on Planes & Helicopters. Stored in its own `.ini` so toggling it off restores your original setup instantly.
 3. **Want Your Personal Ride to Feel Truly Yours? — `My Garage` (Always Available):** Open the **`My Garage`** tab to see every vehicle you own or store in a garage across all playable characters. Every car inherits your Profile or Class Preset until you click **Edit** to give that exact owned car its own bespoke cockpit (random NPC cars of the same model stay untouched).
 
 <details>
@@ -89,7 +91,7 @@ Start simple and go as deep as you want — every single widget can be dragged o
 </p>
 
 <p align="center">
-<em>Note: These overview sheets show just a small sample — <strong>every single vehicle cockpit in-game includes both Analog and Digital versions across all 4 themes</strong> (<code>Default</code>, <code>Coastline</code>, <code>Street Scene</code>, and <code>Bauhaus GT</code>), and you can mix themes and styles per individual widget.</em>
+<em>Note: These overview sheets show just a small sample — <strong>every single vehicle cockpit in-game includes both Analog and Digital versions across all 15 themes</strong> (see the <a href="#fifteen-structurally-unique-themes">15 Themes</a> section below for full Analog &amp; Digital cross-domain matrices), and you can mix themes and styles per individual widget.</em>
 </p>
 
 ### 1. Land Vehicles — Petrol & Auto-Detected EV Split
@@ -111,17 +113,17 @@ Classic petrol gauges for combustion cars, automatically swapping to a dedicated
 
 - **Primary Speed Cluster (Petrol & Dedicated EV):**
   - **Petrol:** Full speedometer (`KM/H` or `MPH`), RPM & redline, gear, fuel, engine health, conditional nitrous, and live throttle & brake/handbrake pressure gauges (supports XInput, DualSense, DualShock, non-XInput controllers, and custom keybinds).
-  - **Electric Vehicles:** Automatically swaps to a dedicated **EV Primary Cluster** across all 4 themes (Analog & Digital) featuring a live **bidirectional Power / Regen `kW` gauge**, **`P / R / N / D` drive selector**, **Battery `%` SOC**, and **`EV READY` / regen charge feedback** (configurable via **EV Cluster Mode** in **Menu -> Display**).
+  - **Electric Vehicles:** Automatically swaps to a dedicated **EV Primary Cluster** across all 15 themes (Analog & Digital) featuring a live **bidirectional Power / Regen `kW` gauge**, **`P / R / N / D` drive selector**, **Battery `%` SOC**, and **`EV READY` / regen charge feedback** (configurable via **EV Cluster Mode** in **Menu -> Display**).
 - **Dash Warnings:** Vector automotive ISO telltales for all 4 Headlight modes (Off, Low Beam Green, High Beam Blue, and Automatic Yellow matching the in-game controls), Parking Brake (`P`), Door Lock / Ajar, and TPMS Tire Pressure.
 - **Speed Limit & Perf:** Live road speed limit sign with `KM/H` or `MPH` units (highlights when speeding), cumulative odometer (auto-saved per owned vehicle in `1World-Dashboard-Odometer.ini`; session-only for NPC cars), and automotive lateral G-load / slip.
 - **Infotainment Bar:** Live in-game radio station names with smooth horizontal scrolling (and clean `RADIO OFF` display), in-game clock, compass heading, and ambient temperature.
-- **GPS Nav Bar:** Live distance-to-destination and turn-by-turn maneuver guidance (street turns, U-turns, keep left/right forks, highway exits, and merges), plus a clean `NO ROUTE` / `SET WAYPOINT` state and an accent yellow `PIT STOP` badge when a Secondary Pit-Stop route is active. Replaces the native GPS bar above the minimap (disable the native bar in the game's **Settings -> UI**).
+- **GPS Nav Bar:** Live distance-to-destination and turn-by-turn maneuver guidance (street turns, U-turns, keep left/right forks, highway exits, and merges), clean `NO ROUTE` / `SET WAYPOINT` state, accent yellow `PIT STOP` badge when a Secondary Pit-Stop route is active, and bespoke per-theme Autopilot status integration across all 15 themes when Autopilot is enabled. Replaces the native GPS bar above the minimap (disable the native bar in the game's **Settings -> UI**).
 
 </details>
 
 ### 2. Sea Vehicles — Boats & Watercraft
 
-Nautical knot logs, rotating compass & live heel inclinometer, scrolling seabed depth sonar with shallow-water alerts, and live helm switches.
+Nautical knot logs, marine throttle/trim helm quadrants, rotating compass & live heel inclinometer, scrolling seabed depth sonar with shallow-water alerts, and live helm switches.
 
 <p align="center">
 <img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/Boat-Digital-v2.jpg" alt="Sea Digital Dashboard" width="49%" />
@@ -131,7 +133,7 @@ Nautical knot logs, rotating compass & live heel inclinometer, scrolling seabed 
 <details>
 <summary>View all 5 Sea modules &amp; live telemetry details</summary>
 
-- **Marine Knot Log & Propulsion:** Authentic nautical speed log (`Knots` default, or match Land units), RPM, throttle & trim gauges, and Fuel, Engine, and Hull integrity meters.
+- **Marine Knot Log & Propulsion:** Authentic nautical speed log (`Knots` default, or match Land units), propeller RPM, throttle & trim lever quadrants, and Fuel, Engine, and Hull integrity meters.
 - **Marine Compass & Heel:** Rotating compass rose / heading tape with live boat heel (list) inclinometer.
 - **Depth Sounder & Conditions:** Live scrolling seabed depth sonar contour / fathometer with shallow-water alerts, swell height, and wind speed.
 - **Helm Controls:** Live Anchor (`Anchored` / `Anchor`) and Engine (`On` / `Off`) marine helm switches.
@@ -141,7 +143,7 @@ Nautical knot logs, rotating compass & live heel inclinometer, scrolling seabed 
 
 ### 3. Planes — Fixed-Wing Aircraft
 
-Authentic aviation instrumentation with `KIAS` airspeed, live pitch/roll Artificial Horizon, Altimeter & VSI, HSI heading tape, 3-Green landing gear, and transparent collimated fighter HUDs on `Street Scene` Digital.
+Authentic aviation instrumentation with V-speed `KIAS` airspeed, live pitch/roll Artificial Horizon, Altimeter & VSI, HSI heading tape, 3-Green landing gear, and transparent collimated fighter HUDs on `Street Scene` & `Tactical MIL` Digital.
 
 <p align="center">
 <img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/Plane-Digital-v2.jpg" alt="Plane Digital Dashboard" width="49%" />
@@ -151,7 +153,7 @@ Authentic aviation instrumentation with `KIAS` airspeed, live pitch/roll Artific
 <details>
 <summary>View all 6 Plane modules &amp; live telemetry details</summary>
 
-- **Airspeed Indicator (`KIAS`):** Aviation ASI dial with V-speed arcs (Analog) or vertical scrolling glass-cockpit / transparent collimated fighter HUD `KIAS` tape (Digital).
+- **Airspeed Indicator (`KIAS`):** Aviation ASI dial with V-speed color arcs (Analog) or vertical scrolling glass-cockpit / transparent collimated fighter HUD `KIAS` tape (Digital).
 - **Artificial Horizon (`ADI`):** Live pitch & roll gyro horizon (Analog) or glass-cockpit / synthwave CRT / transparent collimated fighter HUD pitch ladder (Digital).
 - **Altimeter & VSI:** Dual-hand Altimeter + VSI dial (Analog) or vertical scrolling Altitude tape (`ASL` + Radar `AGL`) with VSI climb/sink scale and `PULL UP` alerts (Digital).
 - **Heading Tape / HSI:** Aviation HSI compass rose (Analog) or top scrolling heading tape with wind readout (Digital).
@@ -172,8 +174,8 @@ Split cleanly from fixed-wing planes with Main Rotor `NR%` / Torque / Collective
 <details>
 <summary>View all 6 Helicopter modules &amp; live telemetry details</summary>
 
-- **Rotor & Torque Cluster:** Dedicated rotorcraft instrumentation displaying live **Main Rotor `NR%`**, **Torque `%`**, **Collective `%`**, and **`KIAS`** across all 4 themes (Analog & Digital).
-- **2D Hover & Drift Vector Scope:** Real-time forward/lateral horizontal drift scope (`FWD` / `LAT` velocity vector + Radar `AGL`), featuring a true transparent collimated gunship hover HUD in Street Scene Digital and a 3D synthwave perspective drift grid in Coastline Digital.
+- **Rotor & Torque Cluster:** Dedicated rotorcraft instrumentation displaying live **Main Rotor `NR%`**, **Torque `%`**, **Collective `%`**, and **`KIAS`** across all 15 themes (Analog & Digital).
+- **2D Hover & Drift Vector Scope:** Real-time forward/lateral horizontal drift scope (`FWD` / `LAT` velocity vector + Radar `AGL`), featuring true transparent collimated gunship hover HUDs in Street Scene & Tactical MIL Digital and a 3D synthwave perspective drift grid in Coastline Digital.
 - **Radar `AGL` / `ASL` Altimeter & VSI:** Aviation altimeter and vertical speed indicator tailored for low-altitude rotorcraft ops.
 - **Heading & Wind:** Aviation HSI compass rose or scrolling heading tape with live wind speed.
 - **Rotorcraft Caution Panel:** Dedicated `LOW NR`, `LOW ALT`, `ENG`, and `TRQ` master cautions paired with **Fuel**, **Main Rotor**, and **Tail Rotor** health meters.
@@ -183,7 +185,7 @@ Split cleanly from fixed-wing planes with Main Rotor `NR%` / Torque / Collective
 
 ### 5. Motorcycles — Dedicated Rider Cockpit
 
-High-revving **14,000 RPM** superbike cluster with shift lights, a live tilting **Lean Angle & Wheelie Pitch** inclinometer (with peak L/R lean tracking), and compact front/rear tire warnings.
+High-revving **14,000 RPM** superbike handlebar cluster with shift lights, a live tilting **Lean Angle & Wheelie Pitch** inclinometer (with peak L/R lean tracking), and compact front/rear tire warnings.
 
 <p align="center">
 <img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/Moto-Digital-v2.jpg" alt="Motorcycle Digital Dashboard" width="49%" />
@@ -202,7 +204,7 @@ High-revving **14,000 RPM** superbike cluster with shift lights, a live tilting 
 
 ### 6. Commercial — Heavy Rigs, Semis & Tow Trucks
 
-Low-RPM `0–3,000 RPM` heavy diesel tachometer with eco-torque band, Air-Brake `PSI`, and a live tilting rig silhouette tracking **Road Grade `%`** slope and **Trailer / Tow Hitch Lock**.
+Low-RPM `0–3,000 RPM` heavy diesel tachometer with eco-torque band, dedicated `0–120 PSI` Air-Brake gauge, and a live tilting rig silhouette tracking **Road Grade `%`** slope and **Trailer / Tow Hitch Lock**.
 
 <p align="center">
 <img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/Commercial-Digital-v2.jpg" alt="Commercial Digital Dashboard" width="49%" />
@@ -212,7 +214,7 @@ Low-RPM `0–3,000 RPM` heavy diesel tachometer with eco-torque band, Air-Brake 
 <details>
 <summary>View all 6 Commercial modules &amp; live telemetry details</summary>
 
-- **Diesel Speed, Low-RPM Tach & Air-Brake Cluster:** Authentic **`0–3,000 RPM`** heavy diesel tachometer with green eco-torque band, live **Air-Brake `PSI`** pressure gauge, speed, gear, fuel, and engine health.
+- **Diesel Speed, Low-RPM Tach & Air-Brake Cluster:** Authentic **`0–3,000 RPM`** heavy diesel tachometer with green eco-torque band, live **`0–120 PSI` Air-Brake** pressure gauge, speed, heavy gear, fuel, and engine health.
 - **Trailer / Tow Hitch & Road Grade `%`:** Live tilting semi-rig / tow-truck silhouette showing real-time **Road Grade `%`** uphill/downhill slope plus live **Trailer / Tow Hitch Locked** status.
 - **Heavy Rig Warnings:** Dedicated `TRAILER`, `P-BRK`, `LIGHTS`, `ENG`, `FUEL`, and `TYRE` annunciator strip.
 - **Speed Limit & Odo, GPS Nav Bar & Infotainment Bar:** Shared highway navigation and trip suite.
@@ -238,9 +240,9 @@ High-contrast pursuit gauges with live **Peak Speed Capture**, animated lightbar
 
 </details>
 
-### 8. Trains — Dedicated Locomotive Cab Cockpit *(New in `v2.3.0`)*
+### 8. Trains — Dedicated Locomotive Cab Cockpit
 
-Four genuinely bespoke **Locomotive Control Stands** (Swiss 180° arched rail dome & ETCS DMI on `Default`, 80s Vice Monorail neon tube console on `Coastline`, armored octagonal heavy-freight PTC desk on `Street Scene`, and a 1960s German TEE Deuta-Hasler square tachograph & ICE notch ruler on `Bauhaus GT`) paired with our optional native **Railroad Engineer** immersion module.
+Full 4-zone **Locomotive Control Stands** tailored across all 15 themes (mechanical throttle notch gate, railway tachograph dome / ETCS DMI + target speed bug, Westinghouse `0–90 PSI` manometer, and `FWD/N/REV` reverser) paired with our optional native **Railroad Engineer** immersion module.
 
 <p align="center">
 <img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/Train-Digital-v2.jpg" alt="Train Digital Dashboard" width="49%" />
@@ -259,14 +261,42 @@ Four genuinely bespoke **Locomotive Control Stands** (Swiss 180° arched rail do
 
 ---
 
-## Four Structurally Unique Themes
+## Fifteen Structurally Unique Themes
 
-Not "the same box in 4 paint colors" — every theme has its own **distinct silhouette, geometry, and separate Analog & Digital layouts** across all 8 vehicle domains with full `20%`–`100%` translucent glass opacity scaling and **automatic per-vehicle / per-class speedometer dial scaling** (and you can mix themes freely on individual widgets):
+Not "the same box in 15 paint colors" — every single theme is architected **domain-first** across all 8 vehicle cockpits + EV + GPS Autopilot with genuinely distinct silhouettes, materials, and separate **Analog & Digital** layouts, full `20%`–`100%` translucent glass opacity scaling, automatic per-vehicle speedometer dial scaling, and live color-swatch `(X/15)` browsing in the menu and Layout Editor:
 
-1. **Default:** Minimal architectural monochrome — unboxed floating matte-obsidian circular dials with continuous smooth sweep arcs & thin crescent wings (Analog), and sharp hairline-divided dark-glass cards with smooth bars (Digital).
-2. **Coastline:** Smoked-glass Vice synthwave — unboxed dual-concentric neon rings with skewed 7-segment LCD numerals, orbiting side-ear arc wings & corner mini-cards (Analog), and heavy-radius `r=18` smoked-glass pills with recessed square-LED strips & glowing liquid tubes (Digital) *(Land analog dial inspired by LiquidIce's Coastline Speedometer, included with permission)*.
-3. **Street Scene:** Cyber-track motorsport & tactical avionics — unboxed steel-navy hubs topped by 6-sided chamfered LED crowns & hollow-center Racing Orange needles (Analog), beveled `TechBracket` chamfered-octagon inner bays (Digital), and true transparent collimated HUDs for Planes & Helicopters.
-4. **Bauhaus GT:** Dark charcoal-slate endurance racing precision — open asymmetric interlocking dark-slate dials joined by bold `3px` Warm Cream contours, floating 90° quarter-fan sub-gauges & ruler bars (Analog), and dark-slate cards with kinked 3-level rising endurance ribbons, `4px` cream L-brackets, inverted solid Warm Cream / Signal Red status blocks & 15°-slanted strips (Digital).
+| # | Theme | Era / Aesthetic | Analog & Digital Identity |
+|---|---|---|---|
+| **1** | **Default** | Minimal Architectural Monochrome | Floating obsidian smooth-arc dials & crescent wings (A) / hairline dark-glass cards (D) |
+| **2** | **Coastline** | Vice Synthwave Smoked-Glass | Dual-concentric neon rings, 7-seg LCD & orbiting side-ears (A) / `r=18` smoked pills & LED strips (D) *(Land dial inspired by LiquidIce)* |
+| **3** | **Street Scene** | Cyber-Track Motorsport & Avionics | Steel-navy hub, 6-LED crown & orange needle (A) / chamfered `TechBracket` bays & collimated Air/Heli HUD (D) |
+| **4** | **Bauhaus GT** | Dark-Slate Endurance Precision | Asymmetric interlocking dark dials with `3px` cream contours & quarter-fans (A) / kinked 3-level ribbon & inverted cream blocks (D) |
+| **5** | **Phosphor 84** | 80s Phosphor-Green CRT | Sweeping open top fan-arc speedo over an S-curve wave tach (A) / boxed 7-seg & S-curve vertical equalizer (D) |
+| **6** | **Autobahn** | Modern German Virtual Cockpit | Brushed-silver twin rings with RS-Crimson redline wedges & rim pointers (A) / 45° angled "Hockey-Stick" rising tach (D) |
+| **7** | **Corsa** | Italian Exotic Hex-Carbon | Hex-carbon glass, multi-pass Ice-Cyan halo, 4 light-slashes & slanted Rosso gear (A) / angular Italian hex cockpit (D) |
+| **8** | **Cyber 86** | 80s Corvette C4 / Retro Digital | Interlocking open C-arcs with zero closed circles & flaring wedge fuel bar (A) / emerald & crimson boxed VFD matrix (D) |
+| **9** | **Nordic Glass** | Minimalist Scandinavian EV | Airy frosted slate ring with dual-tone cyan/amber arc & eco-sage bar (A) / wide tapered panoramic glass wing (D) |
+| **10** | **Rustbelt** | Beaters, Hoopties & Workhorses | Riveted matte oil-black enamel dial, warm dim tungsten glow & stubby orange needles (A) / 90s olive-amber dot-matrix LCD with bezel LEDs (D) |
+| **11** | **Retro Chrome** | 60s/70s Muscle & Classics | Twin brushed metallic chrome pods, ivory numeral rings & crimson sword needles (A) / turquoise & amber VFD under smoked-acrylic hood (D) |
+| **12** | **Apex F1** | GT3 & Formula Motorsport | High-vis GT3 racing-yellow chronometer & overhanging 15-LED rainbow shift brow (A) / carbon Formula steering-wheel grid & inverted Gear (D) |
+| **13** | **Outback** | Off-Road 4x4 & Overland | Knurled compass-bezel dial, desert-sand ticks, tritium pips & inclinometer (A) / rugged basalt overland trail computer (D) |
+| **14** | **Tactical MIL** | Military Cockpit & Night-Vision | Vintage screw-lug gunmetal steam gauges with yellow/black hazard striping (A) / frameless collimated phosphor-green NVG HUD (D) |
+| **15** | **Tokyo 88** | 80s/90s JDM Drift & Touge | Bright pearl-white Defi/Nismo pod with dark carbon sun-visor hood & vermilion needle (A) / 12° italic-sheared rainbow equalizer & ghosted zeros (D) |
+
+<details>
+<summary><strong>Preview All 11 New Themes Across Every Vehicle Domain (Analog &amp; Digital Matrices)</strong></summary>
+
+<p align="center">
+<strong>Analog Cross-Domain Matrix (Themes 5–15 × All Vehicle Domains)</strong><br />
+<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/v25_matrix_analog_92.jpg" alt="1World-Dashboard v2.5.0 Analog Cross-Domain Matrix" width="100%" />
+</p>
+
+<p align="center">
+<strong>Digital Cross-Domain Matrix (Themes 5–15 × All Vehicle Domains)</strong><br />
+<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/v25_matrix_digital_92.jpg" alt="1World-Dashboard v2.5.0 Digital Cross-Domain Matrix" width="100%" />
+</p>
+
+</details>
 
 ---
 
@@ -274,9 +304,8 @@ Not "the same box in 4 paint colors" — every theme has its own **distinct silh
 
 Eight optional driving QoL features running natively on the same script fiber with zero cross-mod conflicts *(all default to **Off** so standalone mods never double-run — remove overlapping standalone mods before enabling here; sub-settings stay neatly collapsed until their parent feature is turned **On**)*:
 
-- **Autopilot & Free Cruise — Road Vehicles Only *(New in `v2.4.0`)*:** Instant-toggle self-driving (`J` / `RB + RS`, live-rebindable) and on-the-fly mode cycling (`K` / `RB + LS`, live-rebindable) across **4 curated modes**: `Calm` (`50 km/h`, lane-locked & obeys lights), `Normal` (`70 km/h`, obeys lights), `Fast` (`110 km/h`, lane-safe same-direction overtaking), and `Extreme` (`160 km/h`, aggressive queue passing & runs red lights). Engaging with no waypoint enters **Free Cruise** (automatically transitioning if you set a waypoint or Quick Pit-Stop), routing to a **Quick Pit-Stop** parks cleanly and **auto-disengages** while preserving your primary waypoint, pressing any pedal immediately restores manual control, and each of the 4 themes integrates its own bespoke Autopilot bay into the **GPS Nav Bar** (hidden completely when Off). Safely restricted to the driver seat of wheeled road vehicles only.
-
-- **Railroad Engineer — Driveable Trains *(New in `v2.3.0`)*:** Hold Enter Vehicle (`F` / `Y`) near a slow/stopped train (or while riding on its roof matching speed) to take the locomotive cab — `W/RT` & `S/LT` set target cruise speed (`0–126 km/h` / `0–78 mph`) with weighty locomotive inertia, hold **`Space` / `A`** (rebindable) for the **Emergency Air-Brake** (with built-in Westinghouse pneumatic air-dump & steel rail-screech audio), tap **`R` / `X`** (rebindable) for **Reverser (`FWD`/`REV`)**, and press **`H` / `LS`** for the **Locomotive Whistle**. Disables forced AI station stops while driving, and automatically restores the NPC engineer to pull abandoned trains smoothly away once you walk `> 65m` clear. *(Note: rail crossings and drawbridges remain on the game's automated schedules.)*
+- **Autopilot & Free Cruise — Road Vehicles Only:** Instant-toggle self-driving (`J` / `RB + RS`, live-rebindable) and on-the-fly mode cycling (`K` / `RB + LS`, live-rebindable) across **4 curated modes**: `Calm` (`50 km/h`, lane-locked & obeys lights), `Normal` (`70 km/h`, obeys lights), `Fast` (`110 km/h`, lane-safe same-direction overtaking), and `Extreme` (`160 km/h`, aggressive queue passing & runs red lights). Engaging with no waypoint enters **Free Cruise** (automatically transitioning if you set a waypoint or Quick Pit-Stop), routing to a **Quick Pit-Stop** parks cleanly and **auto-disengages** while preserving your primary waypoint, pressing any pedal immediately restores manual control, and all 15 themes integrate their own bespoke Autopilot bay into the **GPS Nav Bar** (hidden completely when Off). Safely restricted to the driver seat of wheeled road vehicles only.
+- **Railroad Engineer — Driveable Trains:** Hold Enter Vehicle (`F` / `Y`) near a slow/stopped train (or while riding on its roof matching speed) to take the locomotive cab — `W/RT` & `S/LT` set target cruise speed (`0–126 km/h` / `0–78 mph`) with weighty locomotive inertia, hold **`Space` / `A`** (rebindable) for the **Emergency Air-Brake** (with built-in Westinghouse pneumatic air-dump & steel rail-screech audio), tap **`R` / `X`** (rebindable) for **Reverser (`FWD`/`REV`)**, and press **`H` / `LS`** for the **Locomotive Whistle**. Disables forced AI station stops while driving, and automatically restores the NPC engineer to pull abandoned trains smoothly away once you walk `> 65m` clear. *(Note: rail crossings and drawbridges remain on the game's automated schedules.)*
 - **Emergency Code 2/3 & Make Way (Unified Toggle):** When **On**, upgrades your existing horn button (`LS` / `E`) in emergency vehicles with zero extra keybinds (**Single Tap** `OFF <-> CODE 3`, **Double-Tap** silent lights-only **Code 2**, **Hold in Code 2** momentary Code 3 burst, **Hold in `OFF`** vanilla horn) paired with differentiated traffic yielding (smooth same-lane shift in Code 2, full traffic parting & intersection halts in Code 3). When **Off**, sirens stay 100% vanilla and the Emergency HUD simplifies to `STANDBY` / `SIREN ON`.
 - **Auto Indicators:** GPS-guided automatic turn signals at upcoming junctions, forks, and exits with live **Signal Warn Time** tuning.
 - **Immersive Brake Lights:** Keeps brake lights illuminated realistically while stopped at traffic lights or idling.
@@ -300,14 +329,14 @@ Need gas, a safehouse, or a shop mid-drive without losing your long-distance way
 
 - **Open Quick Menu:** Press **`PageDown`** anytime in-game *(rebindable live to any key or optional 1–2 button controller combo inside **Menu -> System** — works with Keyboard, Mouse, XInput, and DualSense / DualShock)*.
 - **5-Tab Menu:** `Profiles` *(or `Presets` when Class Presets = ON)* · `My Garage` · `Display` · `Immersion` · `System`. Switch tabs with `Q` / `E`, `LB` / `RB`, or click; press `I` / `Y` or click `[i]` for plain-English Info cards.
-- **Smart Auto-Hide & Performance:** Only appears while driving or piloting (hides as a passenger) and automatically hides during pause menus, maps, cutscenes, cinematics, optional first-person view, Phone, and game wheels. Runs natively in-process on **VISE `v0.9.8+` DX12** (`ABI 1.10`) with automatic **HDR10 / scRGB** support and seamless fallback on older setups, plus a lightweight silent-when-offline GitHub update notifier.
+- **Smart Auto-Hide & Performance:** Only appears while driving or piloting (hides as a passenger) and automatically hides during pause menus, maps, cutscenes, cinematics, optional first-person view, Phone, in-vehicle NPC interaction prompts, and game wheels. Runs natively in-process on **VISE `v0.9.8+` DX12** (`ABI 1.10`) with automatic **HDR10 / scRGB** support and seamless fallback on older setups, plus a lightweight silent-when-offline GitHub update notifier.
 
 <details>
 <summary><strong>Full 5-Tab Breakdown &amp; <code>128x72</code> Layout Editor Controls</strong></summary>
 
 ### 5-Tab Quick Menu
 - **Profiles / Presets:**
-  - **Classic `Profiles` Mode (Default):** Master toggle, 8-domain Vehicle Profile selector (**Land**, **Sea**, **Planes**, **Helicopters**, **Motorcycles**, **Commercial**, **Emergency**, **Trains**), **Land Class Presets** mode switcher, Edit Layout launcher, Opacity (`20%`–`100%`), Set All Styles / Themes, per-module Visibility / Style / Theme / Scale, and Reset Defaults.
+  - **Classic `Profiles` Mode (Default):** Master toggle, 8-domain Vehicle Profile selector (**Land**, **Sea**, **Planes**, **Helicopters**, **Motorcycles**, **Commercial**, **Emergency**, **Trains**), **Land Class Presets** mode switcher, Edit Layout launcher, Opacity (`20%`–`100%`), Set All Styles / Themes (with live color-swatch dot & `(X/15)` counter), per-module Visibility / Style / Theme / Scale, and Reset Defaults.
   - **Optional `Presets` Mode:** Enabling **Land Class Presets** replaces `Profiles` with a unified **`Presets`** tab featuring Master HUD On/Off, Disable, a live `CURRENT VEHICLE` banner, and a scrollable list of all **18 vehicle classes** with inline `On/Off`, `Edit`, and `Reset` buttons. Stored separately in `1World-Dashboard-Presets.ini`.
 - **My Garage (Always Available):** Lists all owned and garaged vehicles across playable characters with live model names, plates, `LIVE` badge, and inline `Edit` / `Reset` buttons. Stored cleanly in `1World-Dashboard-Garage.ini` with reload-save-safe persistence.
 - **Display:** Land units (`KM/H` or `MPH` — speedometer dial ranges auto-scale cleanly to every vehicle and grow dynamically on the fly!), Sea/Air units (Knots/Feet or Match Land), **EV Cluster Mode** (`Auto` / `Off` / `Always (Preview)`), Preview on Foot, Hide in Cinematics / First Person, and Nitro visibility.
@@ -321,7 +350,7 @@ Click **Edit** on any Profile, Class Preset, or Owned Vehicle to open the intera
 - `R` **Scale:** Resize the selected module (`50%`–`220%`)
 - `O` **Opacity:** Adjust background opacity (`20%`–`100%`)
 - `S` **Style:** Toggle Analog / Digital (selected or all)
-- `T` **Theme:** Cycle Theme (selected module or all)
+- `T` **Theme:** Cycle all 15 Themes with live swatch & `(X/15)` counter (selected module or all)
 - `A` **Link All / One:** Switch `S` or `T` between all clusters vs. single
 - `H` **Hide / Show:** Hide or restore the selected module
 - `V` **Domain:** Cycle across all 8 vehicle domains *(locked to vehicle when editing in `My Garage`)*
@@ -374,6 +403,7 @@ Click **Edit** on any Profile, Class Preset, or Owned Vehicle to open the intera
 
 - **LiquidIce** — [Coastline Speedometer](https://gta6-mods.fr/en/coastline-speedometer/): Original inspiration and Coastline Land analog dial design (included with permission).
 - **Tencer386** — Community feature suggestion behind **Vehicle Class Presets**.
+- **Matt** — Visual design inspiration behind 5 of the `v2.5.0` themes (`Phosphor 84`, `Autobahn`, `Corsa`, `Cyber 86`, and `Nordic Glass`).
 - **LoronsoDev & SpurgtFuglen** *(MIT License)* — Auto Indicators, Immersive Brake Lights, and Radio Volume Control.
 - **nilszh** *(MIT License)* — Emergency Make Way.
 - **The Railroad Engineer authors** *(MIT License)* — Driveable train foundation behind the native **Railroad Engineer** module.
