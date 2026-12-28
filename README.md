@@ -289,12 +289,12 @@ Not "the same box in 15 paint colors" — every single theme is architected **do
 
 <p align="center">
 <strong>Analog Cross-Domain Matrix (Themes 5–15 × All Vehicle Domains)</strong><br />
-<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/v25_matrix_analog_92_v2.jpg" alt="1World-Dashboard v2.5.0 Analog Cross-Domain Matrix" width="100%" />
+<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/v25_matrix_analog_92_v3.jpg" alt="1World-Dashboard v2.5.0 Analog Cross-Domain Matrix" width="100%" />
 </p>
 
 <p align="center">
 <strong>Digital Cross-Domain Matrix (Themes 5–15 × All Vehicle Domains)</strong><br />
-<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/v25_matrix_digital_92_v2.jpg" alt="1World-Dashboard v2.5.0 Digital Cross-Domain Matrix" width="100%" />
+<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/v25_matrix_digital_92_v3.jpg" alt="1World-Dashboard v2.5.0 Digital Cross-Domain Matrix" width="100%" />
 </p>
 
 </details>
