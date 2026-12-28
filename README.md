@@ -104,15 +104,17 @@ Start simple and go as deep as you want — every single widget can be dragged o
 ## Screenshots & Dedicated Cockpits
 
 <p align="center">
-<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/v2_preview_1_road_ev.png" alt="1World-Dashboard Road Cockpits and EV Split" width="100%" />
+<strong>All 15 Core Themes × All 8 Dedicated Vehicle Cockpits — Analog</strong><br />
+<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/v30_all15_matrix_analog.jpg" alt="1World-Dashboard v3.0.0 — All 15 Core Themes Across All 8 Vehicle Cockpits (Analog)" width="100%" />
 </p>
 
 <p align="center">
-<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/v2_preview_2_air_heli_sea.png" alt="1World-Dashboard Helicopters, Planes and Sea Cockpits" width="100%" />
+<strong>All 15 Core Themes × All 8 Dedicated Vehicle Cockpits — Digital</strong><br />
+<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/v30_all15_matrix_digital.jpg" alt="1World-Dashboard v3.0.0 — All 15 Core Themes Across All 8 Vehicle Cockpits (Digital)" width="100%" />
 </p>
 
 <p align="center">
-<em>Note: These overview sheets show just a small sample — <strong>every single vehicle cockpit in-game includes both Analog and Digital versions across all 15 Core themes</strong> (plus any external Theme DLC Packs you install!), and you can mix themes and styles per individual widget.</em>
+<em>Every single vehicle cockpit in-game includes both <strong>Analog and Digital</strong> versions across all <strong>15 Core themes</strong> (plus any external Theme DLC Packs you install!), and you can freely mix themes, packs, and styles per individual widget.</em>
 </p>
 
 ### 1. Land Vehicles — Petrol & Auto-Detected EV Split
@@ -304,20 +306,7 @@ Not "the same box in 15 paint colors" — every single theme in the built-in **`
 | **14** | **Tactical MIL** | Military Cockpit & Night-Vision | Vintage screw-lug gunmetal steam gauges with yellow/black hazard striping (A) / frameless collimated phosphor-green NVG HUD (D) |
 | **15** | **Tokyo 88** | 80s/90s JDM Drift & Touge | Bright pearl-white Defi/Nismo pod with dark carbon sun-visor hood & vermilion needle (A) / 12° italic-sheared rainbow equalizer & ghosted zeros (D) |
 
-<details>
-<summary><strong>Preview Themes 5–15 Across Every Vehicle Domain (Analog &amp; Digital Matrices)</strong></summary>
-
-<p align="center">
-<strong>Analog Cross-Domain Matrix (Themes 5–15 × All Vehicle Domains)</strong><br />
-<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/v25_matrix_analog_92_v3.jpg" alt="1World-Dashboard Analog Cross-Domain Matrix" width="100%" />
-</p>
-
-<p align="center">
-<strong>Digital Cross-Domain Matrix (Themes 5–15 × All Vehicle Domains)</strong><br />
-<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/v25_matrix_digital_92_v3.jpg" alt="1World-Dashboard Digital Cross-Domain Matrix" width="100%" />
-</p>
-
-</details>
+> *See all 15 themes side-by-side across every vehicle cockpit in the **[All-15 Analog & Digital Master Matrices](#screenshots--dedicated-cockpits)** above!*
 
 ---
 
