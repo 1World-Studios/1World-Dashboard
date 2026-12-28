@@ -1,3 +1,20 @@
+### v2.4.0 — Native Autopilot & Free Cruise + Bespoke Per-Theme GPS Nav Integration
+- **Native `Autopilot & Free Cruise` Immersion Module (`Menu -> Immersion -> Autopilot & Free Cruise`, Off by Default):**
+  - Adapted natively in C++ from MIT-licensed *Piloto Automatico* (`Copyright (c) 2026 Matiasdelbulla` — full MIT notice in `THIRD-PARTY-LICENSES.txt`) with instant-toggle gameplay controls, scenic Free Cruise, Quick Pit-Stop synergy, and bespoke per-theme HUD integration:
+  - **Strict Road-Vehicle & Driver-Seat Gating:** Exclusively runs from the driver seat of wheeled road vehicles (`Land`, `Motorcycle`, `Commercial`, `Emergency`). Safely refuses Planes, Helicopters, Boats, Jetskis, Trains, Bicycles, and passenger seats with a clear toast.
+  - **4 Curated Driving Modes (`Calm`, `Normal`, `Fast`, `Extreme`):** `Calm` (`50 km/h`, stays in lane & obeys red lights), `Normal` (`70 km/h`, obeys lights & changes lanes naturally), `Fast` (`110 km/h`, obeys lights & performs lane-safe same-direction overtakes), and `Extreme` (`160 km/h`, runs red lights & overtakes queues using LOS-verified lane checks).
+  - **Instant Zero-F-Key Live-Rebindable Controls:** Toggle Autopilot (`J` / `RB + RS`) and Cycle Driving Mode live on the fly (`K` / `RB + LS`) — both live-rebindable under collapsible `Immersion` sub-settings, with automatic horn / look-behind / handbrake combo guarding so shortcuts never misfire or self-cancel.
+  - **Free Cruise + Live Waypoint + Quick Pit-Stop Auto-Park Synergy:** Engaging with no waypoint enters **Free Cruise** (scenic roam at your chosen mode, switching automatically to routing if you drop a waypoint or pick a Pit-Stop). Routing to a **Quick Pit-Stop** (`PageUp`) parks cleanly on arrival and **automatically disengages Autopilot** while preserving your primary waypoint so the car stays put while you step out.
+  - **Smooth Armed-Pedal Takeover & Integrated Turn Signals:** Pressing gas, brake, or handbrake after engagement immediately restores manual control without ejecting you (`CLEAR_PED_TASKS`), and built-in turn signals coordinate cleanly with `Auto Indicators`.
+- **8 Bespoke Per-Theme × Analog/Digital GPS Nav Bar Integrations:**
+  - Completely hidden when `Immersion -> Autopilot & Free Cruise` is **Off**.
+  - When **On**, each of the 4 themes renders its own distinct native Autopilot bay inside the existing GPS Nav Bar (zero copy-paste pills, full `20%–100%` opacity scaling) — displaying live mode & standby/engaged state plus a custom dual-chevron icon and live target **`PACE`** speed (`KM/H` or `MPH`) during Free Cruise:
+    - **Default:** Detached floating hairline top monochrome capsule (Analog) / flush hairline-divided vertical column with `2px` bottom rail (Digital).
+    - **Coastline:** Orbiting upper-right curved neon ear pod with 4 square Vice LEDs (Analog) / recessed smoked-glass pill slot with 4 glowing horizontal LED pips (Digital).
+    - **Street Scene:** Bottom-left chamfered tactical telemetry bay `AP-01..04` (Analog) / tri-bay cyber-HUD console with mode-colored outer wing caps (Digital).
+    - **Bauhaus GT:** Flush-stamped inverted Warm Cream rally plaque with Roman numerals `AP I..IV` (Analog) / matching `15°`-slanted parallelogram flag (Digital).
+  - Paired with a subtle 2.3-second dark-glass status toast on engage, mode cycle, manual takeover, arrival, or unsupported vehicle.
+
 ### v2.3.1 — In-Vehicle Interaction Menu Auto-Hide & Flash-to-Pass Headlight State Fix
 - **Auto-Hide Dashboard During In-Vehicle NPC / Environment Interaction Menu:** Hooked `PLAYER::_IS_PLAYER_INTERACTIVE_FOCUSING` (works on both controller and keyboard) alongside `D-Pad Up` hold detection (`>= 220ms` with `150ms` release grace, leaving quick taps for the phone untouched) so the dashboard cleanly hides out of the way whenever the bottom-right NPC/environment interaction prompt menu is opened from inside a vehicle and pops right back on release.
 - **Fixed `Flash-to-Pass` Headlight Behavior Across All 4 Headlight Modes:**

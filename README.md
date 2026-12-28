@@ -2,7 +2,7 @@
 <img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/1world_dashboard_v2_banner.jpg" alt="1World-Dashboard v2 Banner" width="100%" />
 </p>
 
-<h1 align="center">1World-Dashboard <code>v2.3.1</code></h1>
+<h1 align="center">1World-Dashboard <code>v2.4.0</code></h1>
 
 <p align="center">
 <strong>Every vehicle deserves its own cockpit. Zero FPS stutter. 100% customizable in-game.</strong><br />
@@ -32,11 +32,11 @@ Tired of a futuristic supercar dash breaking immersion in your rusty beater — 
 - **Minimalist?** Strip it down to a single sleek, translucent speedometer in 10 seconds inside the `PageDown` menu.
 - **Immersion junkie?** Get **8 purpose-built cockpits** (Cars & auto-detected EVs, Motorcycles, Commercial Rigs, Emergency Cruisers, Boats, Planes, Helicopters, and Trains / Locomotive Cabs), **4 completely different themes** in both **Analog & Digital**, automatic per-vehicle speedometer dial scaling, and **100% live drag-and-drop customization**.
 - **Style every ride differently:** Run one layout per vehicle type, enable **18 Vehicle Class Presets** (so your Muscle cars look nothing like your Supercars), or open **`My Garage`** to give any specific car you own its own signature cockpit.
-- **Built-in driving immersion (all optional & Off by default):** Driveable **Railroad Engineer** trains (with Emergency Air-Brake + built-in Westinghouse air-dump & rail-screech audio), unified **Emergency Code 2/3 & Make Way**, Auto Indicators, Immersive Brake Lights, Flash-to-Pass, On-Screen 3D GPS Arrows, Radio Volume Control, and a `PageUp` **Quick Pit-Stop Secondary GPS** that never erases your main waypoint.
+- **Built-in driving immersion (all optional & Off by default):** Native **Autopilot & Free Cruise** (4 modes, Pit-Stop auto-park & bespoke per-theme GPS Nav integration), driveable **Railroad Engineer** trains (with Emergency Air-Brake + built-in Westinghouse air-dump & rail-screech audio), unified **Emergency Code 2/3 & Make Way**, Auto Indicators, Immersive Brake Lights, Flash-to-Pass, On-Screen 3D GPS Arrows, Radio Volume Control, and a `PageUp` **Quick Pit-Stop Secondary GPS** that never erases your main waypoint.
 - **Zero FPS or Frame Gen stutter:** Renders natively in-process on VISE `v0.9.8+` DX12 with automatic **HDR10 / scRGB** compositing — no external overlay windows fighting DirectFlip or VRR.
 
 > [!TIP]
-> **New in `v2.3.1`:** Auto-hides the dashboard cleanly whenever the in-vehicle NPC / environment interaction menu (`D-Pad Up` hold / interact focus) is open, and fixes **Flash-to-Pass** across all 4 headlight modes (**Off**, **Manual Low Beam**, **Manual High Beam**, and **Auto Day/Night**) so lights flash from Off and always return cleanly to their exact previous state. Building on `v2.3.0`'s **8th Vehicle Domain (Trains / Locomotive Cab)**, native **Railroad Engineer**, and **Auto-Scaling Speedometer Dials** — see [`CHANGELOG.md`](CHANGELOG.md) for the full history.
+> **New in `v2.4.0`:** Native **Autopilot & Free Cruise** (`Menu -> Immersion`, Off by default, wheeled road vehicles only) — instant-toggle self-driving (`J` / `RB + RS`) and live mode cycling (`K` / `RB + LS`) across **4 curated modes** (`Calm`, `Normal`, `Fast`, `Extreme`), scenic Free Cruise when no waypoint is set, **Quick Pit-Stop** auto-park & disengage synergy, smooth pedal takeover, and **8 bespoke per-theme × Analog/Digital GPS Nav Bar integrations**. See [`CHANGELOG.md`](CHANGELOG.md) for the full history.
 
 *Official downloads are **GitHub Releases** and **[gta6-mods.io](https://gta6-mods.io/mods/1world-dashboard)** only. Please send all bug reports and feature ideas to [GitHub Issues](https://github.com/1World-Studios/1World-Dashboard/issues).*
 
@@ -44,7 +44,6 @@ Tired of a futuristic supercar dash breaking immersion in your rusty beater — 
 
 ## Roadmap & Upcoming Releases
 
-- **`v2.4.0` — Native Autopilot & Free Cruise *(In Development)*:** Optional instant-toggle road autopilot & scenic Free Cruise (wheeled road vehicles only) adapted from MIT-licensed *Piloto Automatico* (`Matiasdelbulla`), featuring **4 curated driving modes** (`Calm`, `Normal`, `Fast`, `Extreme`), live-rebindable zero-F-key keyboard & 1–2 button controller shortcuts, smooth pedal takeover, **Quick Pit-Stop** auto-park & disengage synergy, and bespoke per-theme **GPS Nav Bar** integration across all 4 themes (Analog & Digital).
 - **`v2.5.0` — Major Theme Expansion *(In Design)*:** Expanding from 4 launch themes to **10–15 total structurally unique themes** across every vehicle domain (each with genuinely distinct Analog & Digital silhouettes).
 
 Have an idea for a future release or a theme you'd love to see? Share and upvote suggestions in [GitHub Discussions (Ideas)](https://github.com/1World-Studios/1World-Dashboard/discussions/categories/ideas) — or report bugs in [GitHub Issues](https://github.com/1World-Studios/1World-Dashboard/issues)!
@@ -273,7 +272,9 @@ Not "the same box in 4 paint colors" — every theme has its own **distinct silh
 
 ## Built-In Driving & Immersion Suite
 
-Seven optional driving QoL features running natively on the same script fiber with zero cross-mod conflicts *(all default to **Off** so standalone mods never double-run — remove overlapping standalone mods before enabling here; sub-settings stay neatly collapsed until their parent feature is turned **On**)*:
+Eight optional driving QoL features running natively on the same script fiber with zero cross-mod conflicts *(all default to **Off** so standalone mods never double-run — remove overlapping standalone mods before enabling here; sub-settings stay neatly collapsed until their parent feature is turned **On**)*:
+
+- **Autopilot & Free Cruise — Road Vehicles Only *(New in `v2.4.0`)*:** Instant-toggle self-driving (`J` / `RB + RS`, live-rebindable) and on-the-fly mode cycling (`K` / `RB + LS`, live-rebindable) across **4 curated modes**: `Calm` (`50 km/h`, lane-locked & obeys lights), `Normal` (`70 km/h`, obeys lights), `Fast` (`110 km/h`, lane-safe same-direction overtaking), and `Extreme` (`160 km/h`, aggressive queue passing & runs red lights). Engaging with no waypoint enters **Free Cruise** (automatically transitioning if you set a waypoint or Quick Pit-Stop), routing to a **Quick Pit-Stop** parks cleanly and **auto-disengages** while preserving your primary waypoint, pressing any pedal immediately restores manual control, and each of the 4 themes integrates its own bespoke Autopilot bay into the **GPS Nav Bar** (hidden completely when Off). Safely restricted to the driver seat of wheeled road vehicles only.
 
 - **Railroad Engineer — Driveable Trains *(New in `v2.3.0`)*:** Hold Enter Vehicle (`F` / `Y`) near a slow/stopped train (or while riding on its roof matching speed) to take the locomotive cab — `W/RT` & `S/LT` set target cruise speed (`0–126 km/h` / `0–78 mph`) with weighty locomotive inertia, hold **`Space` / `A`** (rebindable) for the **Emergency Air-Brake** (with built-in Westinghouse pneumatic air-dump & steel rail-screech audio), tap **`R` / `X`** (rebindable) for **Reverser (`FWD`/`REV`)**, and press **`H` / `LS`** for the **Locomotive Whistle**. Disables forced AI station stops while driving, and automatically restores the NPC engineer to pull abandoned trains smoothly away once you walk `> 65m` clear. *(Note: rail crossings and drawbridges remain on the game's automated schedules.)*
 - **Emergency Code 2/3 & Make Way (Unified Toggle):** When **On**, upgrades your existing horn button (`LS` / `E`) in emergency vehicles with zero extra keybinds (**Single Tap** `OFF <-> CODE 3`, **Double-Tap** silent lights-only **Code 2**, **Hold in Code 2** momentary Code 3 burst, **Hold in `OFF`** vanilla horn) paired with differentiated traffic yielding (smooth same-lane shift in Code 2, full traffic parting & intersection halts in Code 3). When **Off**, sirens stay 100% vanilla and the Emergency HUD simplifies to `STANDBY` / `SIREN ON`.
@@ -310,7 +311,7 @@ Need gas, a safehouse, or a shop mid-drive without losing your long-distance way
   - **Optional `Presets` Mode:** Enabling **Land Class Presets** replaces `Profiles` with a unified **`Presets`** tab featuring Master HUD On/Off, Disable, a live `CURRENT VEHICLE` banner, and a scrollable list of all **18 vehicle classes** with inline `On/Off`, `Edit`, and `Reset` buttons. Stored separately in `1World-Dashboard-Presets.ini`.
 - **My Garage (Always Available):** Lists all owned and garaged vehicles across playable characters with live model names, plates, `LIVE` badge, and inline `Edit` / `Reset` buttons. Stored cleanly in `1World-Dashboard-Garage.ini` with reload-save-safe persistence.
 - **Display:** Land units (`KM/H` or `MPH` — speedometer dial ranges auto-scale cleanly to every vehicle and grow dynamically on the fly!), Sea/Air units (Knots/Feet or Match Land), **EV Cluster Mode** (`Auto` / `Off` / `Always (Preview)`), Preview on Foot, Hide in Cinematics / First Person, and Nitro visibility.
-- **Immersion:** Individual toggles and collapsible live tuning/keybinds for all 7 built-in Driving & Immersion features.
+- **Immersion:** Individual toggles and collapsible live tuning/keybinds for all 8 built-in Driving & Immersion features.
 - **System:** Installed version, Update Checker toggle, one-click **Open GitHub Releases** & **Report a Bug (GitHub Issues)** buttons, live Keyboard & Controller Combo rebinding for both menus, Active Renderer readout, and compatibility switches.
 
 ### Interactive `128x72` Layout Editor
@@ -351,7 +352,7 @@ Click **Edit** on any Profile, Class Preset, or Owned Vehicle to open the intera
 
 ### Updating From an Earlier Version
 - **Drop-In Update:** Replace only `1World-Dashboard.asi` in your plugins folder and keep your existing `1World-Dashboard.ini`, `1World-Dashboard-Odometer.ini`, `1World-Dashboard-Presets.ini`, and `1World-Dashboard-Garage.ini` — all saved layouts, class presets, garage overrides, keybinds, controller combos, and odometers carry over automatically.
-- **Optional Immersion Cleanup:** All 7 built-in Immersion features default to **Off**. Remove any standalone copies (including `railroad_engineer.luau`) before enabling the integrated versions in **Menu -> Immersion**.
+- **Optional Immersion Cleanup:** All 8 built-in Immersion features default to **Off**. Remove any standalone copies (including `railroad_engineer.luau` or standalone autopilot/auto-drive `.asi` plugins) before enabling the integrated versions in **Menu -> Immersion**.
 
 ---
 
@@ -376,4 +377,5 @@ Click **Edit** on any Profile, Class Preset, or Owned Vehicle to open the intera
 - **LoronsoDev & SpurgtFuglen** *(MIT License)* — Auto Indicators, Immersive Brake Lights, and Radio Volume Control.
 - **nilszh** *(MIT License)* — Emergency Make Way.
 - **The Railroad Engineer authors** *(MIT License)* — Driveable train foundation behind the native **Railroad Engineer** module.
+- **Matiasdelbulla** *(MIT License)* — *Piloto Automatico* native autopilot & lane-aware overtaking foundation behind **Autopilot & Free Cruise**.
 - See [`CREDITS.txt`](CREDITS.txt) and [`THIRD-PARTY-LICENSES.txt`](THIRD-PARTY-LICENSES.txt) for full acknowledgments and third-party MIT license notices.

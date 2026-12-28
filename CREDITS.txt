@@ -1,4 +1,4 @@
-1World-Dashboard v2.3.0 — Credits & Acknowledgments
+1World-Dashboard v2.4.0 — Credits & Acknowledgments
 ===================================================
 
 CORE INSPIRATION & COASTLINE THEME CREDIT
@@ -42,6 +42,13 @@ license text are preserved in THIRD-PARTY-LICENSES.txt):
    (expanded in v2.3.0 with relative-speed boarding, weighty train physics,
    Emergency Air-Brake with built-in pneumatic & rail-screech audio, locomotive
    whistle, disabled forced station braking, and abandoned-train AI pull-away).
+
+6. Autopilot & Free Cruise — Matiasdelbulla (Piloto Automatico, MIT License)
+   Native autopilot routing, turn-signal planning, and lane-aware overtaking
+   foundation (adapted in v2.4.0 with instant live-rebindable zero-F-key KB and
+   1-2 button controller shortcuts, 4 curated driving modes, scenic Free Cruise
+   when no waypoint is set, Quick Pit-Stop auto-park & disengage synergy, strict
+   wheeled road-vehicle gating, and bespoke per-theme GPS Nav Bar integration).
 
 
 MOD PLATFORM & RUNTIME
