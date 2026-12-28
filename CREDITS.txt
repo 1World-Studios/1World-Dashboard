@@ -1,4 +1,4 @@
-1World-Dashboard v2.5.0 — Credits & Acknowledgments
+1World-Dashboard v3.0.0 — Credits & Acknowledgments
 ===================================================
 
 CORE INSPIRATION & COASTLINE THEME CREDIT
@@ -57,9 +57,11 @@ MOD PLATFORM & RUNTIME
   input coordination, and script runtime for build 1.0.2.1.
 
 
-COMMUNITY SUGGESTIONS & VISUAL INSPIRATION
-------------------------------------------
+COMMUNITY SUGGESTIONS, VISUAL INSPIRATION & THEME DLC ECOSYSTEM
+---------------------------------------------------------------
 - Tencer386 — Community feature suggestion behind Land Vehicle Class Presets
   (introduced in v2.1.0).
-- Matt — Visual design inspiration behind 5 of the v2.5.0 themes (Phosphor 84,
-  Autobahn, Corsa, Cyber 86, and Nordic Glass).
+- Matt — Visual design inspiration behind 5 of the v2.5.0 Core themes
+  (Phosphor 84, Autobahn, Corsa, Cyber 86, and Nordic Glass).
+- 1World-Dashboard-DLC (Companion Open-Source Starter Pack & Creator SDK):
+  https://github.com/1World-Studios/1World-Dashboard-DLC

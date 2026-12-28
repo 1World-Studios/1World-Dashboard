@@ -1,24 +1,25 @@
 <p align="center">
-<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/1world_dashboard_v25_banner.jpg" alt="1World-Dashboard v2.5* Banner" width="100%" />
+<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/1world_dashboard_v3_banner.jpg" alt="1World-Dashboard v3.0 — The DLC Update Banner" width="100%" />
 </p>
 
-<h1 align="center">1World-Dashboard <code>v2.5.0</code></h1>
+<h1 align="center">1World-Dashboard <code>v3.0.0</code></h1>
 
 <p align="center">
-<strong>Every vehicle deserves its own cockpit. Zero FPS stutter. 100% customizable in-game.</strong><br />
+<strong>Every vehicle deserves its own cockpit. Now infinitely extensible with External Theme DLC Packs.</strong><br />
 <em>Built for build <code>1.0.2.1</code> (Windows x64 &middot; VISE / ViceHook)</em>
 </p>
 
 <p align="center">
 <strong><a href="https://github.com/1World-Studios/1World-Dashboard/releases">Download Latest Release (GitHub)</a></strong> &middot;
 <strong><a href="https://gta6-mods.io/mods/1world-dashboard">Download on gta6-mods.io</a></strong> &middot;
+<strong><a href="https://github.com/1World-Studios/1World-Dashboard-DLC">Starter DLC Pack &amp; Creator SDK</a></strong> &middot;
 <a href="https://github.com/1World-Studios/1World-Dashboard/discussions/categories/ideas">Share Ideas (Discussions)</a> &middot;
 <a href="https://github.com/1World-Studios/1World-Dashboard/issues">Report a Bug</a> &middot;
 <a href="https://github.com/1World-Studios/1World-Dashboard/blob/main/CHANGELOG.md">Changelog</a>
 </p>
 
 <p align="center">
-<sub>Jump to: <a href="#roadmap--upcoming-releases">Roadmap</a> &middot; <a href="#screenshots--dedicated-cockpits">Screenshots</a> &middot; <a href="#customization-that-scales-with-you">3-Layer Customization</a> &middot; <a href="#fifteen-structurally-unique-themes">15 Themes</a> &middot; <a href="#built-in-driving--immersion-suite">Immersion &amp; Pit-Stop GPS</a> &middot; <a href="#controls--layout-editor">Controls</a> &middot; <a href="#installation--requirements">Install</a></sub>
+<sub>Jump to: <a href="#external-theme-dlc-packs-new-in-v300">Theme DLC Packs</a> &middot; <a href="#roadmap--upcoming-releases">Roadmap</a> &middot; <a href="#screenshots--dedicated-cockpits">Screenshots</a> &middot; <a href="#customization-that-scales-with-you">3-Layer Customization</a> &middot; <a href="#fifteen-built-in-core-themes">15 Core Themes</a> &middot; <a href="#built-in-driving--immersion-suite">Immersion &amp; Pit-Stop GPS</a> &middot; <a href="#controls--layout-editor">Controls</a> &middot; <a href="#installation--requirements">Install</a></sub>
 </p>
 
 ---
@@ -30,32 +31,51 @@ Tired of a futuristic supercar dash breaking immersion in your rusty beater — 
 **1World-Dashboard** replaces all of that with one lightweight `.asi` plugin built to match *how you actually play*:
 
 - **Minimalist?** Strip it down to a single sleek, translucent speedometer in 10 seconds inside the `PageDown` menu.
-- **Immersion junkie?** Get **8 purpose-built cockpits** (Cars & auto-detected EVs, Motorcycles, Commercial Rigs, Emergency Cruisers, Boats, Planes, Helicopters, and Trains / Locomotive Cabs), **15 completely different themes** in both **Analog & Digital** — adding up to **3.7+ billion unique built-in cockpit combinations** when mixed per module (before even touching scale, opacity, or grid layout!) — automatic per-vehicle speedometer dial scaling, and **100% live drag-and-drop customization**.
+- **Immersion junkie?** Get **8 purpose-built cockpits** (Cars & auto-detected EVs, Motorcycles, Commercial Rigs, Emergency Cruisers, Boats, Planes, Helicopters, and Trains / Locomotive Cabs) and **15 built-in Core themes** in both **Analog & Digital** — already **3.7+ billion unique built-in cockpit combinations** when mixed per module (before even touching scale, opacity, or grid layout) — plus automatic per-vehicle speedometer dial scaling and **100% live drag-and-drop customization**.
+- **Unlimited Personal & Community Customization (New in `v3.0.0`):** Taking those **3.7+ billion** built-in combinations to **literally infinite** — drop external **Theme DLC Packs** (transparent PNG artwork, pure JSON vector clusters, or hybrids) into `plugins\1World-Dashboard-Themes\` to install community packs or craft a **one-of-a-kind custom cockpit built purely for your own personal playthrough** (zero coding required, live in-game **Hot-Reload**, and cross-pack per-widget mixing!).
 - **Style every ride differently:** Run one layout per vehicle type, enable **18 Vehicle Class Presets** (so your rusted beaters run `Rustbelt`, your Muscle cars run `Retro Chrome`, your JDM tuners run `Tokyo 88`, and your Supercars run `Corsa` or `Apex F1`), or open **`My Garage`** to give any specific car you own its own signature cockpit.
-- **Built-in driving immersion (all optional & Off by default):** Native **Autopilot & Free Cruise** (4 modes, Pit-Stop auto-park & bespoke per-theme GPS Nav integration across all 15 themes), driveable **Railroad Engineer** trains (with Emergency Air-Brake + built-in Westinghouse air-dump & rail-screech audio), unified **Emergency Code 2/3 & Make Way**, Auto Indicators, Immersive Brake Lights, Flash-to-Pass, On-Screen 3D GPS Arrows, Radio Volume Control, and a `PageUp` **Quick Pit-Stop Secondary GPS** that never erases your main waypoint.
+- **Built-in driving immersion (all optional & Off by default):** Native **Autopilot & Free Cruise** (4 modes, Pit-Stop auto-park & bespoke per-theme GPS Nav integration across all 15 Core themes), driveable **Railroad Engineer** trains (with Emergency Air-Brake + built-in Westinghouse air-dump & rail-screech audio), unified **Emergency Code 2/3 & Make Way**, Auto Indicators, Immersive Brake Lights, Flash-to-Pass, On-Screen 3D GPS Arrows, Radio Volume Control, and a `PageUp` **Quick Pit-Stop Secondary GPS** that never erases your main waypoint.
 - **Zero FPS or Frame Gen stutter:** Renders natively in-process on VISE `v0.9.8+` DX12 with automatic **HDR10 / scRGB** compositing — no external overlay windows fighting DirectFlip or VRR.
 
 > [!TIP]
-> **New in `v2.5.0`:** **Major Theme Expansion — 15 Structurally Unique Themes Total** (11 brand-new themes: `Phosphor 84`, `Autobahn`, `Corsa`, `Cyber 86`, `Nordic Glass`, `Rustbelt`, `Retro Chrome`, `Apex F1`, `Outback`, `Tactical MIL`, and `Tokyo 88`) architected **domain-first** across every single vehicle type + EV + GPS Autopilot in both Analog & Digital, paired with new live theme color-swatch dots and `(X/15)` counters in the Quick Menu & Layout Editor! See [`CHANGELOG.md`](CHANGELOG.md) for the full history.
+> **New in `v3.0.0` — The External Theme DLC Update:** **1World-Dashboard** now supports drop-in **External Theme DLC Packs** (`plugins\1World-Dashboard-Themes\<PackName>\pack.json`)! Browse packs cleanly via the new conditional **Theme Pack** selector & Layout Editor **`[P] PACK`** chip, mix themes across packs per widget, hot-reload JSON/PNG edits live in-game via **`System -> Reload Theme Packs`**, and download our official open-source **Starter DLC Pack & Creator SDK** at **[1World-Studios/1World-Dashboard-DLC](https://github.com/1World-Studios/1World-Dashboard-DLC)**. See [`CHANGELOG.md`](CHANGELOG.md) for the full history.
 
 *Official downloads are **GitHub Releases** and **[gta6-mods.io](https://gta6-mods.io/mods/1world-dashboard)** only. Please send all bug reports to [GitHub Issues](https://github.com/1World-Studios/1World-Dashboard/issues) and feature/theme ideas to [GitHub Discussions](https://github.com/1World-Studios/1World-Dashboard/discussions/categories/ideas).*
 
 ---
 
+## External Theme DLC Packs (New in `v3.0.0`)
+
+`v3.0.0` turns **1World-Dashboard** into an infinitely customizable dashboard platform — **not just for mod creators publishing public packs, but for any player who wants to build a truly one-of-a-kind cockpit for their own personal playthrough** — while keeping `1World-Dashboard.asi` lightweight, closed-source, and 100% unchanged if you never install a pack:
+
+- **Build Your Own Signature Dash (Personal or Public — Zero Coding):** Want a custom gauge modeled after your real-life car, your own PNG dial art, a personal color scheme, or a bespoke cluster for just your favorite garage car? Edit simple JSON + PNG files right on your PC and see it live in-game — no C++, no compiler, and no need to ever publish it unless you want to share it with the community!
+
+- **Zero UI Clutter Until Needed:** With 0 external packs installed, your Quick Menu and Layout Editor look and work identically to `v2.5.0`. As soon as you drop `1+` pack folders into `plugins\1World-Dashboard-Themes\`, a **`Theme Pack`** selector automatically unlocks in **Quick Menu -> `Profiles`** and as a **`[P] PACK`** chip in the interactive `128x72` Layout Editor!
+- **Cross-Pack Per-Widget Mixing:** Pack switching respects **`Link All / One`** (`[A]`) just like themes — pair a `1World Core` analog speedo with a DLC digital GPS bar or custom EV cluster on the exact same vehicle, across Classic `Profiles`, 18-class `Presets`, and `My Garage`.
+- **PNG + JSON Hybrid & Pure-JSON Engine:** Creators can combine custom transparent PNG dial faces (`ColorMatrix` `20%–100%` opacity scaling), rotating PNG needles, and clipped PNG bars with **18 built-in vector/icon/domain-graphic layer primitives** (7-segment digits, segmented arcs, shift LED rows, auto-scaling speed ticks, conditional Autopilot wings, tilting bikes, semi rigs, and consist trains) — no C++ or compiler required.
+- **Partial-Pack Fallback & Safe Uninstall:** Packs only need to define the widgets they want to customize — undefined domains smoothly inherit the pack's `fallbackTheme`. Deleting a pack folder never breaks or wipes your `.ini` / `Presets.ini` / `Garage.ini` files.
+- **Live Creator Hot-Reload:** PNG assets are loaded into memory without locking files on disk. Edit JSON or save over PNGs while the game is running and click **`Quick Menu -> System -> Reload Theme Packs`** to refresh immediately.
+
+> [!NOTE]
+> **Download the Official Starter DLC Pack & Theme Creator Guide:**
+> Visit our dedicated open-source companion repository **[github.com/1World-Studios/1World-Dashboard-DLC](https://github.com/1World-Studios/1World-Dashboard-DLC)** to grab the ready-to-play **Starter Pack** (`Luxury Brass` PNG+JSON hybrid & `Holo Vector` pure-JSON multi-domain theme) and the complete `THEME-CREATOR-GUIDE.md` reference!
+
+---
+
 ## Roadmap & Upcoming Releases
 
-`v2.5.0` completes the flagship **8-Domain + 15-Theme + Immersion** milestone — and something even bigger is already around the corner:
+`v3.0.0` establishes the complete **8-Domain + 15-Core-Theme + Immersion + External Theme DLC** platform! Going forward:
 
-- **`v3.0.0` — Next Major Milestone *(In Development — Details Coming Soon)*:** A huge customization breakthrough designed to take **1World-Dashboard** far beyond the 15 built-in themes and open up a whole new level of personalization for every player's cockpit. Stay tuned!
-- **Ongoing Polish & Community Ideas:** Refinements, new cockpit telemetry where natives allow, and top-upvoted quality-of-life suggestions from players.
+- **Ongoing Core Updates (`v3.1.0+`):** New native driving immersion QoL modules, newly exposed vehicle telemetry & cockpit widgets, and stability improvements — while preserving full backwards compatibility with `apiVersion: 1` Theme DLC Packs.
+- **Community & Official DLC Packs:** New experimental and community-inspired themes can now ship independently via **[1World-Dashboard-DLC](https://github.com/1World-Studios/1World-Dashboard-DLC)** without bloating the core `.asi`!
 
-Have an idea for a future feature, widget, or theme aesthetic? Share and upvote suggestions in **[GitHub Discussions (Ideas)](https://github.com/1World-Studios/1World-Dashboard/discussions/categories/ideas)** — or report bugs in **[GitHub Issues](https://github.com/1World-Studios/1World-Dashboard/issues)**!
+Have an idea for a future feature, widget, or DLC pack? Share and upvote suggestions in **[GitHub Discussions (Ideas)](https://github.com/1World-Studios/1World-Dashboard/discussions/categories/ideas)** — or report bugs in **[GitHub Issues](https://github.com/1World-Studios/1World-Dashboard/issues)**!
 
 ---
 
 ## Customization That Scales With You
 
-Start simple and go as deep as you want — every single widget can be dragged on a `128x72` snap grid, resized (`50%`–`220%`), opacity-tuned (`20%` translucent glass to `100%` solid), hidden, or given its own independent **Theme (15 choices)** and **Analog / Digital** style:
+Start simple and go as deep as you want — every single widget can be dragged on a `128x72` snap grid, resized (`50%`–`220%`), opacity-tuned (`20%` translucent glass to `100%` solid), hidden, or given its own independent **Theme Pack**, **Theme** (15 Core + unlimited DLC), and **Analog / Digital** style:
 
 1. **Out of the Box — 8 Dedicated Profiles:** Works immediately on install. Land Cars (with automatic Petrol vs. EV swap), Motorcycles, Commercial Rigs, Emergency Cruisers, Boats, Planes, Helicopters, and Trains each keep their own independent layout, styling, and auto-scaled speedometer dial range.
 2. **Want Variety by Car Class? — Vehicle Class Presets (Optional):** Flip on **Class Presets** (suggested by **Tencer386**) to style all **18 vehicle classes** independently — run `Retro Chrome` on Muscle & Classics, `Rustbelt` on Vans & Utility, `Tokyo 88` on Sports, `Outback` on Off-Road, `Corsa` or `Apex F1` on Supercars, and `Tactical MIL` on Planes & Helicopters. Stored in its own `.ini` so toggling it off restores your original setup instantly.
@@ -65,7 +85,7 @@ Start simple and go as deep as you want — every single widget can be dragged o
 <summary><strong>Deep Dive: How Vehicle Class Presets &amp; <code>My Garage</code> Work</strong></summary>
 
 ### Vehicle Class Presets (Optional)
-- **All 18 Vehicle Classes Covered:** Configure an independent theme, Analog/Digital style, opacity, module visibility, scale, and layout for **`Super`**, **`Sports`**, **`Sports Classics`**, **`Muscle`**, **`Coupes`**, **`Sedans`**, **`Compacts`**, **`SUVs`**, **`Off-Road`**, **`Vans`**, **`Utility`**, **`Motorcycles`**, **`Commercial`**, **`Emergency`**, **`Sea`**, **`Planes`**, **`Helicopters`**, and **`Trains`** (Electric Vehicles automatically share their car's class preset while rendering the dedicated EV cluster).
+- **All 18 Vehicle Classes Covered:** Configure an independent theme pack, theme, Analog/Digital style, opacity, module visibility, scale, and layout for **`Super`**, **`Sports`**, **`Sports Classics`**, **`Muscle`**, **`Coupes`**, **`Sedans`**, **`Compacts`**, **`SUVs`**, **`Off-Road`**, **`Vans`**, **`Utility`**, **`Motorcycles`**, **`Commercial`**, **`Emergency`**, **`Sea`**, **`Planes`**, **`Helicopters`**, and **`Trains`** (Electric Vehicles automatically share their car's class preset while rendering the dedicated EV cluster).
 - **Off by Default & Clean `Profiles <-> Presets` Swap:** Fresh installs and upgrades stay in classic **`Profiles`** mode (`ClassPresetsEnabled=0`) so nothing changes unexpectedly. Clicking **`Land Class Presets -> Enable Mode >`** inside `Profiles` opens an explanation & confirmation prompt (with a **Do not show this again** checkbox). Once confirmed, the `Profiles` tab seamlessly turns into **`Presets`**.
 - **Live Vehicle Detection & Inline Controls:** Displays your **Master HUD (`ON/OFF`)** toggle and one-click **Disable** switch at the top, followed by a live **`CURRENT VEHICLE`** strip (with a **`LIVE`** badge highlighting the exact class you are currently sitting in) and a scrollable 18-class list where every row has inline **`On/Off`**, **`Edit`**, and **`Reset`** controls.
 - **Drag-and-Drop Grid Editing (Zero Menu Bloat):** To keep the menu clean without dozens of nested sub-menus, Presets mode edits directly in the interactive `128x72` Layout Editor — with the control bar always pinned at the top of the screen and a **`CURRENTLY EDITING: <CLASS> PRESET`** badge right underneath.
@@ -92,7 +112,7 @@ Start simple and go as deep as you want — every single widget can be dragged o
 </p>
 
 <p align="center">
-<em>Note: These overview sheets show just a small sample — <strong>every single vehicle cockpit in-game includes both Analog and Digital versions across all 15 themes</strong> (see the <a href="#fifteen-structurally-unique-themes">15 Themes</a> section below for full Analog &amp; Digital cross-domain matrices), and you can mix themes and styles per individual widget.</em>
+<em>Note: These overview sheets show just a small sample — <strong>every single vehicle cockpit in-game includes both Analog and Digital versions across all 15 Core themes</strong> (plus any external Theme DLC Packs you install!), and you can mix themes and styles per individual widget.</em>
 </p>
 
 ### 1. Land Vehicles — Petrol & Auto-Detected EV Split
@@ -114,11 +134,11 @@ Classic petrol gauges for combustion cars, automatically swapping to a dedicated
 
 - **Primary Speed Cluster (Petrol & Dedicated EV):**
   - **Petrol:** Full speedometer (`KM/H` or `MPH`), RPM & redline, gear, fuel, engine health, conditional nitrous, and live throttle & brake/handbrake pressure gauges (supports XInput, DualSense, DualShock, non-XInput controllers, and custom keybinds).
-  - **Electric Vehicles:** Automatically swaps to a dedicated **EV Primary Cluster** across all 15 themes (Analog & Digital) featuring a live **bidirectional Power / Regen `kW` gauge**, **`P / R / N / D` drive selector**, **Battery `%` SOC**, and **`EV READY` / regen charge feedback** (configurable via **EV Cluster Mode** in **Menu -> Display**).
+  - **Electric Vehicles:** Automatically swaps to a dedicated **EV Primary Cluster** across all 15 Core themes (Analog & Digital) featuring a live **bidirectional Power / Regen `kW` gauge**, **`P / R / N / D` drive selector**, **Battery `%` SOC**, and **`EV READY` / regen charge feedback** (configurable via **EV Cluster Mode** in **Menu -> Display**).
 - **Dash Warnings:** Vector automotive ISO telltales for all 4 Headlight modes (Off, Low Beam Green, High Beam Blue, and Automatic Yellow matching the in-game controls), Parking Brake (`P`), Door Lock / Ajar, and TPMS Tire Pressure.
 - **Speed Limit & Perf:** Live road speed limit sign with `KM/H` or `MPH` units (highlights when speeding), cumulative odometer (auto-saved per owned vehicle in `1World-Dashboard-Odometer.ini`; session-only for NPC cars), and automotive lateral G-load / slip.
 - **Infotainment Bar:** Live in-game radio station names with smooth horizontal scrolling (and clean `RADIO OFF` display), in-game clock, compass heading, and ambient temperature.
-- **GPS Nav Bar:** Live distance-to-destination and turn-by-turn maneuver guidance (street turns, U-turns, keep left/right forks, highway exits, and merges), clean `NO ROUTE` / `SET WAYPOINT` state, accent yellow `PIT STOP` badge when a Secondary Pit-Stop route is active, and bespoke per-theme Autopilot status integration across all 15 themes when Autopilot is enabled. Replaces the native GPS bar above the minimap (disable the native bar in the game's **Settings -> UI**).
+- **GPS Nav Bar:** Live distance-to-destination and turn-by-turn maneuver guidance (street turns, U-turns, keep left/right forks, highway exits, and merges), clean `NO ROUTE` / `SET WAYPOINT` state, accent yellow `PIT STOP` badge when a Secondary Pit-Stop route is active, and bespoke per-theme Autopilot status integration across all 15 Core themes when Autopilot is enabled. Replaces the native GPS bar above the minimap (disable the native bar in the game's **Settings -> UI**).
 
 </details>
 
@@ -175,7 +195,7 @@ Split cleanly from fixed-wing planes with Main Rotor `NR%` / Torque / Collective
 <details>
 <summary>View all 6 Helicopter modules &amp; live telemetry details</summary>
 
-- **Rotor & Torque Cluster:** Dedicated rotorcraft instrumentation displaying live **Main Rotor `NR%`**, **Torque `%`**, **Collective `%`**, and **`KIAS`** across all 15 themes (Analog & Digital).
+- **Rotor & Torque Cluster:** Dedicated rotorcraft instrumentation displaying live **Main Rotor `NR%`**, **Torque `%`**, **Collective `%`**, and **`KIAS`** across all 15 Core themes (Analog & Digital).
 - **2D Hover & Drift Vector Scope:** Real-time forward/lateral horizontal drift scope (`FWD` / `LAT` velocity vector + Radar `AGL`), featuring true transparent collimated gunship hover HUDs in Street Scene & Tactical MIL Digital and a 3D synthwave perspective drift grid in Coastline Digital.
 - **Radar `AGL` / `ASL` Altimeter & VSI:** Aviation altimeter and vertical speed indicator tailored for low-altitude rotorcraft ops.
 - **Heading & Wind:** Aviation HSI compass rose or scrolling heading tape with live wind speed.
@@ -243,7 +263,7 @@ High-contrast pursuit gauges with live **Peak Speed Capture**, animated lightbar
 
 ### 8. Trains — Dedicated Locomotive Cab Cockpit
 
-Full 4-zone **Locomotive Control Stands** tailored across all 15 themes (mechanical throttle notch gate, railway tachograph dome / ETCS DMI + target speed bug, Westinghouse `0–90 PSI` manometer, and `FWD/N/REV` reverser) paired with our optional native **Railroad Engineer** immersion module.
+Full 4-zone **Locomotive Control Stands** tailored across all 15 Core themes (mechanical throttle notch gate, railway tachograph dome / ETCS DMI + target speed bug, Westinghouse `0–90 PSI` manometer, and `FWD/N/REV` reverser) paired with our optional native **Railroad Engineer** immersion module.
 
 <p align="center">
 <img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/Train-Digital-v2.jpg" alt="Train Digital Dashboard" width="49%" />
@@ -262,9 +282,9 @@ Full 4-zone **Locomotive Control Stands** tailored across all 15 themes (mechani
 
 ---
 
-## Fifteen Structurally Unique Themes
+## Fifteen Built-In Core Themes
 
-Not "the same box in 15 paint colors" — every single theme is architected **domain-first** across all 8 vehicle cockpits + EV + GPS Autopilot with genuinely distinct silhouettes, materials, and separate **Analog & Digital** layouts, full `20%`–`100%` translucent glass opacity scaling, automatic per-vehicle speedometer dial scaling, and live color-swatch `(X/15)` browsing in the menu and Layout Editor:
+Not "the same box in 15 paint colors" — every single theme in the built-in **`1World Core`** pack is architected **domain-first** across all 8 vehicle cockpits + EV + GPS Autopilot with genuinely distinct silhouettes, materials, and separate **Analog & Digital** layouts, full `20%`–`100%` translucent glass opacity scaling, automatic per-vehicle speedometer dial scaling, and live color-swatch `(X/15)` browsing — plus unlimited external packs via **[1World-Dashboard-DLC](https://github.com/1World-Studios/1World-Dashboard-DLC)**:
 
 | # | Theme | Era / Aesthetic | Analog & Digital Identity |
 |---|---|---|---|
@@ -285,16 +305,16 @@ Not "the same box in 15 paint colors" — every single theme is architected **do
 | **15** | **Tokyo 88** | 80s/90s JDM Drift & Touge | Bright pearl-white Defi/Nismo pod with dark carbon sun-visor hood & vermilion needle (A) / 12° italic-sheared rainbow equalizer & ghosted zeros (D) |
 
 <details>
-<summary><strong>Preview All 11 New Themes Across Every Vehicle Domain (Analog &amp; Digital Matrices)</strong></summary>
+<summary><strong>Preview Themes 5–15 Across Every Vehicle Domain (Analog &amp; Digital Matrices)</strong></summary>
 
 <p align="center">
 <strong>Analog Cross-Domain Matrix (Themes 5–15 × All Vehicle Domains)</strong><br />
-<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/v25_matrix_analog_92_v3.jpg" alt="1World-Dashboard v2.5.0 Analog Cross-Domain Matrix" width="100%" />
+<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/v25_matrix_analog_92_v3.jpg" alt="1World-Dashboard Analog Cross-Domain Matrix" width="100%" />
 </p>
 
 <p align="center">
 <strong>Digital Cross-Domain Matrix (Themes 5–15 × All Vehicle Domains)</strong><br />
-<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/v25_matrix_digital_92_v3.jpg" alt="1World-Dashboard v2.5.0 Digital Cross-Domain Matrix" width="100%" />
+<img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/v25_matrix_digital_92_v3.jpg" alt="1World-Dashboard Digital Cross-Domain Matrix" width="100%" />
 </p>
 
 </details>
@@ -305,7 +325,7 @@ Not "the same box in 15 paint colors" — every single theme is architected **do
 
 Eight optional driving QoL features running natively on the same script fiber with zero cross-mod conflicts *(all default to **Off** so standalone mods never double-run — remove overlapping standalone mods before enabling here; sub-settings stay neatly collapsed until their parent feature is turned **On**)*:
 
-- **Autopilot & Free Cruise — Road Vehicles Only:** Instant-toggle self-driving (`J` / `RB + RS`, live-rebindable) and on-the-fly mode cycling (`K` / `RB + LS`, live-rebindable) across **4 curated modes**: `Calm` (`50 km/h`, lane-locked & obeys lights), `Normal` (`70 km/h`, obeys lights), `Fast` (`110 km/h`, lane-safe same-direction overtaking), and `Extreme` (`160 km/h`, aggressive queue passing & runs red lights). Engaging with no waypoint enters **Free Cruise** (automatically transitioning if you set a waypoint or Quick Pit-Stop), routing to a **Quick Pit-Stop** parks cleanly and **auto-disengages** while preserving your primary waypoint, pressing any pedal immediately restores manual control, and all 15 themes integrate their own bespoke Autopilot bay into the **GPS Nav Bar** (hidden completely when Off). Safely restricted to the driver seat of wheeled road vehicles only.
+- **Autopilot & Free Cruise — Road Vehicles Only:** Instant-toggle self-driving (`J` / `RB + RS`, live-rebindable) and on-the-fly mode cycling (`K` / `RB + LS`, live-rebindable) across **4 curated modes**: `Calm` (`50 km/h`, lane-locked & obeys lights), `Normal` (`70 km/h`, obeys lights), `Fast` (`110 km/h`, lane-safe same-direction overtaking), and `Extreme` (`160 km/h`, aggressive queue passing & runs red lights). Engaging with no waypoint enters **Free Cruise** (automatically transitioning if you set a waypoint or Quick Pit-Stop), routing to a **Quick Pit-Stop** parks cleanly and **auto-disengages** while preserving your primary waypoint, pressing any pedal immediately restores manual control, and all 15 Core themes (plus compatible DLC packs) integrate their own bespoke Autopilot bay into the **GPS Nav Bar** (hidden completely when Off). Safely restricted to the driver seat of wheeled road vehicles only.
 - **Railroad Engineer — Driveable Trains:** Hold Enter Vehicle (`F` / `Y`) near a slow/stopped train (or while riding on its roof matching speed) to take the locomotive cab — `W/RT` & `S/LT` set target cruise speed (`0–126 km/h` / `0–78 mph`) with weighty locomotive inertia, hold **`Space` / `A`** (rebindable) for the **Emergency Air-Brake** (with built-in Westinghouse pneumatic air-dump & steel rail-screech audio), tap **`R` / `X`** (rebindable) for **Reverser (`FWD`/`REV`)**, and press **`H` / `LS`** for the **Locomotive Whistle**. Disables forced AI station stops while driving, and automatically restores the NPC engineer to pull abandoned trains smoothly away once you walk `> 65m` clear. *(Note: rail crossings and drawbridges remain on the game's automated schedules.)*
 - **Emergency Code 2/3 & Make Way (Unified Toggle):** When **On**, upgrades your existing horn button (`LS` / `E`) in emergency vehicles with zero extra keybinds (**Single Tap** `OFF <-> CODE 3`, **Double-Tap** silent lights-only **Code 2**, **Hold in Code 2** momentary Code 3 burst, **Hold in `OFF`** vanilla horn) paired with differentiated traffic yielding (smooth same-lane shift in Code 2, full traffic parting & intersection halts in Code 3). When **Off**, sirens stay 100% vanilla and the Emergency HUD simplifies to `STANDBY` / `SIREN ON`.
 - **Auto Indicators:** GPS-guided automatic turn signals at upcoming junctions, forks, and exits with live **Signal Warn Time** tuning.
@@ -337,12 +357,12 @@ Need gas, a safehouse, or a shop mid-drive without losing your long-distance way
 
 ### 5-Tab Quick Menu
 - **Profiles / Presets:**
-  - **Classic `Profiles` Mode (Default):** Master toggle, 8-domain Vehicle Profile selector (**Land**, **Sea**, **Planes**, **Helicopters**, **Motorcycles**, **Commercial**, **Emergency**, **Trains**), **Land Class Presets** mode switcher, Edit Layout launcher, Opacity (`20%`–`100%`), Set All Styles / Themes (with live color-swatch dot & `(X/15)` counter), per-module Visibility / Style / Theme / Scale, and Reset Defaults.
+  - **Classic `Profiles` Mode (Default):** Master toggle, 8-domain Vehicle Profile selector (**Land**, **Sea**, **Planes**, **Helicopters**, **Motorcycles**, **Commercial**, **Emergency**, **Trains**), **Land Class Presets** mode switcher, Edit Layout launcher, Opacity (`20%`–`100%`), Set All Styles / Theme Pack *(shown when `1+` DLC packs installed)* / Themes (with live color-swatch dot & `(X/M)` counter), per-module Visibility / Style / Theme Pack / Theme / Scale, and Reset Defaults.
   - **Optional `Presets` Mode:** Enabling **Land Class Presets** replaces `Profiles` with a unified **`Presets`** tab featuring Master HUD On/Off, Disable, a live `CURRENT VEHICLE` banner, and a scrollable list of all **18 vehicle classes** with inline `On/Off`, `Edit`, and `Reset` buttons. Stored separately in `1World-Dashboard-Presets.ini`.
 - **My Garage (Always Available):** Lists all owned and garaged vehicles across playable characters with live model names, plates, `LIVE` badge, and inline `Edit` / `Reset` buttons. Stored cleanly in `1World-Dashboard-Garage.ini` with reload-save-safe persistence.
 - **Display:** Land units (`KM/H` or `MPH` — speedometer dial ranges auto-scale cleanly to every vehicle and grow dynamically on the fly!), Sea/Air units (Knots/Feet or Match Land), **EV Cluster Mode** (`Auto` / `Off` / `Always (Preview)`), Preview on Foot, Hide in Cinematics / First Person, and Nitro visibility.
 - **Immersion:** Individual toggles and collapsible live tuning/keybinds for all 8 built-in Driving & Immersion features.
-- **System:** Installed version, Update Checker toggle, one-click **Open GitHub Releases** & **Report a Bug (GitHub Issues)** buttons, live Keyboard & Controller Combo rebinding for both menus, Active Renderer readout, and compatibility switches.
+- **System:** Installed version, Update Checker toggle, one-click **Open GitHub Releases** & **Report a Bug (GitHub Issues)** buttons, live Keyboard & Controller Combo rebinding for both menus, Active Renderer readout, compatibility switches, **Theme Packs** status, and one-click **Reload Theme Packs** live hot-reload.
 
 ### Interactive `128x72` Layout Editor
 Click **Edit** on any Profile, Class Preset, or Owned Vehicle to open the interactive alignment grid while gameplay controls stay locked:
@@ -351,8 +371,9 @@ Click **Edit** on any Profile, Class Preset, or Owned Vehicle to open the intera
 - `R` **Scale:** Resize the selected module (`50%`–`220%`)
 - `O` **Opacity:** Adjust background opacity (`20%`–`100%`)
 - `S` **Style:** Toggle Analog / Digital (selected or all)
-- `T` **Theme:** Cycle all 15 Themes with live swatch & `(X/15)` counter (selected module or all)
-- `A` **Link All / One:** Switch `S` or `T` between all clusters vs. single
+- `P` **Pack:** Switch between `1World Core` and installed DLC packs *(automatically appears when `1+` DLC packs are installed; respects `[A]` Link All / One)*
+- `T` **Theme:** Cycle themes within the active pack with live swatch & `(X/M)` counter (selected module or all)
+- `A` **Link All / One:** Switch `S`, `P`, or `T` between all clusters vs. single
 - `H` **Hide / Show:** Hide or restore the selected module
 - `V` **Domain:** Cycle across all 8 vehicle domains *(locked to vehicle when editing in `My Garage`)*
 - `G` **Snap:** Toggle pixel-flush grid snapping
@@ -377,8 +398,9 @@ Click **Edit** on any Profile, Class Preset, or Owned Vehicle to open the intera
    - `1World-Dashboard.asi`
    - `1World-Dashboard.ini`
 3. Paste them into your runtime's VISE / ViceHook plugins directory (`plugins/` on native `0.9.x` installs, or `bin/plugins/` / alongside `ViceHook.dll` on legacy hosted installs).
-4. Remove or disable any competing speedometer mod (including legacy `1World-SpeedHUD.asi`) so HUDs do not overlap.
-5. Launch build `1.0.2.1`, hop into any vehicle, and press **`PageDown`** to customize (or **`PageUp`** for Quick Pit-Stop GPS).
+4. *(Optional)* To install external Theme DLC Packs, drop pack folders into `plugins\1World-Dashboard-Themes\` (grab the official **Starter Pack** & Creator Guide from **[1World-Dashboard-DLC](https://github.com/1World-Studios/1World-Dashboard-DLC)**).
+5. Remove or disable any competing speedometer mod (including legacy `1World-SpeedHUD.asi`) so HUDs do not overlap.
+6. Launch build `1.0.2.1`, hop into any vehicle, and press **`PageDown`** to customize (or **`PageUp`** for Quick Pit-Stop GPS).
 
 ### Updating From an Earlier Version
 - **Drop-In Update:** Replace only `1World-Dashboard.asi` in your plugins folder and keep your existing `1World-Dashboard.ini`, `1World-Dashboard-Odometer.ini`, `1World-Dashboard-Presets.ini`, and `1World-Dashboard-Garage.ini` — all saved layouts, class presets, garage overrides, keybinds, controller combos, and odometers carry over automatically.
@@ -392,6 +414,7 @@ Click **Edit** on any Profile, Class Preset, or Owned Vehicle to open the intera
 <summary><strong>Click to expand common tips &amp; compatibility toggles</strong></summary>
 
 - **Rebinding Keys & Controller Combos:** Open **Menu -> System** to rebind both menu keyboard hotkeys or assign optional 1–2 button controller combos live in-game (no `.ini` editing required). If `PageDown` does not open the menu initially, you can also change `QuickMenuKey=` in `1World-Dashboard.ini`.
+- **Theme DLC Pack Not Showing Up:** Ensure the folder structure is `plugins\1World-Dashboard-Themes\<PackFolder>\pack.json` and click **`Menu -> System -> Reload Theme Packs`**. Any JSON syntax or asset path warning is printed with exact line/column numbers inside `plugins\1World-Dashboard.log`.
 - **Overlay Rendering Fallback:** On VISE `v0.9.8+` (`ABI 1.10`), native in-process DX12 rendering is used automatically. Toggle **In-Game DX12 Mode** inside **Menu -> System** (or set `InProcessOverlay=0` in `1World-Dashboard.ini` to force external DirectComposition / legacy layered overlay).
 - **Alternate Port Input Conflicts:** If an alternate runtime conflicts with host input blocking while the menu is open, toggle **Block Controls in Menu** off inside **Menu -> System** (or set `BlockGameInput=0` in `1World-Dashboard.ini`).
 - **Controller Support:** Both **XInput** and **DualSense / DualShock** controllers support full live telemetry, menu navigation, and custom controller combos via SDL3 + XInput.
@@ -404,7 +427,7 @@ Click **Edit** on any Profile, Class Preset, or Owned Vehicle to open the intera
 
 - **LiquidIce** — [Coastline Speedometer](https://gta6-mods.fr/en/coastline-speedometer/): Original inspiration and Coastline Land analog dial design (included with permission).
 - **Tencer386** — Community feature suggestion behind **Vehicle Class Presets**.
-- **Matt** — Visual design inspiration behind 5 of the `v2.5.0` themes (`Phosphor 84`, `Autobahn`, `Corsa`, `Cyber 86`, and `Nordic Glass`).
+- **Matt** — Visual design inspiration behind 5 of the `v2.5.0` Core themes (`Phosphor 84`, `Autobahn`, `Corsa`, `Cyber 86`, and `Nordic Glass`).
 - **LoronsoDev & SpurgtFuglen** *(MIT License)* — Auto Indicators, Immersive Brake Lights, and Radio Volume Control.
 - **nilszh** *(MIT License)* — Emergency Make Way.
 - **The Railroad Engineer authors** *(MIT License)* — Driveable train foundation behind the native **Railroad Engineer** module.
