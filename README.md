@@ -2,7 +2,7 @@
 <img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/1world_dashboard_v3_banner.jpg" alt="1World-Dashboard v3.0 — The DLC Update Banner" width="100%" />
 </p>
 
-<h1 align="center">1World-Dashboard <code>v3.0.1</code></h1>
+<h1 align="center">1World-Dashboard <code>v3.0.2</code></h1>
 
 <p align="center">
 <strong>Every vehicle deserves its own cockpit. Now infinitely extensible with External Theme DLC Packs.</strong><br />

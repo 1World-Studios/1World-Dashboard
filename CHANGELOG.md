@@ -1,3 +1,8 @@
+### v3.0.2 - Hotfix (Auto Repair / Mod Shop Auto-Hide)
+- **Auto-Hide Inside Auto Repair & Vehicle Customization Workshops:** All dashboard widgets and on-screen 3D GPS arrows now automatically hide the moment you enter an Auto Repair / Mod Shop and remain hidden throughout the entire customization menu, then cleanly reappear once you exit back onto the street.
+- **Workshop Menu Input Safety:** Immersion hotkeys (such as Autopilot) are now automatically suppressed while inside a vehicle customization shop so navigating workshop menus never accidentally triggers driving controls.
+- *Fixes [#6](https://github.com/1World-Studios/1World-Dashboard/issues/6) — thanks to **Skibbii** for reporting this issue on GitHub!*
+
 ### v3.0.1 - Hotfix (Immersion Popups, Autopilot Combo Grace, DLC Safety & Menu Polish)
 - **Ungated Immersion Popups & Autopilot Mode Persistence:** Train hold-progress popups, Autopilot status toasts, and live Autopilot mode INI saves now run independently even when `Radio Volume Control` is turned Off.
 - **Autopilot `RB+L3` Mode-Cycle Grace:** Added a brief `320ms` `RB`-prefix grace while Autopilot is active (when a configured Autopilot combo includes `RB`) so pressing `RB` a split-second before `L3` cycles driving modes cleanly without triggering handbrake takeover.
