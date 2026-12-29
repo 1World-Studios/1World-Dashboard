@@ -1,3 +1,10 @@
+### v3.0.1 - Hotfix (Immersion Popups, Autopilot Combo Grace, DLC Safety & Menu Polish)
+- **Ungated Immersion Popups & Autopilot Mode Persistence:** Train hold-progress popups, Autopilot status toasts, and live Autopilot mode INI saves now run independently even when `Radio Volume Control` is turned Off.
+- **Autopilot `RB+L3` Mode-Cycle Grace:** Added a brief `320ms` `RB`-prefix grace while Autopilot is active (when a configured Autopilot combo includes `RB`) so pressing `RB` a split-second before `L3` cycles driving modes cleanly without triggering handbrake takeover.
+- **DLC Token Parser Infinite-Loop Fix:** Malformed `{}` or unclosed `{` tokens in external `pack.json` text templates now render literally and advance safely instead of looping indefinitely.
+- **Quick Menu `Immersion` Tab Polish:** Added Autopilot fields to the menu dirty-key so toggling Autopilot or changing modes redraws immediately, and updated `Delete` / controller `X` quick-clear to work across all 9 Immersion bind rows (Radio, Train, and Autopilot).
+- **Mixed-Pack / Mixed-Theme Label Fix:** Fixed mixed-state display checks across `Profiles`, `Presets`, `My Garage`, and the Layout Editor toolbar so vehicles mixing widgets across multiple packs/themes show `Mixed Packs` / `Mixed` cleanly instead of `Missing Pack` or widget 0's name.
+
 ### v3.0.0 - External Theme DLC Pack Ecosystem (PNG + JSON Hybrid Engine & Live Hot-Reload)
 - **External Theme DLC Pack Engine (`plugins\1World-Dashboard-Themes\<PackFolder>\pack.json`):**
   - All 15 built-in 1World Core themes across all 8 vehicle cockpits remain 100% untouched while `1World-Dashboard.asi` stays lightweight and closed-source.

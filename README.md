@@ -2,7 +2,7 @@
 <img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/1world_dashboard_v3_banner.jpg" alt="1World-Dashboard v3.0 — The DLC Update Banner" width="100%" />
 </p>
 
-<h1 align="center">1World-Dashboard <code>v3.0.0</code></h1>
+<h1 align="center">1World-Dashboard <code>v3.0.1</code></h1>
 
 <p align="center">
 <strong>Every vehicle deserves its own cockpit. Now infinitely extensible with External Theme DLC Packs.</strong><br />
@@ -12,6 +12,7 @@
 <p align="center">
 <strong><a href="https://github.com/1World-Studios/1World-Dashboard/releases">Download Latest Release (GitHub)</a></strong> &middot;
 <strong><a href="https://gta6-mods.io/mods/1world-dashboard">Download on gta6-mods.io</a></strong> &middot;
+<strong><a href="https://gta6-mods.fr/en/world-dashboard-8-dedicated-vehicle-cockpits-15-themes-unlimited-theme-dlc-packs/">Download on gta6-mods.fr</a></strong> &middot;
 <strong><a href="https://github.com/1World-Studios/1World-Dashboard-DLC">Starter DLC Pack &amp; Creator SDK</a></strong> &middot;
 <a href="https://github.com/1World-Studios/1World-Dashboard/discussions/categories/ideas">Share Ideas (Discussions)</a> &middot;
 <a href="https://github.com/1World-Studios/1World-Dashboard/issues">Report a Bug</a> &middot;
@@ -40,7 +41,7 @@ Tired of a futuristic supercar dash breaking immersion in your rusty beater — 
 > [!TIP]
 > **New in `v3.0.0` — The External Theme DLC Update:** **1World-Dashboard** now supports drop-in **External Theme DLC Packs** (`plugins\1World-Dashboard-Themes\<PackName>\pack.json`)! Browse packs cleanly via the new conditional **Theme Pack** selector & Layout Editor **`[P] PACK`** chip, mix themes across packs per widget, hot-reload JSON/PNG edits live in-game via **`System -> Reload Theme Packs`**, and download our official open-source **Starter DLC Pack & Creator SDK** at **[1World-Studios/1World-Dashboard-DLC](https://github.com/1World-Studios/1World-Dashboard-DLC)**. See [`CHANGELOG.md`](CHANGELOG.md) for the full history.
 
-*Official downloads are **GitHub Releases** and **[gta6-mods.io](https://gta6-mods.io/mods/1world-dashboard)** only. Please send all bug reports to [GitHub Issues](https://github.com/1World-Studios/1World-Dashboard/issues) and feature/theme ideas to [GitHub Discussions](https://github.com/1World-Studios/1World-Dashboard/discussions/categories/ideas).*
+*Official downloads are **GitHub Releases**, **[gta6-mods.io](https://gta6-mods.io/mods/1world-dashboard)**, and **[gta6-mods.fr](https://gta6-mods.fr/en/world-dashboard-8-dedicated-vehicle-cockpits-15-themes-unlimited-theme-dlc-packs/)**. Please send all bug reports to [GitHub Issues](https://github.com/1World-Studios/1World-Dashboard/issues) and feature/theme ideas to [GitHub Discussions](https://github.com/1World-Studios/1World-Dashboard/discussions/categories/ideas).*
 
 ---
 
@@ -382,7 +383,7 @@ Click **Edit** on any Profile, Class Preset, or Owned Vehicle to open the intera
 - **Tested On:** Confirmed working on `larp-more-better v0.9.1` native runtime + `VISE v1.1.0` (as well as `v0.8.1` hosted + `VISE v0.9.8+`).
 
 ### Fresh Installation
-1. Download the latest archive from **[GitHub Releases](https://github.com/1World-Studios/1World-Dashboard/releases)** (or **[gta6-mods.io](https://gta6-mods.io/mods/1world-dashboard)**) and extract it.
+1. Download the latest archive from **[GitHub Releases](https://github.com/1World-Studios/1World-Dashboard/releases)** (or **[gta6-mods.io](https://gta6-mods.io/mods/1world-dashboard)** / **[gta6-mods.fr](https://gta6-mods.fr/en/world-dashboard-8-dedicated-vehicle-cockpits-15-themes-unlimited-theme-dlc-packs/)**) and extract it.
 2. Copy both files from the archive's `plugins` folder:
    - `1World-Dashboard.asi`
    - `1World-Dashboard.ini`
