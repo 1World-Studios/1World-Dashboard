@@ -1,3 +1,8 @@
+### v3.0.3 - Hotfix (Keyboard & Mouse Camera Release After Closing Menu)
+- **Keyboard & Mouse Camera Release Fix:** Fixed an issue where closing the Quick Menu or Layout Editor could leave keyboard & mouse camera look stuck on certain runners and external M&K control mods (such as Vodka + JF PC Native Controls or standalone ViceHook setups).
+- **Explicit Input Unblock & Clean Cursor/Raw Input Handoff:** Explicitly releases `blockGameInput(0)` when closing menus or disabling `Block Controls in Menu`, fixes menu-open/close ordering between VISE capture flags, SDL3 relative mouse mode, `ClipCursor`, and Raw Input handoff, and cleanly releases input capture if the game window is minimized.
+- *Thanks to **f3ars** on gta6-mods.fr for reporting this issue!*
+
 ### v3.0.2 - Hotfix (Auto Repair / Mod Shop Auto-Hide)
 - **Auto-Hide Inside Auto Repair & Vehicle Customization Workshops:** All dashboard widgets and on-screen 3D GPS arrows now automatically hide the moment you enter an Auto Repair / Mod Shop and remain hidden throughout the entire customization menu, then cleanly reappear once you exit back onto the street.
 - **Workshop Menu Input Safety:** Immersion hotkeys (such as Autopilot) are now automatically suppressed while inside a vehicle customization shop so navigating workshop menus never accidentally triggers driving controls.
