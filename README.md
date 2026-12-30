@@ -145,7 +145,7 @@ To keep this front page easy to browse without hiding a single detail, the full 
 - **LiquidIce** — [Coastline Speedometer](https://gta6-mods.fr/en/coastline-speedometer/): Original inspiration and Coastline Land analog dial design (included with permission).
 - **Tencer386** — Community suggestion behind Vehicle Class Presets.
 - **Darko593** — Visual design inspiration behind 5 Core themes (`Phosphor 84`, `Autobahn`, `Corsa`, `Cyber 86`, and `Nordic Glass`) and pre-release playtesting.
-- **Skibbii & f3ars** — Community bug reports (workshop auto-hide and KBM camera release).
+- **Skibbii, f3ars & makosrassel-cmd** — Community bug reports (workshop auto-hide and KBM / Raw Input release).
 - **MIT-Licensed Immersion Foundations:** **LoronsoDev & SpurgtFuglen** *(Auto Indicators, Immersive Brake Lights, Radio Volume Control)*, **nilszh** *(Emergency Make Way)*, **The Railroad Engineer authors** *(Driveable Trains foundation)*, and **Matiasdelbulla** *(Piloto Automatico autopilot foundation)*.
 - Full acknowledgments and third-party MIT license notices are preserved in [`CREDITS.txt`](CREDITS.txt) and [`THIRD-PARTY-LICENSES.txt`](THIRD-PARTY-LICENSES.txt).
 

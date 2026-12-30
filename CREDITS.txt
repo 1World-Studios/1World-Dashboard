@@ -66,6 +66,6 @@ COMMUNITY SUGGESTIONS, VISUAL INSPIRATION & THEME DLC ECOSYSTEM
 - Darko593 — Visual design inspiration behind 5 of the v2.5.0 Core themes
   (Phosphor 84, Autobahn, Corsa, Cyber 86, and Nordic Glass) and pre-release
   playtesting feedback.
-- Skibbii & f3ars — Community bug reports (workshop auto-hide & KBM camera release).
+- Skibbii, f3ars & makosrassel-cmd — Community bug reports (workshop auto-hide & KBM / Raw Input release).
 - 1World-Dashboard-DLC (Companion Open-Source Starter Pack v2.0.0 & Creator SDK):
   https://github.com/1World-Studios/1World-Dashboard-DLC
