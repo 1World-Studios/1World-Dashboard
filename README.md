@@ -10,7 +10,8 @@
 </p>
 
 <p align="center">
-<strong><a href="https://github.com/1World-Studios/1World-Dashboard/releases">Download Latest Release (GitHub)</a></strong> &middot;
+<strong><a href="https://1world-studios.github.io/1World-Dashboard/">Interactive Mod Showcase Site</a></strong> &middot;
+<strong><a href="https://github.com/1World-Studios/1World-Dashboard/releases">Download Latest (GitHub)</a></strong> &middot;
 <strong><a href="https://gta6-mods.io/mods/1world-dashboard">gta6-mods.io</a></strong> &middot;
 <strong><a href="https://gta6-mods.fr/en/world-dashboard-8-dedicated-vehicle-cockpits-15-themes-unlimited-theme-dlc-packs/">gta6-mods.fr</a></strong> &middot;
 <strong><a href="https://gtaviki.com/mods/1212/1World-Dashboard">gtaviki.com</a></strong> &middot;

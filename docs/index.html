@@ -1,0 +1,1215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>1World-Dashboard — Modular Multi-Domain Vehicle Cockpits &amp; Immersion Suite</title>
+<meta name="description" content="8 dedicated vehicle cockpits (+ auto-EV), 15 structurally unique HUD themes, 21 Frosted-Glass Menu Themes, Custom Theme Pack SDK, 1-Click Curated Showcase, Smart GPS Routing, and optional driving immersion — zero FPS stutter on DX12." />
+<style>
+  :root {
+    --bg: #08090f;
+    --bg-elev: rgba(18, 22, 34, 0.74);
+    --glass: rgba(24, 29, 44, 0.62);
+    --glass-hover: rgba(33, 40, 60, 0.78);
+    --border: rgba(255, 255, 255, 0.11);
+    --border-strong: rgba(255, 255, 255, 0.22);
+    --text: #f2f5fb;
+    --text-soft: #b2bccf;
+    --text-muted: #7a859d;
+    --coral: #ff8c72;
+    --coral-soft: rgba(255, 140, 114, 0.16);
+    --aqua: #6ceae0;
+    --aqua-soft: rgba(108, 234, 224, 0.14);
+    --gold: #ffd384;
+    --gold-soft: rgba(255, 211, 132, 0.15);
+    --violet: #c59cff;
+    --radius-xl: 22px;
+    --radius-lg: 18px;
+    --radius-md: 12px;
+    --radius-pill: 999px;
+    --shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    background:
+      radial-gradient(960px 540px at 10% -5%, rgba(255, 140, 114, 0.18), transparent 65%),
+      radial-gradient(880px 520px at 90% 0%, rgba(108, 234, 224, 0.14), transparent 62%),
+      radial-gradient(760px 500px at 50% 104%, rgba(197, 156, 255, 0.10), transparent 70%),
+      var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+    line-height: 1.58;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: var(--aqua); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 12.2px;
+    padding: 2px 6px;
+    border-radius: 5px;
+    background: rgba(255, 255, 255, 0.08);
+    color: var(--aqua);
+  }
+
+  .wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 26px 22px 68px;
+  }
+
+  /* Shared 1World Studios Topbar */
+  .topbar {
+    position: sticky;
+    top: 14px;
+    z-index: 40;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+    padding: 12px 18px;
+    margin-bottom: 24px;
+    background: rgba(16, 20, 32, 0.80);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow);
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 750;
+    letter-spacing: 0.01em;
+    color: var(--text);
+    text-decoration: none !important;
+  }
+  .brand-mark {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    font-weight: 800;
+    font-size: 14px;
+    color: #0b0d14;
+    background: linear-gradient(135deg, var(--coral), var(--gold) 52%, var(--aqua));
+    box-shadow: 0 4px 16px rgba(255, 140, 114, 0.35);
+  }
+  .brand-sub {
+    display: block;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  /* Buttons */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 9px 15px;
+    border-radius: 11px;
+    font-size: 13.5px;
+    font-weight: 650;
+    border: 1px solid var(--border);
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--text);
+    cursor: pointer;
+    transition: transform 0.14s ease, background 0.14s ease, border-color 0.14s ease;
+    text-decoration: none !important;
+  }
+  .btn:hover {
+    background: rgba(255, 255, 255, 0.11);
+    border-color: var(--border-strong);
+    transform: translateY(-1px);
+  }
+  .btn-active {
+    background: var(--coral-soft);
+    border-color: rgba(255, 140, 114, 0.5);
+    color: #fff;
+  }
+  .btn-primary {
+    background: linear-gradient(135deg, #ff8c72, #ff6c8a);
+    color: #0b0d14;
+    border-color: rgba(255, 255, 255, 0.25);
+    box-shadow: 0 8px 24px rgba(255, 120, 125, 0.28);
+  }
+  .btn-primary:hover {
+    background: linear-gradient(135deg, #ff9d86, #ff809a);
+    border-color: rgba(255, 255, 255, 0.45);
+  }
+  .btn-aqua {
+    background: linear-gradient(135deg, rgba(108, 234, 224, 0.20), rgba(108, 234, 224, 0.10));
+    color: var(--aqua);
+    border-color: rgba(108, 234, 224, 0.35);
+  }
+  .btn-aqua:hover {
+    background: linear-gradient(135deg, rgba(108, 234, 224, 0.30), rgba(108, 234, 224, 0.16));
+    border-color: rgba(108, 234, 224, 0.62);
+  }
+
+  /* Glass Section Card */
+  .glass-section {
+    position: relative;
+    overflow: hidden;
+    padding: 28px;
+    margin-bottom: 24px;
+    background:
+      linear-gradient(180deg, rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0.012)),
+      var(--glass);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow);
+  }
+  .hero::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--coral), var(--gold), var(--aqua), transparent);
+    opacity: 0.85;
+  }
+
+  .banner-frame {
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    margin-bottom: 24px;
+    background: #0c0e16;
+    cursor: zoom-in;
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.42);
+  }
+  .banner-frame img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .hero-top-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+  }
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 12px;
+    border-radius: var(--radius-pill);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .badge-gold {
+    color: var(--gold);
+    background: var(--gold-soft);
+    border: 1px solid rgba(255, 211, 132, 0.34);
+  }
+  .badge-aqua {
+    color: var(--aqua);
+    background: var(--aqua-soft);
+    border: 1px solid rgba(108, 234, 224, 0.32);
+  }
+
+  .hero h1 {
+    margin: 0 0 10px;
+    font-size: clamp(28px, 4.2vw, 40px);
+    line-height: 1.14;
+    letter-spacing: -0.02em;
+  }
+  .hero h1 span {
+    background: linear-gradient(90deg, var(--coral), var(--gold), var(--aqua));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .hero-lead {
+    margin: 0 0 20px;
+    max-width: 860px;
+    font-size: 15.8px;
+    color: var(--text-soft);
+  }
+  .cta-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+  }
+  .mirrors-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 22px;
+  }
+  .mirror-link {
+    padding: 5px 11px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    color: var(--text-soft);
+    font-weight: 600;
+    font-size: 12.5px;
+    text-decoration: none !important;
+  }
+  .mirror-link:hover {
+    color: var(--text);
+    border-color: rgba(108, 234, 224, 0.45);
+    background: rgba(108, 234, 224, 0.10);
+  }
+
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 12px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  .stat-card {
+    padding: 13px 15px;
+    border-radius: var(--radius-md);
+    background: rgba(8, 10, 16, 0.48);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  .stat-card strong {
+    display: block;
+    font-size: 17px;
+    color: var(--text);
+    margin-bottom: 2px;
+  }
+  .stat-card span {
+    font-size: 12.5px;
+    color: var(--text-soft);
+  }
+
+  /* Section Headings */
+  .sec-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-bottom: 18px;
+  }
+  .sec-head h2 {
+    margin: 0 0 4px;
+    font-size: clamp(21px, 2.8vw, 26px);
+    letter-spacing: -0.015em;
+  }
+  .sec-head p {
+    margin: 0;
+    font-size: 14.2px;
+    color: var(--text-soft);
+    max-width: 720px;
+  }
+
+  /* Pill Switchers */
+  .pill-bar {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 18px;
+  }
+  .pill {
+    padding: 8px 14px;
+    border-radius: var(--radius-pill);
+    border: 1px solid var(--border);
+    background: rgba(255, 255, 255, 0.04);
+    color: var(--text-soft);
+    font-size: 13px;
+    font-weight: 650;
+    cursor: pointer;
+    transition: all 0.14s ease;
+  }
+  .pill:hover {
+    color: var(--text);
+    border-color: var(--border-strong);
+  }
+  .pill.active {
+    background: var(--coral-soft);
+    border-color: rgba(255, 140, 114, 0.58);
+    color: #fff;
+  }
+
+  /* Cockpit Viewer */
+  .shot-pair {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 16px;
+    margin-bottom: 16px;
+  }
+  .shot-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: #0b0d15;
+    cursor: zoom-in;
+  }
+  .shot-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    transition: transform 0.25s ease;
+  }
+  .shot-card:hover img { transform: scale(1.02); }
+  .shot-label {
+    position: absolute;
+    left: 12px;
+    bottom: 12px;
+    padding: 5px 11px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    background: rgba(8, 10, 16, 0.78);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    color: var(--text);
+    backdrop-filter: blur(8px);
+  }
+
+  .spec-strip {
+    display: grid;
+    grid-template-columns: 1.2fr 1.8fr;
+    gap: 16px;
+    padding: 18px 20px;
+    border-radius: 14px;
+    background: rgba(8, 10, 16, 0.50);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  @media (max-width: 780px) {
+    .spec-strip { grid-template-columns: 1fr; }
+  }
+  .spec-strip h3 { margin: 0 0 6px; font-size: 17px; color: var(--text); }
+  .spec-strip p { margin: 0; font-size: 13.8px; color: var(--text-soft); }
+  .spec-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    align-content: flex-start;
+  }
+  .chip {
+    font-size: 12px;
+    padding: 5px 10px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    color: var(--text-soft);
+  }
+  .chip strong { color: var(--aqua); }
+
+  /* Theme Gallery Frame */
+  .gallery-stage {
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: #0a0c14;
+    cursor: zoom-in;
+    margin-bottom: 14px;
+  }
+  .gallery-stage img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .gallery-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+    padding: 14px 18px;
+    border-radius: 14px;
+    background: rgba(8, 10, 16, 0.48);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 13.8px;
+    color: var(--text-soft);
+  }
+
+  /* Feature Explorer Grid */
+  .feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 14px;
+  }
+  .feat-box {
+    padding: 18px 18px 19px;
+    border-radius: 15px;
+    background: rgba(8, 10, 16, 0.50);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+  }
+  .feat-kicker {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 750;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--coral);
+    margin-bottom: 6px;
+  }
+  .feat-box h3 {
+    margin: 0 0 7px;
+    font-size: 16px;
+    color: var(--text);
+  }
+  .feat-box p {
+    margin: 0;
+    font-size: 13.6px;
+    color: var(--text-soft);
+  }
+
+  /* Install / Docs Grid */
+  .steps-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px;
+    margin-bottom: 18px;
+  }
+  .step-box {
+    padding: 16px 17px;
+    border-radius: var(--radius-md);
+    background: rgba(8, 10, 16, 0.52);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  .step-num {
+    display: inline-grid;
+    place-items: center;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    font-size: 12px;
+    font-weight: 800;
+    color: #0b0d14;
+    background: linear-gradient(135deg, var(--coral), var(--gold));
+    margin-bottom: 8px;
+  }
+  .step-box h4 { margin: 0 0 5px; font-size: 14.5px; color: var(--text); }
+  .step-box p { margin: 0; font-size: 13.2px; color: var(--text-soft); }
+
+  .docs-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 12px;
+  }
+  .doc-link-card {
+    display: block;
+    padding: 15px 16px;
+    border-radius: 13px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid var(--border);
+    color: var(--text);
+    text-decoration: none !important;
+    transition: border-color 0.14s ease, transform 0.14s ease, background 0.14s ease;
+  }
+  .doc-link-card:hover {
+    border-color: rgba(108, 234, 224, 0.45);
+    background: rgba(108, 234, 224, 0.08);
+    transform: translateY(-2px);
+  }
+  .doc-link-card strong { display: block; font-size: 14.5px; margin-bottom: 4px; color: var(--aqua); }
+  .doc-link-card span { font-size: 12.8px; color: var(--text-soft); }
+
+  /* Credits & Footer */
+  .credits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 14px;
+    font-size: 13.4px;
+    color: var(--text-soft);
+  }
+  .credits-box {
+    padding: 16px 18px;
+    border-radius: 14px;
+    background: rgba(8, 10, 16, 0.46);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  .credits-box strong { color: var(--text); }
+
+  .footer {
+    text-align: center;
+    font-size: 13px;
+    color: var(--text-muted);
+    padding-top: 8px;
+  }
+  .footer a { color: var(--text-soft); }
+
+  /* Lightbox */
+  .lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 999;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background: rgba(5, 7, 12, 0.90);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+  .lightbox.open { display: flex; }
+  .lb-inner {
+    max-width: 1180px;
+    width: 100%;
+    background: #101420;
+    border: 1px solid var(--border-strong);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 30px 90px rgba(0, 0, 0, 0.72);
+  }
+  .lb-img-wrap {
+    background: #07090f;
+    display: grid;
+    place-items: center;
+    max-height: 78vh;
+  }
+  .lb-img-wrap img {
+    max-width: 100%;
+    max-height: 78vh;
+    object-fit: contain;
+    display: block;
+  }
+  .lb-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 18px;
+    background: rgba(18, 22, 34, 0.96);
+    border-top: 1px solid var(--border);
+  }
+  .lb-caption { font-size: 13.5px; color: var(--text-soft); }
+  .lb-nav { display: flex; gap: 8px; }
+  .lb-btn {
+    padding: 7px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: rgba(255, 255, 255, 0.06);
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .lb-btn:hover { background: rgba(255, 255, 255, 0.15); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- Shared 1World Studios Navigation Bar -->
+  <header class="topbar">
+    <a class="brand" href="#top">
+      <div class="brand-mark">1W</div>
+      <div>
+        1World Studios
+        <span class="brand-sub">1World-Dashboard</span>
+      </div>
+    </a>
+    <nav class="nav-links">
+      <a class="btn btn-active" href="#top">1World-Dashboard</a>
+      <a class="btn" href="https://1world-studios.github.io/1World-Dashboard-DLC/">Community Theme Hub</a>
+      <a class="btn" href="#cockpits">Cockpits</a>
+      <a class="btn" href="#themes">Themes</a>
+      <a class="btn" href="#features">Features</a>
+      <a class="btn" href="#install">Install</a>
+      <a class="btn btn-primary" href="https://github.com/1World-Studios/1World-Dashboard/releases/latest" target="_blank" rel="noopener">Download <span id="nav-ver">v4.2.1</span></a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="glass-section hero" id="top">
+    <div class="banner-frame" id="hero-banner-frame" title="Click to zoom">
+      <img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/1world_dashboard_v4_banner.jpg" alt="1World-Dashboard v4 — Immersion & Frosted-Glass UI Overhaul" />
+    </div>
+
+    <div class="hero-top-row">
+      <span class="badge badge-gold">Latest Release: <span id="hero-ver">v4.2.1</span></span>
+      <span class="badge badge-aqua">Build 1.0.2.1 &middot; Windows x64 &middot; VISE / ViceHook</span>
+    </div>
+
+    <h1>Every Vehicle Deserves <span>Its Own Cockpit</span></h1>
+    <p class="hero-lead">
+      A modular, drag-and-drop vehicle dashboard and optional driving immersion suite inside one lightweight DX12
+      <code>.asi</code> plugin — zero FPS or Frame Gen stutter, native HDR10/scRGB support, full keyboard/mouse &amp;
+      controller menus, <strong>15 structurally unique HUD themes</strong>, <strong>21 Frosted-Glass Menu Themes</strong>,
+      <strong>1-Click Curated Showcase</strong>, and an open <strong>Custom Theme Pack SDK</strong>.
+    </p>
+
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://github.com/1World-Studios/1World-Dashboard/releases/latest" target="_blank" rel="noopener">Download Latest on GitHub (<span id="cta-ver">v4.2.1</span>)</a>
+      <a class="btn btn-aqua" href="https://1world-studios.github.io/1World-Dashboard-DLC/">Browse Community Theme Packs</a>
+      <a class="btn" href="https://github.com/1World-Studios/1World-Dashboard/blob/main/CHANGELOG.md" target="_blank" rel="noopener">Full Changelog</a>
+      <a class="btn" href="https://github.com/1World-Studios/1World-Dashboard/issues" target="_blank" rel="noopener">Report a Bug</a>
+    </div>
+
+    <div class="mirrors-row">
+      <span>Official Download Mirrors:</span>
+      <a class="mirror-link" href="https://github.com/1World-Studios/1World-Dashboard/releases" target="_blank" rel="noopener">GitHub Releases</a>
+      <a class="mirror-link" href="https://gta6-mods.io/mods/1world-dashboard" target="_blank" rel="noopener">gta6-mods.io</a>
+      <a class="mirror-link" href="https://gta6-mods.fr/en/world-dashboard-8-dedicated-vehicle-cockpits-15-themes-unlimited-theme-dlc-packs/" target="_blank" rel="noopener">gta6-mods.fr</a>
+      <a class="mirror-link" href="https://gtaviki.com/mods/1212/1World-Dashboard" target="_blank" rel="noopener">gtaviki.com</a>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <strong>8 Dedicated Cockpits + EV</strong>
+        <span>Auto-switches on entry with per-vehicle auto-scaling speed dials.</span>
+      </div>
+      <div class="stat-card">
+        <strong>15 Core Themes + Open SDK</strong>
+        <span>3.7+ billion Analog &amp; Digital mixes + community PNG/JSON packs.</span>
+      </div>
+      <div class="stat-card">
+        <strong>21 Frosted-Glass Menu Skins</strong>
+        <span>6 Originals + 15 HUD-matched skins + custom cursor &amp; capsules.</span>
+      </div>
+      <div class="stat-card">
+        <strong>Zero Stutter · Single .asi</strong>
+        <span>In-process VISE DX12 rendering, native HDR, and safe opt-in immersion.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 1: Interactive 8-Domain Cockpit Showcase -->
+  <section class="glass-section" id="cockpits">
+    <div class="sec-head">
+      <div>
+        <h2>8 Dedicated Vehicle Cockpits (Auto-Switching)</h2>
+        <p>Pick any vehicle type below to compare its real in-game <strong>Analog</strong> and <strong>Digital</strong> cockpits side by side. Click any screenshot to inspect full-screen.</p>
+      </div>
+      <a class="btn" href="https://github.com/1World-Studios/1World-Dashboard/blob/main/docs/COCKPITS-AND-THEMES.md" target="_blank" rel="noopener">Full Telemetry Specs &rarr;</a>
+    </div>
+
+    <div class="pill-bar" id="cockpit-pills"></div>
+
+    <div class="shot-pair">
+      <div class="shot-card" id="cockpit-analog-card">
+        <img id="cockpit-analog-img" src="" alt="Analog Cockpit" loading="lazy" />
+        <span class="shot-label" id="cockpit-analog-lbl">Analog · Click to Zoom</span>
+      </div>
+      <div class="shot-card" id="cockpit-digital-card">
+        <img id="cockpit-digital-img" src="" alt="Digital Cockpit" loading="lazy" />
+        <span class="shot-label" id="cockpit-digital-lbl">Digital · Click to Zoom</span>
+      </div>
+    </div>
+
+    <div class="spec-strip">
+      <div>
+        <h3 id="cockpit-title"></h3>
+        <p id="cockpit-desc"></p>
+      </div>
+      <div class="spec-chips" id="cockpit-chips"></div>
+    </div>
+  </section>
+
+  <!-- Section 2: Themes & Frosted-Glass UI Gallery -->
+  <section class="glass-section" id="themes">
+    <div class="sec-head">
+      <div>
+        <h2>15 Core HUD Themes, 21 Glass Menu Themes &amp; Custom Packs</h2>
+        <p>Every built-in theme has structurally distinct silhouettes in both Analog and Digital with smooth <code>20%–100%</code> glass opacity scaling — plus open Theme Pack SDK support.</p>
+      </div>
+      <a class="btn btn-aqua" href="https://1world-studios.github.io/1World-Dashboard-DLC/">Open Community Theme Hub &rarr;</a>
+    </div>
+
+    <div class="pill-bar" id="theme-pills"></div>
+
+    <div class="gallery-stage" id="theme-stage" title="Click to enlarge">
+      <img id="theme-img" src="" alt="Theme showcase" loading="lazy" />
+    </div>
+
+    <div class="gallery-meta">
+      <span id="theme-caption"></span>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button class="btn" id="theme-zoom-btn" type="button">Inspect Full-Size</button>
+        <a class="btn btn-aqua" href="https://github.com/1World-Studios/1World-Dashboard-DLC/blob/main/THEME-CREATOR-GUIDE.md" target="_blank" rel="noopener">Build Your Own Pack</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Tabbed Feature Explorer -->
+  <section class="glass-section" id="features">
+    <div class="sec-head">
+      <div>
+        <h2>Customization, Immersion &amp; Multi-Stop Navigation</h2>
+        <p>Every immersion module is 100% optional (Off by default) with <code>Immersive</code> (authentic vehicle rules) vs. <code>Free</code> (all vehicles) modes and per-feature notification controls.</p>
+      </div>
+      <a class="btn" href="https://github.com/1World-Studios/1World-Dashboard/blob/main/docs/IMMERSION-AND-NAV-GUIDE.md" target="_blank" rel="noopener">Full Controls Handbook &rarr;</a>
+    </div>
+
+    <div class="pill-bar" id="feature-pills"></div>
+    <div class="feature-grid" id="feature-grid"></div>
+  </section>
+
+  <!-- Section 4: Install, Updating, Troubleshooting & Guides -->
+  <section class="glass-section" id="install">
+    <div class="sec-head">
+      <div>
+        <h2>Installation, Upgrading &amp; Player Guides</h2>
+        <p>Single-file drop-in <code>.asi</code> install for build <code>1.0.2.1</code> (Windows x64, VISE / ViceHook). Confirmed working on native <code>0.9.x</code> + VISE <code>v1.1.0+</code> / <code>v1.2.x</code> and legacy hosted installs.</p>
+      </div>
+    </div>
+
+    <div class="pill-bar" id="install-pills">
+      <button class="pill active" data-tab="fresh">Fresh Installation</button>
+      <button class="pill" data-tab="update">Updating From Earlier Version</button>
+      <button class="pill" data-tab="troubleshoot">Quick Troubleshooting</button>
+    </div>
+
+    <div class="steps-grid" id="install-grid"></div>
+
+    <div class="docs-row">
+      <a class="doc-link-card" href="https://github.com/1World-Studios/1World-Dashboard/blob/main/docs/COCKPITS-AND-THEMES.md" target="_blank" rel="noopener">
+        <strong>Cockpits &amp; 15 Core Themes &rarr;</strong>
+        <span>Full module-by-module telemetry tables and all 16 Analog &amp; Digital domain shots.</span>
+      </a>
+      <a class="doc-link-card" href="https://github.com/1World-Studios/1World-Dashboard/blob/main/docs/CUSTOMIZATION-GUIDE.md" target="_blank" rel="noopener">
+        <strong>Customization &amp; Layout Editor &rarr;</strong>
+        <span>Profiles vs. Presets vs. My Garage, 1-Click Curated Showcase, 5 Snapshot Slots &amp; Layout Editor keys.</span>
+      </a>
+      <a class="doc-link-card" href="https://github.com/1World-Studios/1World-Dashboard/blob/main/docs/IMMERSION-AND-NAV-GUIDE.md" target="_blank" rel="noopener">
+        <strong>Immersion &amp; Quick Nav Guide &rarr;</strong>
+        <span>Plain-English guide to Drive Assist, Smart GPS Routing, Minimap Zoom, Trip Pro, Radio &amp; Trains.</span>
+      </a>
+      <a class="doc-link-card" href="https://github.com/1World-Studios/1World-Dashboard/blob/main/docs/TROUBLESHOOTING.md" target="_blank" rel="noopener">
+        <strong>Troubleshooting &amp; Compatibility &rarr;</strong>
+        <span>Keybind rebinding, controller combos, third-party M&amp;K compatibility, and DLC hot-reload logs.</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Credits -->
+  <section class="glass-section" id="credits">
+    <div class="sec-head">
+      <div>
+        <h2>Credits &amp; Community Acknowledgments</h2>
+        <p>Full MIT license notices and attributions are included inside <code>CREDITS.txt</code> and <code>THIRD-PARTY-LICENSES.txt</code>.</p>
+      </div>
+    </div>
+    <div class="credits-grid">
+      <div class="credits-box">
+        <strong>Core Inspiration &amp; Design</strong><br />
+        <strong>LiquidIce</strong> (Coastline Speedometer analog dial design, used with permission) &middot;
+        <strong>Darko593</strong> (visual design inspiration for <em>Phosphor 84</em>, <em>Autobahn</em>, <em>Corsa</em>, <em>Cyber 86</em> &amp; <em>Nordic Glass</em> + pre-release playtesting).
+      </div>
+      <div class="credits-box">
+        <strong>Community Ideas &amp; Bug Reports</strong><br />
+        <strong>Tencer386</strong> (Vehicle Class Presets) &middot;
+        <strong>Wexx</strong> (1-Click Curated Showcase) &middot;
+        <strong>Skibbii, f3ars &amp; makosrassel-cmd</strong> (workshop auto-hide &amp; KBM compatibility reports).
+      </div>
+      <div class="credits-box">
+        <strong>MIT-Licensed Immersion Foundations</strong><br />
+        <strong>LoronsoDev &amp; SpurgtFuglen</strong> (Auto Indicators, Brake Lights, Radio Vol) &middot;
+        <strong>nilszh</strong> (Emergency Make Way) &middot;
+        <strong>The Railroad Engineer authors</strong> (Trains) &middot;
+        <strong>Matiasdelbulla</strong> (Autopilot) &middot;
+        <strong>Alexr03</strong> (Minimap Zoom &amp; Smart GPS).
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    Hosted free on GitHub Pages by <a href="https://github.com/1World-Studios" target="_blank" rel="noopener">1World Studios</a> &middot;
+    <a href="https://github.com/1World-Studios/1World-Dashboard" target="_blank" rel="noopener">GitHub Repo</a> &middot;
+    <a href="https://1world-studios.github.io/1World-Dashboard-DLC/">Community Theme Hub</a> &middot;
+    <a href="https://github.com/1World-Studios/1World-Dashboard/discussions/categories/ideas" target="_blank" rel="noopener">Ideas &amp; Feedback</a> &middot;
+    <a href="https://github.com/1World-Studios/1World-Dashboard/issues" target="_blank" rel="noopener">Bug Reports</a>
+  </footer>
+
+</div>
+
+<!-- Full-Screen Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+  <div class="lb-inner">
+    <div class="lb-img-wrap">
+      <img id="lb-img" src="" alt="Preview" />
+    </div>
+    <div class="lb-bar">
+      <div class="lb-caption" id="lb-caption"></div>
+      <div class="lb-nav">
+        <button class="lb-btn" id="lb-prev" type="button">&larr; Prev</button>
+        <button class="lb-btn" id="lb-next" type="button">Next &rarr;</button>
+        <button class="lb-btn" id="lb-close" type="button">Close (Esc)</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+(() => {
+  const COCKPITS = [
+    {
+      id: "land-petrol",
+      label: "Cars (Petrol)",
+      title: "Land Cars — Petrol Cockpit",
+      desc: "Auto-scaling speedometer & tachometer, gear indicator, throttle/brake pedal bars, nitrous gauge, dash warnings (with convertible roof status), G-Force / drift / Trip Computer Pro, always-on live Radio + Artist & Song infotainment, and GPS Nav Bar with Drive Assist & Smart Route badge.",
+      analog:  "https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/Gas-Analog-v2.jpg",
+      digital: "https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/Gas-Digital-v2.jpg",
+      chips: ["Auto-Scaling Speedo", "RPM & Shift Lights", "Throttle / Brake / Nitro", "Trip Computer Pro + ETA", "Live Radio Artist & Song", "GPS Nav + Route Badge"]
+    },
+    {
+      id: "land-ev",
+      label: "Cars (Auto-EV)",
+      title: "Land Cars — Auto-Detected EV Power / Regen Cockpit",
+      desc: "Automatically detects electric vehicles and swaps the petrol RPM cluster for a dedicated kW Power / Regen meter and live Battery SOC gauge (configurable in Auto, Off, or Always preview mode).",
+      analog:  "https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/EV-Analog-v2.jpg",
+      digital: "https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/EV-Digital-v2.jpg",
+      chips: ["Auto EV Detection", "Live Power / Regen kW", "Battery SOC Bar", "EV Charger Pit-Stop Routing", "LOW CHG Range Alerts", "Full 15-Theme Support"]
+    },
+    {
+      id: "moto",
+      label: "Motorcycles",
+      title: "Motorcycle Rider Cluster",
+      desc: "Built for sportbikes and cruisers with a high-rev 14,000 RPM tachometer, progressive shift LEDs, live tilting rider Lean Angle & Wheelie Pitch telemetry, tire burst alerts, and GPS Nav Bar.",
+      analog:  "https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/Moto-Analog-v2.jpg",
+      digital: "https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/Moto-Digital-v2.jpg",
+      chips: ["14,000 RPM Tach", "Live Lean Angle & Peak", "Wheelie Pitch Tracker", "Front / Rear Tire Alerts", "Avoid Highways (Bikes)", "Compact Rider Silhouette"]
+    },
+    {
+      id: "commercial",
+      label: "Commercial Rigs",
+      title: "Commercial Heavy-Rig Cockpit",
+      desc: "Purpose-built for semis, haulers, and tow trucks with a 0–3,000 RPM Diesel Eco-Torque tachometer, 0–120 PSI Air-Brake pressure gauge, and a live tilting Semi/Tow Hitch Lock & Road Grade % monitor.",
+      analog:  "https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/Commercial-Analog-v2.jpg",
+      digital: "https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/Commercial-Digital-v2.jpg",
+      chips: ["0–3,000 RPM Diesel Tach", "0–120 PSI Air Brakes", "Trailer & Tow Hitch Lock", "Live Road Grade %", "Trip & Fuel Range", "Full 15-Theme Support"]
+    },
+    {
+      id: "emergency",
+      label: "Emergency",
+      title: "Emergency Pursuit Console",
+      desc: "Certified pursuit speedometer with a dedicated Peak Speed lock bay, lightbar & siren status, helicopter/cruiser Searchlight indicator, and optional zero-extra-keybind Code 2 / Code 3 & Make Way traffic-parting HUD.",
+      analog:  "https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/Emergency-Analog-v2.jpg",
+      digital: "https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/Emergency-Digital-v2.jpg",
+      chips: ["Pursuit Peak Speed Lock", "Code 2 / Code 3 Status", "Make Way Traffic Parting", "Searchlight (SPOT) Badge", "GPS Nav + Route Mode", "Zero Extra Keybinds"]
+    },
+    {
+      id: "sea",
+      label: "Boats",
+      title: "Marine Helm & Depth Sonar",
+      desc: "Authentic nautical Knots (KTS) or matching land units, prop RPM, throttle & trim, rotating compass & boat heel gauge, live scrolling seabed Depth Sonar history, and one-button interactive Anchor & Engine helm status.",
+      analog:  "https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/Boat-Analog-v2.jpg",
+      digital: "https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/Boat-Digital-v2.jpg",
+      chips: ["Authentic Knots (KTS)", "Scrolling Depth Sonar", "Compass & Boat Heel", "One-Button Anchor Status", "Grounded / Rudder Alerts", "Water Temp & Wind"]
+    },
+    {
+      id: "plane",
+      label: "Planes",
+      title: "Fixed-Wing Aviation Cockpit",
+      desc: "Aviation Airspeed (KIAS) with V-speed color bands, live pitch/roll Artificial Horizon, Altimeter (ASL & Radar AGL) + VSI climb/descent tape, Heading Tape (HSI), and 3-Green Landing Gear & EICAS cautions.",
+      analog:  "https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/Plane-Analog-v2.jpg",
+      digital: "https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/Plane-Digital-v2.jpg",
+      chips: ["Airspeed (KIAS) & V-Bands", "Live Artificial Horizon", "Altimeter & VSI", "Heading Tape (HSI)", "3-Green Landing Gear", "Wing / Prop Cautions"]
+    },
+    {
+      id: "heli",
+      label: "Helicopters",
+      title: "Helicopter Rotorcraft Suite",
+      desc: "Main Rotor NR% / Torque / Collective gauge, live 2D Hover & Drift Scope, Radar AGL altitude & VSI, rotor integrity cautions, and conditional Searchlight (SPOT) & Flood Light (FLOOD) indicators.",
+      analog:  "https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/Heli-Analog-v2.jpg",
+      digital: "https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/Heli-Digital-v2.jpg",
+      chips: ["Rotor NR% & Torque", "Live 2D Hover / Drift Scope", "Radar AGL & VSI", "Main / Tail Rotor Cautions", "SPOT & FLOOD Indicators", "Full 15-Theme Support"]
+    },
+    {
+      id: "train",
+      label: "Trains",
+      title: "Locomotive Engineer Control Stand",
+      desc: "Full railroad cab control stand with speed & target bug, mechanical throttle notch gate, Westinghouse 0–90 PSI brake-pipe gauge, reverser state, and live multi-car Consist & Track Grade % — paired with optional Driveable Trains.",
+      analog:  "https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/Train-Analog-v2.jpg",
+      digital: "https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/Train-Digital-v2.jpg",
+      chips: ["Throttle Notch Gate", "Westinghouse 0–90 PSI", "Reverser & E-Brake", "Live Consist & Grade %", "Optional Driveable Trains", "Full 15-Theme Support"]
+    }
+  ];
+
+  const THEMES_TABS = [
+    {
+      id: "hud-analog",
+      label: "15 Core HUDs (Analog)",
+      img: "https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/v30_all15_matrix_analog.jpg",
+      caption: "All 15 structurally unique built-in HUD themes in Analog style: Default, Coastline, Street Scene, Bauhaus GT, Phosphor 84, Autobahn, Corsa, Cyber 86, Nordic Glass, Rustbelt, Retro Chrome, Apex F1, Outback, Tactical MIL, and Tokyo 88."
+    },
+    {
+      id: "hud-digital",
+      label: "15 Core HUDs (Digital)",
+      img: "https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/v30_all15_matrix_digital.jpg",
+      caption: "All 15 built-in Core HUD themes in Digital style — every theme features its own distinct layout geometry and typography, never a copy-pasted box."
+    },
+    {
+      id: "menu-orig",
+      label: "6 Signature Menu Themes",
+      img: "https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/v40_menu_originals_6_v2.jpg",
+      caption: "1World Originals (6 Signature Defaults): Sunset Glass (default), Coastal Mist, Art Deco, Midnight Neon, Carbon Sport, and Frost Clear."
+    },
+    {
+      id: "menu-hud",
+      label: "15 HUD-Matched Menu Themes",
+      img: "https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/v40_menu_hud_styles_15_v2.jpg",
+      caption: "HUD Styles (15 Built-In Menu Themes): Dedicated frosted-glass menus, toolbars, capsules, and custom cursors matched 1-to-1 to every Core HUD theme."
+    },
+    {
+      id: "ui-suite",
+      label: "Toolbar, Quick Nav & Capsules",
+      img: "https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/v40_toolbar_nav_capsules.jpg",
+      caption: "Draggable 940px 2-Row Layout Editor Toolbar, PageUp Multi-Stop Quick Nav + Smart GPS Routing, Floating Notification Capsules, and custom faceted frosted-glass cursor."
+    },
+    {
+      id: "dlc-sdk",
+      label: "Custom Theme Pack SDK",
+      img: "https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/v40_dlc_starterpack_menus_v2.jpg",
+      caption: "Drop custom PNG+JSON HUDs or 5-minute Frosted-Glass Menu Themes into plugins\\1World-Themes\\ with live in-game Hot-Reload. Shown: Official Starter Pack v2.1.0 (Brass Salon & Holo Glass)."
+    }
+  ];
+
+  const FEATURES = {
+    customization: {
+      label: "Customization & Curated Showcase",
+      items: [
+        { kicker: "New in v4.2", title: "1-Click Curated Showcase", text: "Apply hand-crafted, zero-overlap safe-zone layouts (clear of the minimap, bottom-right phone text notifications, vitals & cash HUD) across all 8 Domains in 8 unique Core themes or all 18 Classes showcasing all 15 Core themes." },
+        { kicker: "New in v4.2", title: "5 Full-Suite Saved Snapshot Slots", text: "1-click Save, Load, and Delete buttons storing BOTH all 8 Profiles and all 11 Land Class Presets together in 1World-Dashboard-Snapshots.ini, guarded by 2-step frosted-glass confirmation modals." },
+        { kicker: "3 Layers", title: "Profiles, 18 Class Presets & My Garage", text: "Start with 8 Vehicle Profiles, toggle on 18 Vehicle Class Presets (with real-time hover preview & [V] editor cycling), or style any specific owned car in My Garage (327 models + plates) without touching NPC cars." },
+        { kicker: "Live Editor", title: "128x72 Grid & Draggable 940px Toolbar", text: "Drag widgets anywhere, snap flush to edges, scale 50%–220%, fade 20%–100%, hide with [X], and mix Core + DLC themes per individual cluster — with full mouse, keyboard, and XInput/DualSense support." }
+      ]
+    },
+    driveassist: {
+      label: "Drive Assist & Autopilot",
+      items: [
+        { kicker: "Unified Controls", title: "One Toggle & Cycle Pair", text: "Classic Cruise, Smart Cruise, and Autonomous Autopilot share one live-rebindable Toggle (J / RB+RS) and Cycle (K / RB+LS) pair so you never memorize overlapping hotkeys." },
+        { kicker: "Immersive vs. Free", title: "Authentic Class Progression", text: "In Immersive mode, older classics stay manual, everyday rides get Classic Cruise, modern cruisers add Smart Cruise, and luxury/EV/supercars unlock full Autopilot. Switch to Free mode to unlock all tiers on any car." },
+        { kicker: "Classic & Smart Cruise", title: "Live Throttle/Brake Speed Stepping", text: "Bump your target speed smoothly with W/RT or S/LT while steering naturally, or let Smart Cruise sync automatically to the live posted road speed limit." },
+        { kicker: "4 Modes + Free Cruise", title: "Native Autonomous Autopilot", text: "Choose Calm, Normal, Fast, or Aggressive driving styles with automatic Quick Pit-Stop parking, Free Cruise mode when no waypoint is set, and a live AP status bay in every GPS Nav theme." }
+      ]
+    },
+    navigation: {
+      label: "Quick Nav & Smart GPS",
+      items: [
+        { kicker: "PageUp Popup", title: "5-Category Live Mission Picker", text: "Browse active blips on your current save across 5 Map Index categories (663 verified blips) with clean grouped < 1/N > cycling to set your Primary waypoint without opening the pause map." },
+        { kicker: "3-Slot Queue", title: "Multi-Stop Smart Pit-Stop Routing", text: "Queue up to 3 Pit Stops (auto-detecting Gas vs. EV Chargers and Mod Shop specialties) with along-route detour scoring, automatic shortest-order sorting, and seamless leg handoff back to your Primary destination." },
+        { kicker: "Opt-In Smart GPS", title: "Default / Smart / Shortest / Legal Modes", text: "Switch routing modes live inside PageUp alongside Allow Wrong-Way Roads, Better Side of Pin, and Avoid Highways (Off / Bikes & Scooters / Always) — strictly opt-in with zero binary edits when Off." },
+        { kicker: "15-Theme Badges", title: "Bespoke GPS Nav Bar Integration", text: "Displays theme-matched DEF / SMART / SHORT / LEGAL + NO HWY badges across all 15 Core themes and all 4 road domains, plus optional on-screen 3D floating GPS turn arrows." }
+      ]
+    },
+    telemetry: {
+      label: "Minimap Zoom, Trip Pro & Radio",
+      items: [
+        { kicker: "Opt-In Minimap", title: "Dynamic Minimap Zoom (25%–200%)", text: "Choose Static (separate On-Foot & Driving %) or Speed-Scaled mode (smoothly pulling further out as you accelerate from city streets onto highways). Restores exact vanilla zoom immediately when Off." },
+        { kicker: "OEM Stalk Cycle", title: "Trip Computer Pro + Live ETA", text: "Press O to cycle ODO, AVG+TIME, and RNG+ETA pages directly inside your dashboard, complete with live GPS leg ETAs and Multi-Stop LOW RNG / LOW CHG fuel-range warnings." },
+        { kicker: "1,695 Tracks", title: "Always-On Live Radio Artist & Song", text: "Displays live Station Name plus scrolling Artist & Song metadata directly in your Infotainment Bar across all 1,695 localized tracks, with optional Radio Volume (Q), Skip, and Mute hotkeys." },
+        { kicker: "Zero Clutter", title: "Per-Feature Floating Capsules", text: "Every immersion action uses sleek theme-matched floating notification capsules configurable individually to Off, Hidden UI (only when your HUD is hidden), or Always." }
+      ]
+    },
+    switches: {
+      label: "Cabin Switches, Emergency & Trains",
+      items: [
+        { kicker: "Cabin & Marine", title: "Convertible Roof, Anchor & Searchlights", text: "Auto-close convertible roofs when rain hits, drop or raise boat anchors with one button (B / LB+DPadDown), and toggle helicopter/cruiser Searchlights (L) & Auxiliary Flood Lights (K)." },
+        { kicker: "Road Polish", title: "Auto Indicators, Brake Lights & Flash-to-Pass", text: "Automatic GPS-aware turn signals (tuned for forks, exits, and junctions), realistic held brake lights while stopped, and quick high-beam Flash-to-Pass." },
+        { kicker: "Zero Extra Binds", title: "Unified Emergency Code 2/3 & Make Way", text: "Cleanly integrates siren Code 2 (lights only) / Code 3 (lights + siren) with automatic Make Way traffic parting so civilian drivers pull over smoothly during pursuits." },
+        { kicker: "8th Domain", title: "Driveable Railroad Engineer Trains", text: "Take control of freight and passenger locomotives with realistic weighty acceleration, reverser (R / X), emergency air-brake dump (Space / A), and automatic AI pull-away when you step out." }
+      ]
+    }
+  };
+
+  const INSTALL_TABS = {
+    fresh: [
+      { n: 1, title: "Download Release Archive", text: "Grab the latest 1World-Dashboard-x.y.z.zip from GitHub Releases (or gta6-mods.io, gta6-mods.fr, or gtaviki.com) and extract it." },
+      { n: 2, title: "Copy Into plugins\\", text: "Open the archive's plugins folder and copy both 1World-Dashboard.asi and 1World-Dashboard.ini into your VISE / ViceHook plugins directory (plugins\\ on native 0.9.x, or bin\\plugins\\ on legacy hosted installs)." },
+      { n: 3, title: "Remove Competing Speedometers", text: "Disable or remove any other speedometer mod (including legacy 1World-SpeedHUD.asi) so dashboards do not overlap." },
+      { n: 4, title: "Launch & Press PageDown", text: "Hop into any vehicle and press PageDown for the Frosted-Glass Quick Menu (or PageUp for Multi-Stop Quick Nav). All Immersion features default to Off." }
+    ],
+    update: [
+      { n: 1, title: "Drop-In .asi Replacement", text: "Replace only 1World-Dashboard.asi inside your plugins folder — no extra DLLs or AppData folders needed." },
+      { n: 2, title: "Keep Every .ini File", text: "Keep your existing 1World-Dashboard.ini, Presets.ini, Garage.ini, Odometer.ini, and Snapshots.ini — all layouts, presets, garage overrides, snapshots, keybinds, and odometers carry over." },
+      { n: 3, title: "Theme Packs Stay Safe", text: "100% backwards compatible with all v3.0+ and v4.0+ Theme Packs in plugins\\1World-Themes\\ (and legacy plugins\\1World-Dashboard-Themes\\)." },
+      { n: 4, title: "Built-In Update Checker", text: "The System tab checks GitHub once on launch (silent when offline) and lets you know whenever a hotfix or feature release drops." }
+    ],
+    troubleshoot: [
+      { n: 1, title: "Rebinding Keys & Pad Combos", text: "Open Menu -> System -> Controls & Keybinds to rebind hotkeys or 1–2 button controller combos live in-game (no .ini editing needed)." },
+      { n: 2, title: "Third-Party M&K Mods", text: "1World-Dashboard never calls RegisterRawInputDevices, keeping third-party M&K mods (such as jf-pc-native-controls) 100% compatible. Toggle Block Controls in Menu off if an alternate runner conflicts." },
+      { n: 3, title: "Overlay Fallback Mode", text: "On VISE v0.9.8+, native in-process DX12 rendering runs automatically. Set InProcessOverlay=0 in 1World-Dashboard.ini only if running an older non-VISE host." },
+      { n: 4, title: "Overlapping Immersion Mods", text: "All Immersion features start Off. Disable any standalone autopilot, auto-indicator, GPS arrow, or minimap zoom mod before turning on our built-in versions." }
+    ]
+  };
+
+  // Lightbox
+  const lbEl      = document.getElementById("lightbox");
+  const lbImg     = document.getElementById("lb-img");
+  const lbCap     = document.getElementById("lb-caption");
+  const lbPrevBtn = document.getElementById("lb-prev");
+  const lbNextBtn = document.getElementById("lb-next");
+  let lbSlides = [];
+  let lbIdx = 0;
+
+  function openLightbox(slides, idx) {
+    lbSlides = slides;
+    lbIdx = idx || 0;
+    renderLightbox();
+    lbEl.classList.add("open");
+  }
+  function renderLightbox() {
+    const s = lbSlides[lbIdx];
+    lbImg.src = s.url;
+    lbImg.alt = s.caption || "Preview";
+    lbCap.textContent = (s.caption || "") + (lbSlides.length > 1 ? ` (${lbIdx + 1} / ${lbSlides.length})` : "");
+    const multi = lbSlides.length > 1;
+    lbPrevBtn.style.display = multi ? "" : "none";
+    lbNextBtn.style.display = multi ? "" : "none";
+  }
+  function closeLightbox() { lbEl.classList.remove("open"); }
+  lbPrevBtn.addEventListener("click", () => { lbIdx = (lbIdx - 1 + lbSlides.length) % lbSlides.length; renderLightbox(); });
+  lbNextBtn.addEventListener("click", () => { lbIdx = (lbIdx + 1) % lbSlides.length; renderLightbox(); });
+  document.getElementById("lb-close").addEventListener("click", closeLightbox);
+  lbEl.addEventListener("click", e => { if (e.target === lbEl) closeLightbox(); });
+  window.addEventListener("keydown", e => {
+    if (!lbEl.classList.contains("open")) return;
+    if (e.key === "Escape") closeLightbox();
+    if (e.key === "ArrowLeft" && lbSlides.length > 1) lbPrevBtn.click();
+    if (e.key === "ArrowRight" && lbSlides.length > 1) lbNextBtn.click();
+  });
+
+  document.getElementById("hero-banner-frame").addEventListener("click", () => {
+    openLightbox([{ url: "https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/1world_dashboard_v4_banner.jpg", caption: "1World-Dashboard v4 — Immersion & Frosted-Glass UI Overhaul" }], 0);
+  });
+
+  // 1. Cockpit Explorer
+  const cockpitPills = document.getElementById("cockpit-pills");
+  let activeCockpit = COCKPITS[0];
+
+  function selectCockpit(c) {
+    activeCockpit = c;
+    document.getElementById("cockpit-analog-img").src = c.analog;
+    document.getElementById("cockpit-digital-img").src = c.digital;
+    document.getElementById("cockpit-analog-lbl").textContent = `${c.label} · Analog (Zoom)`;
+    document.getElementById("cockpit-digital-lbl").textContent = `${c.label} · Digital (Zoom)`;
+    document.getElementById("cockpit-title").textContent = c.title;
+    document.getElementById("cockpit-desc").textContent = c.desc;
+    document.getElementById("cockpit-chips").innerHTML = c.chips.map(ch => `<span class="chip"><strong>&#10003;</strong> ${ch}</span>`).join("");
+    cockpitPills.querySelectorAll(".pill").forEach(b => b.classList.toggle("active", b.dataset.id === c.id));
+  }
+
+  COCKPITS.forEach(c => {
+    const b = document.createElement("button");
+    b.className = "pill";
+    b.dataset.id = c.id;
+    b.textContent = c.label;
+    b.addEventListener("click", () => selectCockpit(c));
+    cockpitPills.appendChild(b);
+  });
+  document.getElementById("cockpit-analog-card").addEventListener("click", () => {
+    openLightbox([
+      { url: activeCockpit.analog, caption: `${activeCockpit.title} — Analog` },
+      { url: activeCockpit.digital, caption: `${activeCockpit.title} — Digital` }
+    ], 0);
+  });
+  document.getElementById("cockpit-digital-card").addEventListener("click", () => {
+    openLightbox([
+      { url: activeCockpit.analog, caption: `${activeCockpit.title} — Analog` },
+      { url: activeCockpit.digital, caption: `${activeCockpit.title} — Digital` }
+    ], 1);
+  });
+  selectCockpit(COCKPITS[0]);
+
+  // 2. Theme Gallery Tabs
+  const themePills = document.getElementById("theme-pills");
+  let activeThemeTab = THEMES_TABS[0];
+
+  function selectThemeTab(t) {
+    activeThemeTab = t;
+    document.getElementById("theme-img").src = t.img;
+    document.getElementById("theme-caption").textContent = t.caption;
+    themePills.querySelectorAll(".pill").forEach(b => b.classList.toggle("active", b.dataset.id === t.id));
+  }
+  THEMES_TABS.forEach(t => {
+    const b = document.createElement("button");
+    b.className = "pill";
+    b.dataset.id = t.id;
+    b.textContent = t.label;
+    b.addEventListener("click", () => selectThemeTab(t));
+    themePills.appendChild(b);
+  });
+  const openThemeLb = () => openLightbox(THEMES_TABS.map(t => ({ url: t.img, caption: t.caption })), THEMES_TABS.indexOf(activeThemeTab));
+  document.getElementById("theme-stage").addEventListener("click", openThemeLb);
+  document.getElementById("theme-zoom-btn").addEventListener("click", openThemeLb);
+  selectThemeTab(THEMES_TABS[0]);
+
+  // 3. Feature Explorer Tabs
+  const featPills = document.getElementById("feature-pills");
+  const featGrid  = document.getElementById("feature-grid");
+  function selectFeature(key) {
+    const group = FEATURES[key];
+    featGrid.innerHTML = group.items.map(it => `
+      <article class="feat-box">
+        <span class="feat-kicker">${it.kicker}</span>
+        <h3>${it.title}</h3>
+        <p>${it.text}</p>
+      </article>
+    `).join("");
+    featPills.querySelectorAll(".pill").forEach(b => b.classList.toggle("active", b.dataset.key === key));
+  }
+  Object.entries(FEATURES).forEach(([k, g]) => {
+    const b = document.createElement("button");
+    b.className = "pill";
+    b.dataset.key = k;
+    b.textContent = g.label;
+    b.addEventListener("click", () => selectFeature(k));
+    featPills.appendChild(b);
+  });
+  selectFeature("customization");
+
+  // 4. Install Tabs
+  const installGrid = document.getElementById("install-grid");
+  function selectInstall(key) {
+    installGrid.innerHTML = INSTALL_TABS[key].map(s => `
+      <div class="step-box">
+        <div class="step-num">${s.n}</div>
+        <h4>${s.title}</h4>
+        <p>${s.text}</p>
+      </div>
+    `).join("");
+    document.querySelectorAll("#install-pills .pill").forEach(b => b.classList.toggle("active", b.dataset.tab === key));
+  }
+  document.getElementById("install-pills").addEventListener("click", e => {
+    const b = e.target.closest(".pill");
+    if (b) selectInstall(b.dataset.tab);
+  });
+  selectInstall("fresh");
+
+  // Auto-sync live version badge straight from version.json on main
+  fetch("https://raw.githubusercontent.com/1World-Studios/1World-Dashboard/main/version.json", { cache: "no-cache" })
+    .then(r => r.ok ? r.json() : null)
+    .then(v => {
+      if (v && v.version) {
+        const tag = "v" + String(v.version).replace(/^v/i, "");
+        document.getElementById("nav-ver").textContent = tag;
+        document.getElementById("hero-ver").textContent = tag;
+        document.getElementById("cta-ver").textContent = tag;
+      }
+    })
+    .catch(() => {});
+})();
+</script>
+</body>
+</html>
