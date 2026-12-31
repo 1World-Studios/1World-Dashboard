@@ -1,0 +1,1533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Interactive HUD Builder — 1World-Dashboard | 1World Studios</title>
+<meta name="description" content="Full interactive drag-and-drop HUD Layout Editor for 1World-Dashboard — all 8 vehicle domains (+ EV), all 18 class presets, all 15 Core themes in Analog & Digital, 128x72 grid snapping, Curated Showcase, and exact .ini export." />
+<style>
+  :root {
+    --bg: #08090f;
+    --glass: rgba(20, 24, 38, 0.78);
+    --glass-strong: rgba(15, 19, 31, 0.90);
+    --border: rgba(255, 255, 255, 0.12);
+    --border-strong: rgba(255, 255, 255, 0.24);
+    --text: #f2f5fb;
+    --text-soft: #b2bccf;
+    --text-muted: #7a859d;
+    --coral: #ff8c72;
+    --coral-soft: rgba(255, 140, 114, 0.18);
+    --aqua: #6ceae0;
+    --aqua-soft: rgba(108, 234, 224, 0.16);
+    --gold: #ffd384;
+    --gold-soft: rgba(255, 211, 132, 0.16);
+    --danger: #ff6c8a;
+    --shadow: 0 18px 46px rgba(0, 0, 0, 0.55);
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; height: 100%; }
+  body {
+    min-height: 100vh;
+    background:
+      radial-gradient(920px 520px at 10% -5%, rgba(255, 140, 114, 0.16), transparent 65%),
+      radial-gradient(860px 500px at 90% 0%, rgba(108, 234, 224, 0.13), transparent 62%),
+      var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+    line-height: 1.45;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  .app-shell {
+    max-width: 1560px;
+    margin: 0 auto;
+    padding: 14px 16px 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  /* Header Bar */
+  .topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding: 10px 15px;
+    background: var(--glass-strong);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 750;
+    font-size: 14.5px;
+  }
+  .brand-mark {
+    width: 32px;
+    height: 32px;
+    border-radius: 9px;
+    display: grid;
+    place-items: center;
+    font-weight: 850;
+    font-size: 13px;
+    color: #0b0d14;
+    background: linear-gradient(135deg, var(--coral), var(--gold) 52%, var(--aqua));
+  }
+  .brand-sub {
+    display: block;
+    font-size: 10.5px;
+    font-weight: 650;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+
+  .mode-switch {
+    display: inline-flex;
+    padding: 3px;
+    border-radius: 11px;
+    background: rgba(8, 10, 16, 0.72);
+    border: 1px solid var(--border);
+    gap: 3px;
+  }
+  .mode-btn {
+    padding: 7px 13px;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    background: transparent;
+    color: var(--text-soft);
+    font-size: 12.8px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.14s ease;
+  }
+  .mode-btn:hover { color: var(--text); }
+  .mode-btn.active {
+    background: var(--coral-soft);
+    border-color: rgba(255, 140, 114, 0.55);
+    color: #fff;
+  }
+
+  .top-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px 13px;
+    border-radius: 10px;
+    font-size: 12.8px;
+    font-weight: 650;
+    border: 1px solid var(--border);
+    background: rgba(255, 255, 255, 0.055);
+    color: var(--text);
+    cursor: pointer;
+    text-decoration: none;
+    transition: transform 0.12s ease, background 0.12s ease, border-color 0.12s ease;
+    white-space: nowrap;
+  }
+  .btn:hover {
+    background: rgba(255, 255, 255, 0.12);
+    border-color: var(--border-strong);
+    transform: translateY(-1px);
+  }
+  .btn-primary {
+    background: linear-gradient(135deg, #ff8c72, #ff6c8a);
+    color: #0b0d14;
+    border-color: rgba(255, 255, 255, 0.25);
+    box-shadow: 0 6px 20px rgba(255, 120, 125, 0.28);
+  }
+  .btn-primary:hover {
+    background: linear-gradient(135deg, #ff9e87, #ff829c);
+  }
+  .btn-aqua {
+    background: var(--aqua-soft);
+    color: var(--aqua);
+    border-color: rgba(108, 234, 224, 0.38);
+  }
+  .btn-aqua:hover { background: rgba(108, 234, 224, 0.25); }
+  .btn-gold {
+    background: var(--gold-soft);
+    color: var(--gold);
+    border-color: rgba(255, 211, 132, 0.38);
+  }
+  .btn-gold:hover { background: rgba(255, 211, 132, 0.26); }
+
+  /* 16:9 Interactive Viewport Stage */
+  .stage-shell {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    max-height: calc(100vh - 178px);
+    margin: 0 auto;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
+    background: #0c1018;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: none;
+  }
+
+  /* Backdrops */
+  .stage-shell.bg-studio {
+    background:
+      radial-gradient(ellipse at 50% 42%, #182032 0%, #0b0e16 70%, #07080d 100%);
+  }
+  .stage-shell.bg-day {
+    background:
+      linear-gradient(180deg, #4b8ec2 0%, #86bdd9 34%, #d6c5a3 46%, #45494e 47%, #30343a 100%);
+  }
+  .stage-shell.bg-night {
+    background:
+      radial-gradient(circle at 25% 32%, rgba(255, 92, 141, 0.24), transparent 42%),
+      radial-gradient(circle at 78% 28%, rgba(56, 224, 240, 0.20), transparent 44%),
+      linear-gradient(180deg, #0b0e1e 0%, #1a1230 42%, #14151c 46%, #0c0d13 100%);
+  }
+  .stage-shell.bg-custom {
+    background-size: cover;
+    background-position: center;
+  }
+
+  #hud-canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    cursor: default;
+  }
+
+  /* Draggable Frosted-Glass In-Game Layout Editor Toolbar */
+  .editor-toolbar {
+    position: absolute;
+    top: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 20;
+    width: min(980px, calc(100% - 24px));
+    background: rgba(16, 20, 32, 0.86);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 15px;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.58);
+    overflow: hidden;
+  }
+  .editor-toolbar::before {
+    content: "";
+    display: block;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--coral), var(--gold), var(--aqua), transparent);
+    opacity: 0.85;
+  }
+  .tb-drag-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 5px 12px;
+    background: rgba(255, 255, 255, 0.035);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    cursor: grab;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+  .tb-drag-bar:active { cursor: grabbing; }
+  .tb-drag-title { display: flex; align-items: center; gap: 8px; color: var(--text-soft); }
+  .tb-status {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 11px;
+    color: var(--aqua);
+    text-transform: none;
+    letter-spacing: 0;
+  }
+  .tb-row {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    flex-wrap: wrap;
+    padding: 7px 11px;
+  }
+  .tb-row + .tb-row {
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
+    padding-top: 6px;
+  }
+  .tb-group {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 3px 7px;
+    border-radius: 9px;
+    background: rgba(8, 10, 16, 0.56);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    font-size: 12px;
+  }
+  .keycap {
+    display: inline-grid;
+    place-items: center;
+    min-width: 19px;
+    height: 19px;
+    padding: 0 5px;
+    border-radius: 5px;
+    background: rgba(255, 140, 114, 0.20);
+    border: 1px solid rgba(255, 140, 114, 0.48);
+    color: #ffd5cb;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 10.5px;
+    font-weight: 800;
+  }
+  .tb-label {
+    font-size: 11.5px;
+    font-weight: 650;
+    color: var(--text-muted);
+  }
+  .tb-select, .tb-btn {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    color: var(--text);
+    border-radius: 7px;
+    padding: 4px 8px;
+    font-size: 12px;
+    font-weight: 650;
+    cursor: pointer;
+    outline: none;
+  }
+  .tb-select { background: #141928; }
+  .tb-btn:hover, .tb-select:hover { border-color: rgba(255, 255, 255, 0.30); }
+  .tb-btn.on {
+    background: var(--coral-soft);
+    border-color: rgba(255, 140, 114, 0.55);
+    color: #fff;
+  }
+  .tb-btn.on-aqua {
+    background: var(--aqua-soft);
+    border-color: rgba(108, 234, 224, 0.55);
+    color: var(--aqua);
+  }
+  .tb-btn.danger-on {
+    background: rgba(255, 108, 138, 0.20);
+    border-color: rgba(255, 108, 138, 0.55);
+    color: #ff9cb0;
+  }
+  .tb-range {
+    width: 78px;
+    accent-color: var(--coral);
+    cursor: pointer;
+  }
+  .tb-val {
+    min-width: 34px;
+    text-align: right;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 11.5px;
+    color: var(--gold);
+  }
+
+  /* Bottom Widget Strip & Shortcut Legend */
+  .dock-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding: 10px 14px;
+    background: var(--glass);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+  }
+  .widget-pills {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    flex-wrap: wrap;
+  }
+  .w-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 11px;
+    border-radius: 9px;
+    border: 1px solid var(--border);
+    background: rgba(8, 10, 16, 0.55);
+    color: var(--text-soft);
+    font-size: 12.2px;
+    font-weight: 650;
+    cursor: pointer;
+    transition: all 0.12s ease;
+  }
+  .w-pill:hover { color: var(--text); border-color: var(--border-strong); }
+  .w-pill.active {
+    background: var(--coral-soft);
+    border-color: rgba(255, 140, 114, 0.58);
+    color: #fff;
+  }
+  .w-pill.hidden-w {
+    opacity: 0.55;
+    border-style: dashed;
+  }
+  .w-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--aqua);
+  }
+  .w-pill.hidden-w .w-dot { background: var(--danger); }
+
+  .shortcuts-hint {
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+  .shortcuts-hint strong { color: var(--text-soft); }
+
+  /* Loading Overlay */
+  .loading-pill {
+    position: absolute;
+    bottom: 14px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 25;
+    padding: 7px 14px;
+    border-radius: 999px;
+    background: rgba(12, 16, 26, 0.88);
+    border: 1px solid rgba(108, 234, 224, 0.45);
+    color: var(--aqua);
+    font-size: 12.5px;
+    font-weight: 650;
+    display: none;
+  }
+  .loading-pill.show { display: inline-flex; align-items: center; gap: 8px; }
+
+  /* Export INI Modal */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 999;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(5, 7, 12, 0.82);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+  .modal-backdrop.open { display: flex; }
+  .modal {
+    width: 100%;
+    max-width: 820px;
+    max-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: #121624;
+    border: 1px solid var(--border-strong);
+    border-radius: 20px;
+    box-shadow: 0 30px 90px rgba(0, 0, 0, 0.72);
+  }
+  .modal-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 16px 22px;
+    border-bottom: 1px solid var(--border);
+    background: rgba(255, 255, 255, 0.03);
+  }
+  .modal-head h2 { margin: 0; font-size: 18px; }
+  .modal-body {
+    padding: 18px 22px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .export-tabs {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .export-tab {
+    padding: 8px 13px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: rgba(255, 255, 255, 0.04);
+    color: var(--text-soft);
+    font-size: 12.8px;
+    font-weight: 650;
+    cursor: pointer;
+  }
+  .export-tab.active {
+    background: var(--coral-soft);
+    border-color: rgba(255, 140, 114, 0.55);
+    color: #fff;
+  }
+  .guide-box {
+    padding: 13px 16px;
+    border-radius: 12px;
+    background: rgba(108, 234, 224, 0.08);
+    border: 1px solid rgba(108, 234, 224, 0.28);
+    font-size: 13.2px;
+    color: var(--text-soft);
+  }
+  .guide-box strong { color: var(--text); }
+  .guide-box ol { margin: 8px 0 0; padding-left: 20px; }
+  .guide-box li { margin: 4px 0; }
+  .guide-box code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 12px;
+    padding: 2px 5px;
+    border-radius: 4px;
+    background: rgba(0, 0, 0, 0.35);
+    color: var(--aqua);
+  }
+  .ini-pre {
+    margin: 0;
+    padding: 14px 16px;
+    border-radius: 12px;
+    background: #090b12;
+    border: 1px solid var(--border);
+    color: #d7e4f8;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 12.2px;
+    line-height: 1.5;
+    max-height: 310px;
+    overflow: auto;
+    white-space: pre;
+  }
+  .modal-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding: 14px 22px;
+    border-top: 1px solid var(--border);
+    background: rgba(255, 255, 255, 0.02);
+  }
+</style>
+</head>
+<body>
+<div class="app-shell">
+
+  <!-- Top Studio & Mode Bar -->
+  <header class="topbar">
+    <a class="brand" href="../">
+      <div class="brand-mark">1W</div>
+      <div>
+        1World-Dashboard
+        <span class="brand-sub">Interactive HUD Layout Builder</span>
+      </div>
+    </a>
+
+    <div class="mode-switch" role="tablist" aria-label="Editor Mode">
+      <button class="mode-btn active" id="mode-profiles" type="button">Profiles Mode (8 Domains)</button>
+      <button class="mode-btn" id="mode-presets" type="button">Presets Mode (18 Classes)</button>
+    </div>
+
+    <div class="top-actions">
+      <button class="btn btn-gold" id="btn-curated" type="button" title="Apply v4.2 1-Click Curated Showcase to the active mode">Apply Curated Showcase</button>
+      <button class="btn" id="btn-reset" type="button" title="Reset current vehicle/class back to clean Default">Reset Vehicle</button>
+      <button class="btn btn-primary" id="btn-export" type="button">Export .INI Code</button>
+      <a class="btn btn-aqua" href="../">&larr; Back to Mod Site</a>
+    </div>
+  </header>
+
+  <!-- 16:9 Interactive Layout Canvas -->
+  <main class="stage-shell bg-studio" id="stage-shell">
+    <canvas id="hud-canvas"></canvas>
+
+    <!-- Draggable 2-Row In-Game Layout Editor Toolbar -->
+    <div class="editor-toolbar" id="editor-toolbar">
+      <div class="tb-drag-bar" id="tb-drag-bar">
+        <div class="tb-drag-title">
+          <span>&#9776; Layout Editor Toolbar (Drag Anywhere)</span>
+        </div>
+        <span class="tb-status" id="tb-status">Loading real in-game HUD sprites...</span>
+      </div>
+
+      <!-- Row 1: Vehicle/Class, EV toggle, Style, Theme, Scope -->
+      <div class="tb-row">
+        <div class="tb-group">
+          <span class="keycap">V</span>
+          <button class="tb-btn" id="veh-prev" type="button" title="Previous Vehicle / Preset (Shift+V)">&lsaquo;</button>
+          <select class="tb-select" id="veh-select" aria-label="Select vehicle or class"></select>
+          <button class="tb-btn" id="veh-next" type="button" title="Next Vehicle / Preset (V)">&rsaquo;</button>
+        </div>
+
+        <div class="tb-group" id="ev-group">
+          <span class="tb-label">EV:</span>
+          <button class="tb-btn" id="btn-ev" type="button" title="Preview EV Power/Regen Primary Cluster">Off</button>
+        </div>
+
+        <div class="tb-group">
+          <span class="keycap">S</span>
+          <button class="tb-btn" id="btn-style" type="button" title="Toggle Analog / Digital (S)">Analog</button>
+        </div>
+
+        <div class="tb-group">
+          <span class="keycap">T</span>
+          <button class="tb-btn" id="theme-prev" type="button" title="Previous Theme (Shift+T)">&lsaquo;</button>
+          <select class="tb-select" id="theme-select" aria-label="Select HUD Theme"></select>
+          <button class="tb-btn" id="theme-next" type="button" title="Next Theme (T)">&rsaquo;</button>
+        </div>
+
+        <div class="tb-group">
+          <span class="keycap">A</span>
+          <button class="tb-btn" id="btn-scope" type="button" title="Apply Theme & Style to One widget or All widgets (A)">Scope: One</button>
+        </div>
+      </div>
+
+      <!-- Row 2: Scale, Opacity, Hide/Ghosts, Grid, Safe Zones, Backdrop -->
+      <div class="tb-row">
+        <div class="tb-group">
+          <span class="keycap">+/-</span>
+          <span class="tb-label">Scale</span>
+          <input class="tb-range" id="scale-range" type="range" min="50" max="220" step="5" value="100" />
+          <span class="tb-val" id="scale-val">100%</span>
+        </div>
+
+        <div class="tb-group">
+          <span class="keycap">O</span>
+          <span class="tb-label">Opacity</span>
+          <input class="tb-range" id="opacity-range" type="range" min="20" max="100" step="2" value="92" />
+          <span class="tb-val" id="opacity-val">92%</span>
+        </div>
+
+        <div class="tb-group">
+          <span class="keycap">X</span>
+          <button class="tb-btn" id="btn-hide" type="button" title="Hide or Unhide selected widget (X)">Visible</button>
+          <button class="tb-btn on-aqua" id="btn-ghosts" type="button" title="Show hidden widgets as dashed frames">Ghosts: On</button>
+        </div>
+
+        <div class="tb-group">
+          <span class="keycap">G</span>
+          <button class="tb-btn on-aqua" id="btn-grid" type="button" title="Toggle 128x72 Snap Grid (G)">Grid: On</button>
+          <button class="tb-btn on-aqua" id="btn-safe" type="button" title="Show game HUD safe-zone guides (Minimap, Phone Texts, Vitals, Cash)">Safe Zones</button>
+        </div>
+
+        <div class="tb-group">
+          <span class="tb-label">BG</span>
+          <select class="tb-select" id="bg-select" aria-label="Stage backdrop">
+            <option value="studio">Dark Studio</option>
+            <option value="day">Day Coastal</option>
+            <option value="night">Night Neon</option>
+            <option value="custom">Custom Image...</option>
+          </select>
+          <input id="bg-file" type="file" accept="image/*" style="display:none;" />
+        </div>
+      </div>
+    </div>
+
+    <div class="loading-pill" id="loading-pill">Loading theme sprites...</div>
+  </main>
+
+  <!-- Bottom Widget Quick-Select Dock & Shortcuts -->
+  <section class="dock-bar">
+    <div class="widget-pills" id="widget-pills"></div>
+    <div class="shortcuts-hint">
+      <strong>Drag</strong> widgets on exact 128&times;72 grid &middot;
+      <strong>Wheel</strong> over widget to scale &middot;
+      <strong>Arrows</strong> nudge 1 cell &middot;
+      <strong>S</strong> Style &middot; <strong>T</strong> Theme &middot; <strong>A</strong> Scope &middot; <strong>X</strong> Hide &middot; <strong>V</strong> Vehicle &middot; <strong>G</strong> Grid
+    </div>
+  </section>
+
+</div>
+
+<!-- Export INI Modal -->
+<div class="modal-backdrop" id="export-modal" role="dialog" aria-modal="true" aria-label="Export INI Configuration">
+  <div class="modal">
+    <div class="modal-head">
+      <h2>Export to 1World-Dashboard .INI</h2>
+      <button class="btn" id="modal-close" type="button">Close (Esc)</button>
+    </div>
+    <div class="modal-body">
+      <div class="export-tabs" id="export-tabs">
+        <button class="export-tab active" data-scope="current" type="button" id="exp-tab-cur">Current Vehicle Only</button>
+        <button class="export-tab" data-scope="all-profiles" type="button">All 8 Profiles (1World-Dashboard.ini)</button>
+        <button class="export-tab" data-scope="all-presets" type="button">All 11 Land Class Presets (Presets.ini)</button>
+      </div>
+
+      <div class="guide-box" id="export-guide"></div>
+      <pre class="ini-pre" id="export-code"></pre>
+    </div>
+    <div class="modal-foot">
+      <span style="font-size:12.5px;color:var(--text-muted);">100% native 1World-Dashboard v4.2+ format &mdash; zero extra tools required.</span>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button class="btn" id="btn-download-ini" type="button">Download .ini Snippet</button>
+        <button class="btn btn-primary" id="btn-copy-ini" type="button">Copy INI Code</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+(() => {
+  const WIN_W = 2560, WIN_H = 1440, CELL = 20, COLS = 128, ROWS = 72;
+
+  let DATA = null;
+  let state = {
+    presetsMode: false,      // false = Profiles (8 domains), true = Presets (18 unified classes)
+    profileIdx: 0,           // 0..7
+    presetIdx: 0,            // 0..17 (0..10 = Land classes, 11..17 = Domains 1..7)
+    evPreview: false,
+    scopeAll: false,
+    selectedW: 0,
+    hoveredW: -1,
+    showGrid: true,
+    showSafeZones: true,
+    showGhosts: true,
+    profiles: [],            // deep copy of 8 DomainConfig
+    landClasses: []          // deep copy of 11 LandClass DomainConfig
+  };
+
+  // Sprite sheet cache: key "t00_a" -> { img, loaded }
+  const sheetCache = new Map();
+  let pendingLoads = 0;
+
+  // Dragging state (widgets)
+  let draggingW = -1;
+  let dragGrabOffX = 0, dragGrabOffY = 0;
+  let exportScope = "current";
+
+  // DOM refs
+  const stageEl      = document.getElementById("stage-shell");
+  const canvas       = document.getElementById("hud-canvas");
+  const ctx          = canvas.getContext("2d");
+  const statusEl     = document.getElementById("tb-status");
+  const loadPill     = document.getElementById("loading-pill");
+  const vehSelect    = document.getElementById("veh-select");
+  const themeSelect  = document.getElementById("theme-select");
+  const evGroup      = document.getElementById("ev-group");
+  const btnEv        = document.getElementById("btn-ev");
+  const btnStyle     = document.getElementById("btn-style");
+  const btnScope     = document.getElementById("btn-scope");
+  const scaleRange   = document.getElementById("scale-range");
+  const scaleVal     = document.getElementById("scale-val");
+  const opacityRange = document.getElementById("opacity-range");
+  const opacityVal   = document.getElementById("opacity-val");
+  const btnHide      = document.getElementById("btn-hide");
+  const btnGhosts    = document.getElementById("btn-ghosts");
+  const btnGrid      = document.getElementById("btn-grid");
+  const btnSafe      = document.getElementById("btn-safe");
+  const bgSelect     = document.getElementById("bg-select");
+  const bgFile       = document.getElementById("bg-file");
+  const widgetPills  = document.getElementById("widget-pills");
+  const exportModal  = document.getElementById("export-modal");
+  const exportCode   = document.getElementById("export-code");
+  const exportGuide  = document.getElementById("export-guide");
+
+  const clone = (o) => JSON.parse(JSON.stringify(o));
+  const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+
+  function getActiveMeta() {
+    if (!state.presetsMode) {
+      const d = DATA.domains[state.profileIdx];
+      return {
+        isLandClass: false,
+        domainIdx: state.profileIdx,
+        landClassIdx: -1,
+        label: d.name,
+        iniSection: d.ini,
+        iniFile: "1World-Dashboard.ini",
+        dc: state.profiles[state.profileIdx]
+      };
+    }
+    if (state.presetIdx < DATA.landClasses.length) {
+      const lc = DATA.landClasses[state.presetIdx];
+      return {
+        isLandClass: true,
+        domainIdx: 0,
+        landClassIdx: state.presetIdx,
+        label: `Land: ${lc.name}`,
+        iniSection: lc.ini,
+        iniFile: "1World-Dashboard-Presets.ini",
+        dc: state.landClasses[state.presetIdx]
+      };
+    }
+    const domIdx = (state.presetIdx - DATA.landClasses.length) + 1;
+    const d = DATA.domains[domIdx];
+    return {
+      isLandClass: false,
+      domainIdx: domIdx,
+      landClassIdx: -1,
+      label: d.name,
+      iniSection: d.ini,
+      iniFile: "1World-Dashboard.ini",
+      dc: state.profiles[domIdx]
+    };
+  }
+
+  function sheetKeyFor(themeIdx, styleIdx) {
+    return `t${String(themeIdx).padStart(2, "0")}_${styleIdx ? "d" : "a"}`;
+  }
+
+  function spriteSlotKey(domainIdx, wi) {
+    if (domainIdx === 0 && wi === 0 && state.evPreview) return "0_0_ev";
+    return `${domainIdx}_${wi}`;
+  }
+
+  function ensureSheet(themeIdx, styleIdx) {
+    const key = sheetKeyFor(themeIdx, styleIdx);
+    const existing = sheetCache.get(key);
+    if (existing) return existing;
+    const entry = { img: new Image(), loaded: false };
+    pendingLoads++;
+    loadPill.classList.add("show");
+    entry.img.onload = () => {
+      entry.loaded = true;
+      pendingLoads = Math.max(0, pendingLoads - 1);
+      if (pendingLoads === 0) loadPill.classList.remove("show");
+      render();
+    };
+    entry.img.onerror = () => {
+      pendingLoads = Math.max(0, pendingLoads - 1);
+      if (pendingLoads === 0) loadPill.classList.remove("show");
+    };
+    entry.img.src = `sprites/${key}.png`;
+    sheetCache.set(key, entry);
+    return entry;
+  }
+
+  // Exact C++ dash_types.h ComputeWidgetGridRect() math (2560x1440 / 20px cells)
+  function computeWidgetRect(domainIdx, wi, dc) {
+    const wc = dc.widgets[wi];
+    const sk = sheetKeyFor(wc.theme, wc.style);
+    const slotK = spriteSlotKey(domainIdx, wi);
+    const sheetMeta = DATA.sheets[sk];
+    const rect = (sheetMeta && sheetMeta.rects[slotK]) || [0, 0, 240, 120];
+    const cw = rect[2], ch = rect[3];
+    const ts = wc.scale / 100.0;
+
+    const cellsW = Math.max(3, Math.round((cw * ts) / CELL));
+    const cellsH = Math.max(2, Math.round((ch * ts) / CELL));
+    const w = Math.min(WIN_W, cellsW * CELL);
+    const h = Math.min(WIN_H, cellsH * CELL);
+    const usableW = Math.max(0, WIN_W - w);
+    const usableH = Math.max(0, WIN_H - h);
+    const x = Math.round(usableW * (wc.posX100 / 10000.0));
+    const y = Math.round(usableH * (wc.posY100 / 10000.0));
+    return { x, y, w, h, usableW, usableH, cellsW, cellsH, srcRect: rect, sheetKey: sk };
+  }
+
+  // Exact C++ dash_types.h SnapPixelPosToGrid() math
+  function snapToGrid(desiredX, desiredY, usableW, usableH) {
+    const maxCol = Math.max(0, Math.floor(usableW / CELL));
+    const maxRow = Math.max(0, Math.floor(usableH / CELL));
+    const col = clamp(Math.round(desiredX / CELL), 0, maxCol);
+    const row = clamp(Math.round(desiredY / CELL), 0, maxRow);
+    const snapX = col * CELL;
+    const snapY = row * CELL;
+    const posX100 = usableW > 0 ? clamp(Math.round((snapX / usableW) * 10000.0), 0, 10000) : 5000;
+    const posY100 = usableH > 0 ? clamp(Math.round((snapY / usableH) * 10000.0), 0, 10000) : 5000;
+    return { posX100, posY100 };
+  }
+
+  function resizeCanvas() {
+    const rc = stageEl.getBoundingClientRect();
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const w = Math.max(320, Math.round(rc.width * dpr));
+    const h = Math.max(180, Math.round(rc.height * dpr));
+    if (canvas.width !== w || canvas.height !== h) {
+      canvas.width = w;
+      canvas.height = h;
+    }
+    render();
+  }
+
+  function clientToLogical(clientX, clientY) {
+    const rc = stageEl.getBoundingClientRect();
+    return {
+      x: ((clientX - rc.left) / rc.width) * WIN_W,
+      y: ((clientY - rc.top) / rc.height) * WIN_H
+    };
+  }
+
+  function drawSafeZones(sx, sy) {
+    const zones = [
+      { label: "MINIMAP + VITALS SAFE ZONE", x: 34, y: 1110, w: 465, h: 300, color: "rgba(108, 234, 224, 0.34)" },
+      { label: "PHONE TEXT NOTIFS SAFE ZONE", x: 2050, y: 1090, w: 475, h: 318, color: "rgba(255, 211, 132, 0.34)" },
+      { label: "TOP-LEFT HUD", x: 34, y: 28, w: 360, h: 118, color: "rgba(255, 140, 114, 0.28)" },
+      { label: "TOP-RIGHT CASH / WANTED", x: 2150, y: 28, w: 375, h: 126, color: "rgba(255, 140, 114, 0.28)" }
+    ];
+    ctx.save();
+    for (const z of zones) {
+      ctx.fillStyle = z.color.replace(/0\.\d+\)$/, "0.08)");
+      ctx.strokeStyle = z.color;
+      ctx.lineWidth = Math.max(1.5, 2 * sx);
+      ctx.setLineDash([8 * sx, 6 * sx]);
+      ctx.fillRect(z.x * sx, z.y * sy, z.w * sx, z.h * sy);
+      ctx.strokeRect(z.x * sx, z.y * sy, z.w * sx, z.h * sy);
+      ctx.setLineDash([]);
+      ctx.fillStyle = z.color.replace(/0\.\d+\)$/, "0.85)");
+      ctx.font = `700 ${Math.max(9, Math.round(16 * sx))}px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`;
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.fillText(z.label, (z.x + z.w * 0.5) * sx, (z.y + z.h * 0.5) * sy);
+    }
+    ctx.restore();
+  }
+
+  function render() {
+    if (!DATA) return;
+    const W = canvas.width, H = canvas.height;
+    const sx = W / WIN_W, sy = H / WIN_H;
+    ctx.clearRect(0, 0, W, H);
+
+    // 1. 128x72 Snap Grid
+    if (state.showGrid) {
+      ctx.save();
+      ctx.lineWidth = 1;
+      for (let c = 0; c <= COLS; c++) {
+        const px = Math.round(c * CELL * sx) + 0.5;
+        ctx.strokeStyle = (c === 64) ? "rgba(108, 234, 224, 0.28)"
+                        : (c % 8 === 0) ? "rgba(255, 255, 255, 0.11)"
+                        : "rgba(255, 255, 255, 0.04)";
+        ctx.beginPath();
+        ctx.moveTo(px, 0);
+        ctx.lineTo(px, H);
+        ctx.stroke();
+      }
+      for (let r = 0; r <= ROWS; r++) {
+        const py = Math.round(r * CELL * sy) + 0.5;
+        ctx.strokeStyle = (r === 36) ? "rgba(108, 234, 224, 0.28)"
+                        : (r % 6 === 0) ? "rgba(255, 255, 255, 0.11)"
+                        : "rgba(255, 255, 255, 0.04)";
+        ctx.beginPath();
+        ctx.moveTo(0, py);
+        ctx.lineTo(W, py);
+        ctx.stroke();
+      }
+      ctx.restore();
+    }
+
+    // 2. 16:9 Game HUD Safe-Zone Guides
+    if (state.showSafeZones) {
+      drawSafeZones(sx, sy);
+    }
+
+    // 3. Render Real GDI+ Widget Sprites
+    const meta = getActiveMeta();
+    const domMeta = DATA.domains[meta.domainIdx];
+    const dc = meta.dc;
+    const wCount = domMeta.widgets.length;
+    const alphaMul = clamp(dc.opacity, 20, 100) / 100.0;
+
+    for (let wi = 0; wi < wCount; wi++) {
+      const wc = dc.widgets[wi];
+      const isGhost = !wc.enabled;
+      if (isGhost && !state.showGhosts) continue;
+
+      const r = computeWidgetRect(meta.domainIdx, wi, dc);
+      const sheet = ensureSheet(wc.theme, wc.style);
+      const dx = r.x * sx, dy = r.y * sy, dw = r.w * sx, dh = r.h * sy;
+
+      ctx.save();
+      if (sheet.loaded) {
+        const [srcX, srcY, srcW, srcH] = r.srcRect;
+        ctx.globalAlpha = isGhost ? 0.30 : alphaMul;
+        const isCirc = (wc.style === 0) && domMeta.widgets[wi].circularAnalog;
+        if (isCirc) {
+          const uSc = Math.min(dw / srcW, dh / srcH);
+          const rw = srcW * uSc, rh = srcH * uSc;
+          ctx.drawImage(sheet.img, srcX, srcY, srcW, srcH,
+                        dx + (dw - rw) * 0.5, dy + (dh - rh) * 0.5, rw, rh);
+        } else {
+          ctx.drawImage(sheet.img, srcX, srcY, srcW, srcH, dx, dy, dw, dh);
+        }
+      } else {
+        ctx.fillStyle = "rgba(255,255,255,0.06)";
+        ctx.fillRect(dx, dy, dw, dh);
+      }
+      ctx.restore();
+
+      // Editor Selection / Hover / Ghost Frame
+      const isSel = (wi === state.selectedW);
+      const isHov = (wi === state.hoveredW);
+      const isDrag = (wi === draggingW);
+      ctx.save();
+      if (isGhost) {
+        ctx.strokeStyle = isSel ? "rgba(255, 108, 138, 0.92)" : "rgba(255, 108, 138, 0.52)";
+        ctx.lineWidth = Math.max(1.5, (isSel ? 3 : 2) * sx);
+        ctx.setLineDash([7 * sx, 5 * sx]);
+        ctx.strokeRect(dx + 1, dy + 1, dw - 2, dh - 2);
+        ctx.setLineDash([]);
+      } else if (isDrag || isSel || isHov) {
+        ctx.strokeStyle = isDrag ? "#6ceae0" : isSel ? "#ff8c72" : "rgba(108, 234, 224, 0.65)";
+        ctx.lineWidth = Math.max(1.5, (isSel || isDrag ? 3.2 : 2) * sx);
+        ctx.strokeRect(dx + 1, dy + 1, dw - 2, dh - 2);
+      } else {
+        ctx.strokeStyle = "rgba(255, 255, 255, 0.16)";
+        ctx.lineWidth = 1;
+        ctx.strokeRect(dx + 0.5, dy + 0.5, dw - 1, dh - 1);
+      }
+
+      if (isSel || isHov || isGhost) {
+        const wLabel = `${domMeta.widgets[wi].name}${isGhost ? " [HIDDEN]" : ""}`;
+        ctx.font = `700 ${Math.max(10, Math.round(18 * sx))}px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`;
+        const tw = ctx.measureText(wLabel).width;
+        const padX = Math.max(6, 10 * sx), ph = Math.max(16, 26 * sx);
+        const ly = Math.max(2, dy - ph - 3);
+        ctx.fillStyle = isGhost ? "rgba(42, 14, 24, 0.88)" : isSel ? "rgba(24, 18, 26, 0.90)" : "rgba(12, 18, 28, 0.84)";
+        ctx.fillRect(dx, ly, tw + padX * 2, ph);
+        ctx.strokeStyle = isGhost ? "#ff6c8a" : isSel ? "#ff8c72" : "#6ceae0";
+        ctx.lineWidth = 1;
+        ctx.strokeRect(dx, ly, tw + padX * 2, ph);
+        ctx.fillStyle = "#f2f5fb";
+        ctx.textAlign = "left";
+        ctx.textBaseline = "middle";
+        ctx.fillText(wLabel, dx + padX, ly + ph * 0.52);
+      }
+      ctx.restore();
+    }
+  }
+
+  function populateVehicleDropdown() {
+    vehSelect.innerHTML = "";
+    if (!state.presetsMode) {
+      DATA.domains.forEach((d, idx) => {
+        const opt = document.createElement("option");
+        opt.value = String(idx);
+        opt.textContent = d.name;
+        vehSelect.appendChild(opt);
+      });
+      vehSelect.value = String(state.profileIdx);
+    } else {
+      DATA.landClasses.forEach((lc, idx) => {
+        const opt = document.createElement("option");
+        opt.value = String(idx);
+        opt.textContent = `Preset: ${lc.name}`;
+        vehSelect.appendChild(opt);
+      });
+      for (let di = 1; di < DATA.domains.length; di++) {
+        const idx = DATA.landClasses.length + (di - 1);
+        const opt = document.createElement("option");
+        opt.value = String(idx);
+        opt.textContent = `Preset: ${DATA.domains[di].name}`;
+        vehSelect.appendChild(opt);
+      }
+      vehSelect.value = String(state.presetIdx);
+    }
+  }
+
+  function syncToolbarUI() {
+    if (!DATA) return;
+    const meta = getActiveMeta();
+    const domMeta = DATA.domains[meta.domainIdx];
+    const dc = meta.dc;
+    state.selectedW = clamp(state.selectedW, 0, domMeta.widgets.length - 1);
+    const wc = dc.widgets[state.selectedW];
+    const rect = computeWidgetRect(meta.domainIdx, state.selectedW, dc);
+
+    document.getElementById("mode-profiles").classList.toggle("active", !state.presetsMode);
+    document.getElementById("mode-presets").classList.toggle("active", state.presetsMode);
+
+    vehSelect.value = String(state.presetsMode ? state.presetIdx : state.profileIdx);
+    evGroup.style.display = (meta.domainIdx === 0) ? "" : "none";
+    btnEv.textContent = state.evPreview ? "EV On" : "Petrol";
+    btnEv.classList.toggle("on-aqua", state.evPreview);
+
+    btnStyle.textContent = wc.style ? "Digital" : "Analog";
+    btnStyle.classList.toggle("on-aqua", wc.style === 1);
+    themeSelect.value = String(wc.theme);
+    btnScope.textContent = state.scopeAll ? "Scope: All" : "Scope: One";
+    btnScope.classList.toggle("on", state.scopeAll);
+
+    scaleRange.value = String(wc.scale);
+    scaleVal.textContent = `${wc.scale}%`;
+    opacityRange.value = String(dc.opacity);
+    opacityVal.textContent = `${dc.opacity}%`;
+
+    btnHide.textContent = wc.enabled ? "Visible" : "Hidden";
+    btnHide.classList.toggle("danger-on", !wc.enabled);
+    btnGhosts.textContent = state.showGhosts ? "Ghosts: On" : "Ghosts: Off";
+    btnGhosts.classList.toggle("on-aqua", state.showGhosts);
+    btnGrid.textContent = state.showGrid ? "Grid: On" : "Grid: Off";
+    btnGrid.classList.toggle("on-aqua", state.showGrid);
+    btnSafe.classList.toggle("on-aqua", state.showSafeZones);
+
+    statusEl.textContent = `${meta.label} · ${domMeta.widgets[state.selectedW].name} · ${rect.cellsW}x${rect.cellsH} cells · Pos (${(wc.posX100/100).toFixed(1)}%, ${(wc.posY100/100).toFixed(1)}%)`;
+
+    // Bottom widget quick-select pills
+    widgetPills.innerHTML = "";
+    domMeta.widgets.forEach((wm, wi) => {
+      const w = dc.widgets[wi];
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "w-pill" + (wi === state.selectedW ? " active" : "") + (!w.enabled ? " hidden-w" : "");
+      b.innerHTML = `<span class="w-dot"></span><span>W${wi}: ${wm.name}</span>`;
+      b.addEventListener("click", () => {
+        state.selectedW = wi;
+        syncToolbarUI();
+        render();
+      });
+      widgetPills.appendChild(b);
+    });
+  }
+
+  function applyTheme(themeIdx) {
+    const meta = getActiveMeta();
+    const dc = meta.dc;
+    if (state.scopeAll) {
+      dc.theme = themeIdx;
+      dc.widgets.forEach(w => { w.theme = themeIdx; });
+    } else {
+      dc.widgets[state.selectedW].theme = themeIdx;
+      if (state.selectedW === 0) dc.theme = themeIdx;
+    }
+    syncToolbarUI();
+    render();
+  }
+
+  function toggleStyle() {
+    const meta = getActiveMeta();
+    const dc = meta.dc;
+    const next = dc.widgets[state.selectedW].style ? 0 : 1;
+    if (state.scopeAll) {
+      dc.style = next;
+      dc.widgets.forEach(w => { w.style = next; });
+    } else {
+      dc.widgets[state.selectedW].style = next;
+      if (state.selectedW === 0) dc.style = next;
+    }
+    syncToolbarUI();
+    render();
+  }
+
+  function stepVehicle(dir) {
+    if (!state.presetsMode) {
+      const n = DATA.domains.length;
+      state.profileIdx = (state.profileIdx + dir + n) % n;
+    } else {
+      const n = DATA.landClasses.length + (DATA.domains.length - 1);
+      state.presetIdx = (state.presetIdx + dir + n) % n;
+    }
+    state.selectedW = 0;
+    syncToolbarUI();
+    render();
+  }
+
+  function setWidgetScale(newScale) {
+    const meta = getActiveMeta();
+    const dc = meta.dc;
+    const wc = dc.widgets[state.selectedW];
+    wc.scale = clamp(Math.round(newScale / 5) * 5, 50, 220);
+    syncToolbarUI();
+    render();
+  }
+
+  function hitTestWidget(lx, ly) {
+    const meta = getActiveMeta();
+    const domMeta = DATA.domains[meta.domainIdx];
+    const dc = meta.dc;
+    for (let wi = domMeta.widgets.length - 1; wi >= 0; wi--) {
+      if (!dc.widgets[wi].enabled && !state.showGhosts) continue;
+      const r = computeWidgetRect(meta.domainIdx, wi, dc);
+      if (lx >= r.x && lx <= r.x + r.w && ly >= r.y && ly <= r.y + r.h) return wi;
+    }
+    return -1;
+  }
+
+  // Canvas pointer interaction (drag + hover + wheel scale)
+  canvas.addEventListener("pointerdown", e => {
+    if (!DATA || e.button !== 0) return;
+    const pt = clientToLogical(e.clientX, e.clientY);
+    const hit = hitTestWidget(pt.x, pt.y);
+    if (hit >= 0) {
+      state.selectedW = hit;
+      draggingW = hit;
+      const meta = getActiveMeta();
+      const r = computeWidgetRect(meta.domainIdx, hit, meta.dc);
+      dragGrabOffX = pt.x - r.x;
+      dragGrabOffY = pt.y - r.y;
+      canvas.setPointerCapture(e.pointerId);
+      canvas.style.cursor = "grabbing";
+      syncToolbarUI();
+      render();
+    }
+  });
+
+  canvas.addEventListener("pointermove", e => {
+    if (!DATA) return;
+    const pt = clientToLogical(e.clientX, e.clientY);
+    if (draggingW >= 0) {
+      const meta = getActiveMeta();
+      const dc = meta.dc;
+      const r = computeWidgetRect(meta.domainIdx, draggingW, dc);
+      const snapped = snapToGrid(pt.x - dragGrabOffX, pt.y - dragGrabOffY, r.usableW, r.usableH);
+      dc.widgets[draggingW].posX100 = snapped.posX100;
+      dc.widgets[draggingW].posY100 = snapped.posY100;
+      syncToolbarUI();
+      render();
+      return;
+    }
+    const hit = hitTestWidget(pt.x, pt.y);
+    if (hit !== state.hoveredW) {
+      state.hoveredW = hit;
+      canvas.style.cursor = hit >= 0 ? "grab" : "default";
+      render();
+    }
+  });
+
+  const endDrag = () => {
+    if (draggingW >= 0) {
+      draggingW = -1;
+      canvas.style.cursor = state.hoveredW >= 0 ? "grab" : "default";
+      render();
+    }
+  };
+  canvas.addEventListener("pointerup", endDrag);
+  canvas.addEventListener("pointercancel", endDrag);
+
+  canvas.addEventListener("wheel", e => {
+    if (!DATA) return;
+    e.preventDefault();
+    const pt = clientToLogical(e.clientX, e.clientY);
+    const hit = hitTestWidget(pt.x, pt.y);
+    if (hit >= 0) state.selectedW = hit;
+    const meta = getActiveMeta();
+    const wc = meta.dc.widgets[state.selectedW];
+    setWidgetScale(wc.scale + (e.deltaY < 0 ? 5 : -5));
+  }, { passive: false });
+
+  // Draggable Toolbar logic
+  (() => {
+    const tb = document.getElementById("editor-toolbar");
+    const bar = document.getElementById("tb-drag-bar");
+    let drag = false, ox = 0, oy = 0;
+    bar.addEventListener("pointerdown", e => {
+      if (e.button !== 0) return;
+      const sr = stageEl.getBoundingClientRect();
+      const tr = tb.getBoundingClientRect();
+      tb.style.transform = "none";
+      tb.style.left = `${tr.left - sr.left}px`;
+      tb.style.top  = `${tr.top - sr.top}px`;
+      drag = true;
+      ox = e.clientX - tr.left;
+      oy = e.clientY - tr.top;
+      bar.setPointerCapture(e.pointerId);
+    });
+    bar.addEventListener("pointermove", e => {
+      if (!drag) return;
+      const sr = stageEl.getBoundingClientRect();
+      const tr = tb.getBoundingClientRect();
+      const nx = clamp(e.clientX - sr.left - ox, 6, Math.max(6, sr.width - tr.width - 6));
+      const ny = clamp(e.clientY - sr.top - oy, 6, Math.max(6, sr.height - tr.height - 6));
+      tb.style.left = `${nx}px`;
+      tb.style.top  = `${ny}px`;
+    });
+    const stop = () => { drag = false; };
+    bar.addEventListener("pointerup", stop);
+    bar.addEventListener("pointercancel", stop);
+  })();
+
+  // INI Export Generation (100% exact dash_config.h format!)
+  function formatDomainIni(sectionName, dc) {
+    const themeIni = (idx) => (DATA.themes[idx] ? DATA.themes[idx].ini : "Default");
+    const styleStr = (s) => (s ? "Digital" : "Analog");
+    const lines = [
+      `[${sectionName}]`,
+      `Enabled=${dc.enabled ? 1 : 0}`,
+      `Style=${styleStr(dc.style)}`,
+      `Theme=${themeIni(dc.theme)}`,
+      `Opacity=${dc.opacity}`
+    ];
+    dc.widgets.forEach((w, wi) => {
+      lines.push(
+        `W${wi}_Enabled=${w.enabled ? 1 : 0}`,
+        `W${wi}_Style=${styleStr(w.style)}`,
+        `W${wi}_Theme=${themeIni(w.theme)}`,
+        `W${wi}_Scale=${w.scale}`,
+        `W${wi}_PosX=${(w.posX100 / 100.0).toFixed(2)}`,
+        `W${wi}_PosY=${(w.posY100 / 100.0).toFixed(2)}`
+      );
+    });
+    return lines.join("\n");
+  }
+
+  function refreshExportModal() {
+    const meta = getActiveMeta();
+    document.getElementById("exp-tab-cur").textContent = `Current Only ([${meta.iniSection}])`;
+    document.querySelectorAll("#export-tabs .export-tab").forEach(b => {
+      b.classList.toggle("active", b.dataset.scope === exportScope);
+    });
+
+    let iniText = "";
+    let guideHtml = "";
+
+    if (exportScope === "current") {
+      iniText = formatDomainIni(meta.iniSection, meta.dc);
+      if (meta.isLandClass) {
+        guideHtml = `
+          <strong>Where to paste this ([${meta.iniSection}]):</strong>
+          <ol>
+            <li>Close the game and open <code>plugins\\1World-Dashboard-Presets.ini</code> in Notepad.</li>
+            <li>Find the existing <code>[${meta.iniSection}]</code> section (from <code>[${meta.iniSection}]</code> down to the blank line before the next <code>[...]</code> header) and replace it with the block below &mdash; or paste it at the bottom if the section does not exist yet.</li>
+            <li>Make sure <code>ClassPresetsEnabled=1</code> is set under <code>[General]</code> in <code>plugins\\1World-Dashboard.ini</code> (or enable Class Presets Mode in <code>PageDown &rarr; Presets</code>), then save and launch!</li>
+          </ol>`;
+      } else {
+        guideHtml = `
+          <strong>Where to paste this ([${meta.iniSection}]):</strong>
+          <ol>
+            <li>Close the game and open <code>plugins\\1World-Dashboard.ini</code> in Notepad.</li>
+            <li>Scroll to the existing <code>[${meta.iniSection}]</code> section (from <code>[${meta.iniSection}]</code> down to the blank line before the next <code>[...]</code> header) and replace that entire block with the code below.</li>
+            <li>Save the file and launch the game &mdash; your exact layout, scale, opacity, themes, and styles will load immediately!</li>
+          </ol>`;
+      }
+    } else if (exportScope === "all-profiles") {
+      iniText = DATA.domains.map((d, di) => formatDomainIni(d.ini, state.profiles[di])).join("\n\n");
+      guideHtml = `
+        <strong>Where to paste all 8 Profiles (<code>[Land]</code> through <code>[Train]</code>):</strong>
+        <ol>
+          <li>Close the game and open <code>plugins\\1World-Dashboard.ini</code> in Notepad.</li>
+          <li>Keep <code>[General]</code> and <code>[Immersion]</code> at the top untouched! Select everything from <code>[Land]</code> down to the very end of the file and replace it with the code below.</li>
+          <li>Save the file and launch the game!</li>
+        </ol>`;
+    } else {
+      const header = `; 1World-Dashboard ${DATA.version} - Land Vehicle Class Presets\n; Managed automatically via Quick Menu -> Presets (ClassPresetsEnabled=1 in 1World-Dashboard.ini).\n[Presets]\nSkipEnablePrompt=1\n\n`;
+      iniText = header + DATA.landClasses.map((lc, ci) => formatDomainIni(lc.ini, state.landClasses[ci])).join("\n\n");
+      guideHtml = `
+        <strong>Where to paste all 11 Land Class Presets:</strong>
+        <ol>
+          <li>Close the game and open (or create) <code>plugins\\1World-Dashboard-Presets.ini</code> in Notepad.</li>
+          <li>Select all (<code>Ctrl+A</code>) and paste the entire block below, then save.</li>
+          <li>Open <code>plugins\\1World-Dashboard.ini</code> and ensure <code>ClassPresetsEnabled=1</code> under <code>[General]</code> (or toggle Presets Mode On in-game via <code>PageDown &rarr; Presets</code>). Non-Land classes (Sea, Planes, Helicopters, Motorcycles, Commercial, Emergency, Trains) are saved in <code>1World-Dashboard.ini</code> under the <em>All 8 Profiles</em> tab above.</li>
+        </ol>`;
+    }
+
+    exportGuide.innerHTML = guideHtml;
+    exportCode.textContent = iniText;
+  }
+
+  // Wire controls
+  document.getElementById("mode-profiles").addEventListener("click", () => {
+    state.presetsMode = false;
+    state.selectedW = 0;
+    populateVehicleDropdown();
+    syncToolbarUI();
+    render();
+  });
+  document.getElementById("mode-presets").addEventListener("click", () => {
+    state.presetsMode = true;
+    state.selectedW = 0;
+    populateVehicleDropdown();
+    syncToolbarUI();
+    render();
+  });
+
+  vehSelect.addEventListener("change", () => {
+    const v = Number(vehSelect.value);
+    if (state.presetsMode) state.presetIdx = v;
+    else state.profileIdx = v;
+    state.selectedW = 0;
+    syncToolbarUI();
+    render();
+  });
+  document.getElementById("veh-prev").addEventListener("click", () => stepVehicle(-1));
+  document.getElementById("veh-next").addEventListener("click", () => stepVehicle(1));
+
+  btnEv.addEventListener("click", () => {
+    state.evPreview = !state.evPreview;
+    syncToolbarUI();
+    render();
+  });
+  btnStyle.addEventListener("click", toggleStyle);
+  themeSelect.addEventListener("change", () => applyTheme(Number(themeSelect.value)));
+  document.getElementById("theme-prev").addEventListener("click", () => {
+    const cur = getActiveMeta().dc.widgets[state.selectedW].theme;
+    applyTheme((cur - 1 + DATA.themes.length) % DATA.themes.length);
+  });
+  document.getElementById("theme-next").addEventListener("click", () => {
+    const cur = getActiveMeta().dc.widgets[state.selectedW].theme;
+    applyTheme((cur + 1) % DATA.themes.length);
+  });
+  btnScope.addEventListener("click", () => {
+    state.scopeAll = !state.scopeAll;
+    syncToolbarUI();
+  });
+  scaleRange.addEventListener("input", () => setWidgetScale(Number(scaleRange.value)));
+  opacityRange.addEventListener("input", () => {
+    getActiveMeta().dc.opacity = clamp(Number(opacityRange.value), 20, 100);
+    syncToolbarUI();
+    render();
+  });
+  btnHide.addEventListener("click", () => {
+    const wc = getActiveMeta().dc.widgets[state.selectedW];
+    wc.enabled = !wc.enabled;
+    syncToolbarUI();
+    render();
+  });
+  btnGhosts.addEventListener("click", () => { state.showGhosts = !state.showGhosts; syncToolbarUI(); render(); });
+  btnGrid.addEventListener("click", () => { state.showGrid = !state.showGrid; syncToolbarUI(); render(); });
+  btnSafe.addEventListener("click", () => { state.showSafeZones = !state.showSafeZones; syncToolbarUI(); render(); });
+
+  bgSelect.addEventListener("change", () => {
+    const v = bgSelect.value;
+    if (v === "custom") {
+      bgFile.click();
+      return;
+    }
+    stageEl.style.backgroundImage = "";
+    stageEl.className = `stage-shell bg-${v}`;
+  });
+  bgFile.addEventListener("change", () => {
+    const f = bgFile.files && bgFile.files[0];
+    if (!f) { bgSelect.value = "studio"; return; }
+    const url = URL.createObjectURL(f);
+    stageEl.className = "stage-shell bg-custom";
+    stageEl.style.backgroundImage = `url("${url}")`;
+  });
+
+  document.getElementById("btn-curated").addEventListener("click", () => {
+    if (!DATA) return;
+    if (state.presetsMode) {
+      state.landClasses = clone(DATA.curated.landClasses);
+      for (let di = 1; di < DATA.domains.length; di++) {
+        state.profiles[di] = clone(DATA.curated.presetDomains[di]);
+      }
+    } else {
+      state.profiles = clone(DATA.curated.profiles);
+    }
+    syncToolbarUI();
+    render();
+  });
+
+  document.getElementById("btn-reset").addEventListener("click", () => {
+    if (!DATA) return;
+    const meta = getActiveMeta();
+    if (meta.isLandClass) {
+      state.landClasses[meta.landClassIdx] = clone(DATA.defaults.landClasses[meta.landClassIdx]);
+    } else {
+      state.profiles[meta.domainIdx] = clone(DATA.defaults.profiles[meta.domainIdx]);
+    }
+    syncToolbarUI();
+    render();
+  });
+
+  // Export Modal
+  document.getElementById("btn-export").addEventListener("click", () => {
+    exportScope = "current";
+    refreshExportModal();
+    exportModal.classList.add("open");
+  });
+  document.getElementById("modal-close").addEventListener("click", () => exportModal.classList.remove("open"));
+  exportModal.addEventListener("click", e => { if (e.target === exportModal) exportModal.classList.remove("open"); });
+  document.getElementById("export-tabs").addEventListener("click", e => {
+    const b = e.target.closest(".export-tab");
+    if (!b) return;
+    exportScope = b.dataset.scope;
+    refreshExportModal();
+  });
+  document.getElementById("btn-copy-ini").addEventListener("click", async () => {
+    const btn = document.getElementById("btn-copy-ini");
+    try {
+      await navigator.clipboard.writeText(exportCode.textContent);
+    } catch {
+      const ta = document.createElement("textarea");
+      ta.value = exportCode.textContent;
+      document.body.appendChild(ta); ta.select(); document.execCommand("copy"); document.body.removeChild(ta);
+    }
+    btn.textContent = "Copied INI!";
+    setTimeout(() => btn.textContent = "Copy INI Code", 1600);
+  });
+  document.getElementById("btn-download-ini").addEventListener("click", () => {
+    const meta = getActiveMeta();
+    const fname = exportScope === "all-presets" ? "1World-Dashboard-Presets.ini"
+                : exportScope === "all-profiles" ? "1World-Dashboard-Profiles-Snippet.ini"
+                : `1World-Dashboard-${meta.iniSection}.ini`;
+    const blob = new Blob([exportCode.textContent], { type: "text/plain;charset=utf-8" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = fname;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  });
+
+  // In-Game Keyboard Shortcuts Parity
+  window.addEventListener("keydown", e => {
+    if (exportModal.classList.contains("open")) {
+      if (e.key === "Escape") exportModal.classList.remove("open");
+      return;
+    }
+    if (e.target && (e.target.tagName === "INPUT" || e.target.tagName === "SELECT" || e.target.tagName === "TEXTAREA")) return;
+    if (!DATA) return;
+    const k = e.key.toLowerCase();
+    if (k === "s") { e.preventDefault(); toggleStyle(); }
+    else if (k === "t") {
+      e.preventDefault();
+      const cur = getActiveMeta().dc.widgets[state.selectedW].theme;
+      applyTheme((cur + (e.shiftKey ? -1 : 1) + DATA.themes.length) % DATA.themes.length);
+    }
+    else if (k === "a") { e.preventDefault(); state.scopeAll = !state.scopeAll; syncToolbarUI(); }
+    else if (k === "x") { e.preventDefault(); btnHide.click(); }
+    else if (k === "v") { e.preventDefault(); stepVehicle(e.shiftKey ? -1 : 1); }
+    else if (k === "g") { e.preventDefault(); btnGrid.click(); }
+    else if (e.key === "+" || e.key === "=") { e.preventDefault(); setWidgetScale(getActiveMeta().dc.widgets[state.selectedW].scale + 5); }
+    else if (e.key === "-" || e.key === "_") { e.preventDefault(); setWidgetScale(getActiveMeta().dc.widgets[state.selectedW].scale - 5); }
+    else if (e.key === "[") { e.preventDefault(); getActiveMeta().dc.opacity = clamp(getActiveMeta().dc.opacity - 4, 20, 100); syncToolbarUI(); render(); }
+    else if (e.key === "]") { e.preventDefault(); getActiveMeta().dc.opacity = clamp(getActiveMeta().dc.opacity + 4, 20, 100); syncToolbarUI(); render(); }
+    else if (e.key.startsWith("Arrow")) {
+      e.preventDefault();
+      const meta = getActiveMeta();
+      const dc = meta.dc;
+      const r = computeWidgetRect(meta.domainIdx, state.selectedW, dc);
+      const dx = e.key === "ArrowLeft" ? -CELL : e.key === "ArrowRight" ? CELL : 0;
+      const dy = e.key === "ArrowUp"   ? -CELL : e.key === "ArrowDown"  ? CELL : 0;
+      const sn = snapToGrid(r.x + dx, r.y + dy, r.usableW, r.usableH);
+      dc.widgets[state.selectedW].posX100 = sn.posX100;
+      dc.widgets[state.selectedW].posY100 = sn.posY100;
+      syncToolbarUI();
+      render();
+    }
+  });
+
+  window.addEventListener("resize", resizeCanvas);
+
+  // Boot
+  fetch("builder-data.json", { cache: "no-cache" })
+    .then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(json => {
+      DATA = json;
+      state.profiles    = clone(DATA.defaults.profiles);
+      state.landClasses = clone(DATA.defaults.landClasses);
+
+      themeSelect.innerHTML = "";
+      DATA.themes.forEach(t => {
+        const opt = document.createElement("option");
+        opt.value = String(t.idx);
+        opt.textContent = t.name;
+        themeSelect.appendChild(opt);
+      });
+      populateVehicleDropdown();
+      syncToolbarUI();
+      resizeCanvas();
+    })
+    .catch(err => {
+      statusEl.textContent = `Failed to load builder-data.json (${err.message})`;
+    });
+})();
+</script>
+</body>
+</html>
