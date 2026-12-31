@@ -1,4 +1,4 @@
-1World-Dashboard v4.0.0 — Credits & Acknowledgments
+1World-Dashboard v4.1.0 — Credits & Acknowledgments
 ===================================================
 
 CORE INSPIRATION & COASTLINE THEME CREDIT
@@ -52,6 +52,13 @@ license text are preserved in THIRD-PARTY-LICENSES.txt):
    Drive Assist combining Classic Cruise, Smart Cruise, and Full Autopilot with
    Immersive 3-tier class progression vs. Full mode).
 
+7. Dynamic Minimap Zoom & Smart GPS Routing — Alexr03 (x3GPS, MIT License)
+   Detour-free radar config minimap zoom scaling (expanded in v4.1.0 with
+   optional Speed-Scaled highway pull-back) and opt-in Smart GPS Routing rules
+   (Default / Smart / Shortest / Legal modes, Wrong-Way Roads, Avoid Highways,
+   and Better Side of Pin via GPS Slot 3), integrated into Quick NAV (PageUp)
+   and all 15 GPS Nav Bar themes.
+
 
 MOD PLATFORM & RUNTIME
 ----------------------
@@ -67,5 +74,5 @@ COMMUNITY SUGGESTIONS, VISUAL INSPIRATION & THEME DLC ECOSYSTEM
   (Phosphor 84, Autobahn, Corsa, Cyber 86, and Nordic Glass) and pre-release
   playtesting feedback.
 - Skibbii, f3ars & makosrassel-cmd — Community bug reports (workshop auto-hide & KBM / Raw Input release).
-- 1World-Dashboard-DLC (Companion Open-Source Starter Pack v2.0.0 & Creator SDK):
+- 1World-Dashboard-DLC (Companion Open-Source Starter Pack v2.1.0 & Creator SDK):
   https://github.com/1World-Studios/1World-Dashboard-DLC

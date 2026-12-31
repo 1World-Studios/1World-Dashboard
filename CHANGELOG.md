@@ -1,3 +1,19 @@
+### v4.1.0 - Dynamic Minimap Zoom, Opt-In Smart GPS Routing & Homestead Keybind Fix
+- **Dynamic Minimap Zoom (`Immersion -> Navigation & Trip`, Off by Default):**
+  - Customize how far out the game's minimap zooms on foot vs. while driving with unified **`25% – 200%`** click-and-drag sliders (`5%` steps; smaller `%` shows far more road ahead, `100%` = exact vanilla).
+  - Supports **Static** mode (`On-Foot %` & `Driving %` layered cleanly on top of the game's natural speed pull-back) and **Speed-Scaled** mode (smoothly pulls even further out from your `City Driving %` to your `High-Speed %` as you accelerate on highways).
+  - Restores the game's exact vanilla minimap zoom immediately when toggled Off or unloaded.
+- **Opt-In Smart GPS Routing (`Immersion -> Navigation & Trip` + Live `Quick NAV` Controls, Off by Default):**
+  - Integrates 4 live GPS routing modes — **`Default`** *(vanilla road pathing while keeping Multi-Stop Quick NAV ordering)*, **`Smart`** *(fastest roads/highways + wrong-way shortcuts + Better Side of Pin)*, **`Shortest`** *(fewest meters / cuts through side streets + wrong-way + Better Side of Pin)*, and **`Legal`** *(obeys one-way streets + Better Side of Pin)* — plus independent **Allow Wrong-Way Roads**, **Better Side of Pin** *(probes opposite carriageways silently in GPS Slot 3 without moving your pin or interfering with Slot 1 Pit-Stops)*, and **Avoid Highways** (`Off` / `Bikes & Scooters` / `Always`, with automatic fallback if a pin sits on a highway).
+  - **Live Controls Inside Quick NAV (`PageUp`):** Whenever Smart GPS Routing is enabled, `PageUp` expands cleanly with a **`SMART GPS ROUTING`** section for on-the-fly **Route Mode**, **Wrong-Way Roads**, and **Avoid Highways** switching with immediate live replanning for both Primary waypoints (Slot 0) and active Pit-Stop legs (Slot 1).
+  - **15-Theme Bespoke GPS Nav Bar Badges (30 Analog & Digital Designs):** Displays a theme-matched **`DEF` / `SMART` / `SHORT` / `LEGAL`** badge (with **`· NH` / `NO HWY`** indicator when highway avoidance is active) across all **15 Core themes** and all **4 road domains** (*Land*, *Motorcycle*, *Commercial*, *Emergency*), staying completely hidden when Smart GPS Routing is Off.
+  - **Strictly Opt-In & Single-File `.asi`:** Routing hooks are only installed while Smart GPS Routing is turned On and are cleanly restored when turned Off or unloaded.
+  - *Built on MIT-licensed foundations from **Alexr03** (`x3GPS`, full license notice in `CREDITS.txt` & `THIRD-PARTY-LICENSES.txt`).*
+- **Layout Editor Homestead Compatibility Fix & Menu/DLC Polish:**
+  - Remapped the Layout Editor **Hide / Unhide Widget** shortcut from **`H` → `X`** (both keyboard shortcut and toolbar keycap badge) so pressing `H` never triggers external mods bound to `H` (such as Homestead).
+  - Clarified 3-state Immersion toggle pills from `Off / Immersive / Full` to **`Off / Immersive / Free`** *(same saved INI values, clearer distinction between authentic class-based rules vs. unrestricted access on all vehicles)*.
+  - Standardized Theme DLC packs onto the unified **`plugins\1World-Themes\`** folder (future-proofing so upcoming 1World Studios mods can share custom Menu Themes from one single folder, while continuing to auto-detect legacy `plugins\1World-Dashboard-Themes\` folders cleanly) and updated **`System -> Appearance -> Theme Packs`** to accurately count menu-only DLC pack folders.
+
 ### v4.0.0 - Major Immersion, Telemetry & Frosted-Glass UI Overhaul
 - **Translucent Frosted-Glass UI Overhaul & 21 Built-In Menu Themes (Plus External DLC Menu Themes!):**
   - Redesigned the Quick Menu (`PageDown`), Quick Nav (`PageUp`), Draggable 2-Row Layout Editor Toolbar, Info Cards, and all 5 Floating Notification Capsules with translucent frosted-glass surfaces, top-down acrylic sheen, crisp `1px` specular bevels, and borderless tonal lifts.

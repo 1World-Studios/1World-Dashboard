@@ -35,7 +35,7 @@
 
 ### External Theme DLC Pack Isn't Showing Up
 1. Double-check the folder structure sits directly at:
-   `plugins\1World-Dashboard-Themes\<YourPackFolder>\pack.json` *(not nested an extra folder deep, and not named `pack.json.txt`)*.
+   `plugins\1World-Themes\<YourPackFolder>\pack.json` *(not nested an extra folder deep, and not named `pack.json.txt`)*.
 2. Click **`Quick Menu -> System -> Appearance & Theme Packs -> Reload Theme Packs`** in-game.
 3. Open **`plugins\1World-Dashboard.log`** in Notepad and search for **`ThemeDLC`** — any JSON syntax error or missing PNG path is printed with its exact filename, line number, and column!
 

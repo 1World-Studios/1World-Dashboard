@@ -13,7 +13,7 @@
 Press **`PageDown`** anytime in-game *(even on foot!)* to open the Quick Menu. Your active dashboard automatically renders a **live interactive preview** on screen whenever the Quick Menu or Layout Editor is open.
 
 - **Switch Tabs:** `Q` / `E`, Controller `LB` / `RB`, or click any tab along the top.
-- **Navigate & Adjust:** Arrow Keys / D-Pad / Left Stick, Mouse Click & Drag on sliders, or click directly on any segmented pill (`Off | On`, `KM/H | MPH`, `Off | Immersive | Full`).
+- **Navigate & Adjust:** Arrow Keys / D-Pad / Left Stick, Mouse Click & Drag on sliders, or click directly on any segmented pill (`Off | On`, `KM/H | MPH`, `Off | Immersive | Free`).
 - **Plain-English Info Cards:** Press **`I`** / **`Y`** or click the small **`[i]`** button next to a setting to read an in-game explanation of what it does.
 - **Back / Close:** Press `Esc` / `B` / Right-Click to step back out of a sub-page, or `PageDown` to close cleanly. Re-opening the menu always returns to the top page automatically.
 
@@ -76,7 +76,7 @@ All visual styling — moving widgets, resizing, opacity, Analog/Digital switchi
 | **`[A]` Scope** | Toggle `One` *(selected widget only — default on open)* vs. `All` *(whole cockpit)* |
 | **`[V]` Domain** | Cycle across all 8 vehicle domains *(locked to the chosen vehicle in `My Garage`)* |
 | **`[G]` Grid Snap** | Toggle pixel-flush `128x72` grid snapping |
-| **`[H]` Hide Widget** | Hide or restore the currently selected widget |
+| **`[X]` Hide Widget** | Hide or restore the currently selected widget |
 | **`[F]` Show Hidden** | Show or hide translucent ghost outlines for hidden widgets so you can click to restore them |
 | **`Tab` / Controller `X`** | Cycle to the next widget |
 | **`Esc` / `Enter` / `B` / Right-Click / `DONE`** | Save and return to the Quick Menu |
@@ -99,11 +99,11 @@ Open **`PageDown -> System -> Appearance & Theme Packs`**:
 
 Want more HUD themes, a matching menu skin, or a one-of-a-kind dashboard built just for your own personal playthrough? **You do not need to know how to code.**
 
-- **Installing Any Pack:** Drop the pack folder into `plugins\1World-Dashboard-Themes\<PackFolder>\pack.json` and click **`System -> Appearance & Theme Packs -> Reload Theme Packs`**.
+- **Installing Any Pack:** Drop the pack folder into `plugins\1World-Themes\<PackFolder>\pack.json` and click **`System -> Appearance & Theme Packs -> Reload Theme Packs`** *(legacy `1World-Dashboard-Themes\` folders also stay auto-detected)*.
 - **Cross-Pack Mixing:** Mix `1World Core` and multiple DLC packs widget-by-widget on the same vehicle!
 - **Safe Uninstall:** Deleting a DLC pack folder never corrupts your `.ini`, `Presets.ini`, or `Garage.ini` files — affected widgets smoothly fall back to `1World Core` (and uninstalled DLC menu themes fall back to `Sunset Glass`), restoring automatically if you reinstall the pack later.
 - **Create Your Own Pack (Zero C++, Live Hot-Reload):** Visit our open-source companion repository **[github.com/1World-Studios/1World-Dashboard-DLC](https://github.com/1World-Studios/1World-Dashboard-DLC)** for:
-  - **`StarterPack v2.0.0`** — Complete playable examples of all 3 creator workflows: `Luxury Brass` (PNG + JSON hybrid HUD), `Holo Vector` (100% Pure JSON Vector HUD), plus `Brass Salon` and `Holo Glass` (Custom DLC Menu & Cursor Themes).
+  - **`StarterPack v2.1.0`** — Complete playable examples of all 3 creator workflows: `Luxury Brass` (PNG + JSON hybrid HUD), `Holo Vector` (100% Pure JSON Vector HUD), plus `Brass Salon` and `Holo Glass` (Custom DLC Menu & Cursor Themes).
   - **`THEME-CREATOR-GUIDE.md`** — Full beginner-friendly step-by-step tutorial covering transparent PNGs, 18 built-in vector primitives, live telemetry `{tokens}`, custom frosted-glass menus & cursors, and non-locking live in-game Hot-Reload.
 
 ---
