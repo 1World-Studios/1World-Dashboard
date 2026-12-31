@@ -14,7 +14,8 @@
 <strong><a href="https://gta6-mods.io/mods/1world-dashboard">gta6-mods.io</a></strong> &middot;
 <strong><a href="https://gta6-mods.fr/en/world-dashboard-8-dedicated-vehicle-cockpits-15-themes-unlimited-theme-dlc-packs/">gta6-mods.fr</a></strong> &middot;
 <strong><a href="https://gtaviki.com/mods/1212/1World-Dashboard">gtaviki.com</a></strong> &middot;
-<strong><a href="https://github.com/1World-Studios/1World-Dashboard-DLC">Starter DLC Pack &amp; Creator SDK</a></strong> &middot;
+<strong><a href="https://1world-studios.github.io/1World-Dashboard-DLC/">Community Theme Hub</a></strong> &middot;
+<strong><a href="https://github.com/1World-Studios/1World-Dashboard-DLC">Starter Pack &amp; Creator SDK</a></strong> &middot;
 <a href="https://github.com/1World-Studios/1World-Dashboard/blob/main/CHANGELOG.md">Changelog</a> &middot;
 <a href="https://github.com/1World-Studios/1World-Dashboard/issues">Report a Bug</a>
 </p>
@@ -92,7 +93,7 @@ Every interface surface — the `PageDown` **Quick Menu**, `PageUp` **Quick Nav*
 
 - **`1World Originals` (6 Signature Defaults):** `Sunset Glass` *(default)*, `Coastal Mist`, `Art Deco`, `Midnight Neon`, `Carbon Sport`, and `Frost Clear`.
 - **`HUD Styles` (15 HUD-Matched Skins):** One dedicated glass menu, toolbar, capsule, and cursor theme matched 1-to-1 to every built-in Core HUD theme (`Default` through `Tokyo 88`).
-- **External DLC Menu & Cursor Themes:** Any installed DLC pack with `"menuThemes"` appears right alongside the built-in packs under **`System -> Appearance & Theme Packs -> Menu Theme Pack`** (including `Brass Salon` and `Holo Glass` in `StarterPack v2.1.0`).
+- **External DLC Menu & Cursor Themes:** Any installed theme pack with `"menuThemes"` appears right alongside the built-in packs under **`System -> Appearance & Theme Packs -> Menu Theme Pack`** (including `Brass Salon` and `Holo Glass` in `StarterPack v2.1.0`). Browse or submit community packs on the **[Community Theme Pack Hub](https://1world-studios.github.io/1World-Dashboard-DLC/)**.
 
 <p align="center">
 <strong>6 Signature "1World Originals" Menu Themes &amp; Redesigned 5-Tab Layout</strong><br />
