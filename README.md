@@ -13,6 +13,7 @@
 <strong><a href="https://github.com/1World-Studios/1World-Dashboard/releases">Download Latest Release (GitHub)</a></strong> &middot;
 <strong><a href="https://gta6-mods.io/mods/1world-dashboard">gta6-mods.io</a></strong> &middot;
 <strong><a href="https://gta6-mods.fr/en/world-dashboard-8-dedicated-vehicle-cockpits-15-themes-unlimited-theme-dlc-packs/">gta6-mods.fr</a></strong> &middot;
+<strong><a href="https://gtaviki.com/mods/1212/1World-Dashboard">gtaviki.com</a></strong> &middot;
 <strong><a href="https://github.com/1World-Studios/1World-Dashboard-DLC">Starter DLC Pack &amp; Creator SDK</a></strong> &middot;
 <a href="https://github.com/1World-Studios/1World-Dashboard/blob/main/CHANGELOG.md">Changelog</a> &middot;
 <a href="https://github.com/1World-Studios/1World-Dashboard/issues">Report a Bug</a>
@@ -50,7 +51,7 @@ Keep things ultra-minimal with a single clean speedometer in ten seconds, or go 
 **Requirements:** Build `1.0.2.1` (Windows x64) with **VISE / ViceHook** (`VISE v0.9.8+` / `v1.1.0+` recommended for native DX12 rendering and Multi-Stop Quick Nav; confirmed working on `larp-more-better v0.9.1` native + `VISE v1.1.0+` / `v1.2.x`).
 
 ### Fresh Installation
-1. Download the latest archive from **[GitHub Releases](https://github.com/1World-Studios/1World-Dashboard/releases)** (or **[gta6-mods.io](https://gta6-mods.io/mods/1world-dashboard)** / **[gta6-mods.fr](https://gta6-mods.fr/en/world-dashboard-8-dedicated-vehicle-cockpits-15-themes-unlimited-theme-dlc-packs/)**) and extract it.
+1. Download the latest archive from **[GitHub Releases](https://github.com/1World-Studios/1World-Dashboard/releases)** (or **[gta6-mods.io](https://gta6-mods.io/mods/1world-dashboard)** / **[gta6-mods.fr](https://gta6-mods.fr/en/world-dashboard-8-dedicated-vehicle-cockpits-15-themes-unlimited-theme-dlc-packs/)** / **[gtaviki.com](https://gtaviki.com/mods/1212/1World-Dashboard)**) and extract it.
 2. Copy **`1World-Dashboard.asi`** and **`1World-Dashboard.ini`** from the archive's `plugins\` folder into your runtime's VISE / ViceHook plugins directory (`plugins\` on native `0.9.x` installs, or `bin\plugins\` alongside `ViceHook.dll` on legacy hosted installs).
 3. Remove or disable any competing speedometer mod (including legacy `1World-SpeedHUD.asi`) so HUDs do not overlap.
 4. Launch the game, hop into any vehicle, and press **`PageDown`** to open the Quick Menu (or **`PageUp`** for Multi-Stop Quick Nav).
@@ -149,4 +150,4 @@ To keep this front page easy to browse without hiding a single detail, the full 
 - **MIT-Licensed Immersion Foundations:** **LoronsoDev & SpurgtFuglen** *(Auto Indicators, Immersive Brake Lights, Radio Volume Control)*, **nilszh** *(Emergency Make Way)*, **The Railroad Engineer authors** *(Driveable Trains foundation)*, **Matiasdelbulla** *(Piloto Automatico autopilot foundation)*, and **Alexr03** *(x3GPS minimap zoom & Smart GPS routing foundation)*.
 - Full acknowledgments and third-party MIT license notices are preserved in [`CREDITS.txt`](CREDITS.txt) and [`THIRD-PARTY-LICENSES.txt`](THIRD-PARTY-LICENSES.txt).
 
-*Official downloads are **GitHub Releases**, **[gta6-mods.io](https://gta6-mods.io/mods/1world-dashboard)**, and **[gta6-mods.fr](https://gta6-mods.fr/en/world-dashboard-8-dedicated-vehicle-cockpits-15-themes-unlimited-theme-dlc-packs/)**. Report bugs via [GitHub Issues](https://github.com/1World-Studios/1World-Dashboard/issues) or share feedback in [GitHub Discussions](https://github.com/1World-Studios/1World-Dashboard/discussions/categories/ideas).*
+*Official downloads are **GitHub Releases**, **[gta6-mods.io](https://gta6-mods.io/mods/1world-dashboard)**, **[gta6-mods.fr](https://gta6-mods.fr/en/world-dashboard-8-dedicated-vehicle-cockpits-15-themes-unlimited-theme-dlc-packs/)**, and **[gtaviki.com](https://gtaviki.com/mods/1212/1World-Dashboard)**. Report bugs via [GitHub Issues](https://github.com/1World-Studios/1World-Dashboard/issues) or share feedback in [GitHub Discussions](https://github.com/1World-Studios/1World-Dashboard/discussions/categories/ideas).*
