@@ -2,7 +2,7 @@
 <img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/1world_dashboard_v4_banner.jpg" alt="1World-Dashboard v4.0 — Immersion &amp; Glass UI Overhaul" width="100%" />
 </p>
 
-<h1 align="center">1World-Dashboard <code>v4.2.0</code></h1>
+<h1 align="center">1World-Dashboard <code>v4.2.1</code></h1>
 
 <p align="center">
 <strong>Every vehicle deserves its own cockpit. Built for immersion, styled in frosted glass, and customizable down to every gauge.</strong><br />
