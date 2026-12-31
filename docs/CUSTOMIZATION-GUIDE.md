@@ -21,7 +21,7 @@ Press **`PageDown`** anytime in-game *(even on foot!)* to open the Quick Menu. Y
 
 | Tab | What Lives Here |
 | :--- | :--- |
-| **`Profiles`** *(or `Presets`)* | Master HUD On/Off, **Class Presets Mode** switcher, 8-domain **Vehicle Profile** selector, Enable Domain HUD, **Edit Layout (`Drag & Grid >`)**, and **Reset Defaults**. |
+| **`Profiles`** *(or `Presets`)* | Master HUD On/Off, **Class Presets Mode** switcher, **`Curated Styles & Saved Slots`** *(1-click Showcase, Reset All & 5 Snapshot Slots)*, 8-domain **Vehicle Profile** selector *(or 18 live-previewed Class Presets)*, **Edit Layout (`Drag & Grid >`)**, and **Reset Defaults**. |
 | **`My Garage`** | Always-available list of every vehicle you own or store in garages across playable characters — give any specific owned car its own bespoke dashboard. |
 | **`Display`** | Clickable segmented pills for **Land Speed Units** (`KM/H | MPH`), **Sea & Air Units** (`KTS / FT | Match Land`), **Hide in First Person**, **Show Nitro Only If Fitted**, and **EV Cluster Mode** (`Off | Auto | Always`). *(The HUD automatically hides in cutscenes & cinematics.)* |
 | **`Immersion`** | 5 spacious category hubs (*Driving & Assist*, *Navigation & Trip*, *Radio & Media*, *Vehicle Systems*, *Emergency & Rail*) — see the [Immersion & Quick Nav Guide](IMMERSION-AND-NAV-GUIDE.md). |
@@ -42,8 +42,18 @@ Want rusted beaters to automatically run `Rustbelt`, Muscle cars to run `Retro C
 1. Open **`Profiles`** and click **`Class Presets Mode -> Enable Mode >`**.
 2. Confirm the quick explanation popup *(check "Do not show this again" if you like)*. The `Profiles` tab seamlessly becomes **`Presets`**.
 3. You'll see a live **`CURRENT VEHICLE`** strip at the top (with a **`LIVE`** badge highlighting your current class) and a scrollable list of all **18 vehicle classes** (`Super`, `Sports`, `Sports Classics`, `Muscle`, `Coupes`, `Sedans`, `Compacts`, `SUVs`, `Off-Road`, `Vans`, `Utility`, `Motorcycles`, `Commercial`, `Emergency`, `Sea`, `Planes`, `Helicopters`, and `Trains`; EVs share their car's class preset while rendering the EV cluster).
-4. Each row has inline **`On/Off`**, **`Edit`**, and **`Reset`** controls.
+4. Hovering or scrolling across any row **live-previews that class's cockpit in real time** behind the menu, and each row has inline **`On/Off`**, **`Edit`**, and **`Reset`** controls.
 5. **100% Reversible:** Class Presets save to their own separate `1World-Dashboard-Presets.ini`. Turning Class Presets back **Off** restores your classic `Profiles` setup immediately without losing your saved class presets.
+
+### Curated Showcase & 5 Saved Layout Snapshot Slots (`Profiles` or `Presets` -> `Curated Styles & Saved Slots`)
+Want every vehicle type or car class to look distinct immediately without manually configuring 18 dashboards one by one — or want to safely test new setups and swap back anytime?
+
+- **1-Click `Apply Curated Showcase`:** Instantly applies hand-crafted, zero-overlap **safe-zone layouts** (clearing the bottom-left minimap, **bottom-right phone text notifications**, top-left vitals, and top-right cash HUD) with authentic Analog / Digital / Hybrid mixes tailored to each vehicle:
+  - In **`Profiles` Mode:** Styles all **8 Domains** in **8 completely unique Core themes** (zero repeats).
+  - In **`Presets` Mode:** Styles all **18 Classes** showcasing **all 15 Core themes** (max 2× each, never 3×) across 4 distinct Land cockpit layouts plus custom non-Land suites.
+- **1-Click `Reset All to Clean Default`:** Restores all 8 Domains or all 18 Classes back to clean monochrome Default.
+- **5 Saved Layout Snapshot Slots (`1World-Dashboard-Snapshots.ini`):** Click **`Save`**, **`Load`**, or **`Delete`** on any of the 5 slots to back up and restore **BOTH** all 8 Profiles AND all 11 Land Class Presets together with one click (no typing required).
+- **2-Step Overwrite Protection & `My Garage` Safety:** Every destructive action opens a frosted-glass confirmation modal (defaulting safely to **`Cancel`**) reminding you that **`My Garage`** per-car overrides are **never** touched or overwritten.
 
 ### Layer 3: `My Garage` (Always Available — Per-Owned-Vehicle Overrides)
 Want one specific car you own to have a completely unique dashboard without affecting random NPC cars of the exact same model?
@@ -74,7 +84,7 @@ All visual styling — moving widgets, resizing, opacity, Analog/Digital switchi
 | **`[P]` Pack** | Switch between `1World Core` and installed DLC packs *(only appears when `1+` HUD DLC packs are installed; honors `[A]` One / All)* |
 | **`[T]` Theme** | Cycle themes inside the active pack with live color-swatch dot & `(X/M)` counter *(honors `[A]` One / All)* |
 | **`[A]` Scope** | Toggle `One` *(selected widget only — default on open)* vs. `All` *(whole cockpit)* |
-| **`[V]` Domain** | Cycle across all 8 vehicle domains *(locked to the chosen vehicle in `My Garage`)* |
+| **`[V]` Profile / Preset** | Cycle across all **8 Domains** in `Profiles` mode, or all **18 Classes** in `Presets` mode *(hold `Shift` to step backward; locked to the chosen car in `My Garage`)* |
 | **`[G]` Grid Snap** | Toggle pixel-flush `128x72` grid snapping |
 | **`[X]` Hide Widget** | Hide or restore the currently selected widget |
 | **`[F]` Show Hidden** | Show or hide translucent ghost outlines for hidden widgets so you can click to restore them |

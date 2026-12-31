@@ -1,4 +1,4 @@
-1World-Dashboard v4.1.0 — Credits & Acknowledgments
+1World-Dashboard v4.2.0 — Credits & Acknowledgments
 ===================================================
 
 CORE INSPIRATION & COASTLINE THEME CREDIT
@@ -70,6 +70,8 @@ COMMUNITY SUGGESTIONS, VISUAL INSPIRATION & THEME DLC ECOSYSTEM
 ---------------------------------------------------------------
 - Tencer386 — Community feature suggestion behind Land Vehicle Class Presets
   (introduced in v2.1.0).
+- Wexx — Community feature suggestion behind 1-Click Curated Per-Class/Domain
+  Showcase Themes (introduced in v4.2.0).
 - Darko593 — Visual design inspiration behind 5 of the v2.5.0 Core themes
   (Phosphor 84, Autobahn, Corsa, Cyber 86, and Nordic Glass) and pre-release
   playtesting feedback.

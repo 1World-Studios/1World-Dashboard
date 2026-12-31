@@ -1,3 +1,18 @@
+### v4.2.0 - 1-Click Curated Showcase, 5-Slot Layout Snapshots, Live Presets Preview & Menu Fixes
+- **1-Click `Curated Styles & Saved Slots` Sub-Page (`Profiles` & `Presets` -> Row 2):**
+  - **1-Click `Apply Curated Showcase`:** Instantly applies hand-crafted, non-overlapping safe-zone layouts and authentic per-vehicle Analog / Digital / Hybrid mixes across the active mode — **8 unique Core themes with zero repeats** in `Profiles` mode, or **all 18 Classes showcasing all 15 Core themes** *(at most 2× each, never 3×)* across 4 distinct Land cockpit archetypes (`CenterBinnacle`, `DriverRightDeck`, `ClassicRallyPod`, `LeftStreetDeck`) plus custom non-Land suites in `Presets` mode.
+  - **Safe-Zone Positioning:** Every curated widget clears all four game HUD corners on 16:9 — Bottom-Left Minimap, Bottom-Right Phone Text Notifications, Top-Left Vitals, and Top-Right Bank / Cash HUD.
+  - **1-Click `Reset All to Clean Default`:** Restores all 8 Domains (`Profiles` mode) or all 18 Classes (`Presets` mode) back to clean monochrome Default in one action.
+  - **5 Full-Suite Saved Layout Snapshot Slots (`1World-Dashboard-Snapshots.ini`):** Zero-typing 1-click **`Save`**, **`Load`**, and **`Delete`** buttons on 5 slots that capture and restore **BOTH** all 8 Profiles AND all 11 Land Class Presets together (with timestamps, `[SAVED]` / `[EMPTY]` badges, and keyboard/controller navigation + `Del` / `X` shortcut).
+  - **Mandatory Frosted-Glass Overwrite Confirmation Modals:** Applying Curated Showcase, Resetting All Defaults, Loading a Slot, Replacing an Occupied Slot, or Deleting a Slot all require 2-step confirmation (defaulting focus safely to **`Cancel`**), explicitly noting that **`My Garage`** per-car overrides are never modified or overwritten.
+  - *Inspired by a community suggestion from **Wexx**!*
+- **Real-Time Live Preview & Editor Switching in `Presets` Mode:**
+  - Hovering over or scrolling through rows in the `Presets` list now immediately live-previews each vehicle class's theme, style, and layout on screen in real time (matching `Profiles` and `My Garage`).
+  - Pressing **`V`** (or clicking the **`[V]`** toolbar chip; `Shift+V` / `Shift+Click` steps backward) inside the Layout Editor while in `Presets` mode now cycles through **all 18 unified presets** (`Preset: Super`, `Preset: Muscle`, `Preset: Sports Classics`, ..., `Preset: Trains`) instead of only the 8 base domains, and keeps the `Presets` list synced to the last edited class on exit.
+- **In-Menu Camera Lock & Active-Vehicle Preview Fixes:**
+  - Added the full native camera & mouse-look control family (`INPUT_LOOK_LR/UD`, `INPUT_VEH_LOOK_*`, `INPUT_VEH_GUN_*`, `INPUT_VEH_*_MOUSE_CONTROL_OVERRIDE`, etc.) to menu-scoped control blocking and kept VISE menu/input capture flags asserted every frame while open (with aligned `220ms` close grace), preventing mouse movement from rotating the game camera after switching between `Presets` and `Profiles` while keeping zero `RegisterRawInputDevices` hooks for full `jf-pc-native-controls` compatibility.
+  - Fixed an edge case where sitting inside a Land vehicle while a UI/camera flag was active could hide the `Land` preview inside `Profiles` mode even while all other domains still displayed.
+
 ### v4.1.0 - Dynamic Minimap Zoom, Opt-In Smart GPS Routing & Homestead Keybind Fix
 - **Dynamic Minimap Zoom (`Immersion -> Navigation & Trip`, Off by Default):**
   - Customize how far out the game's minimap zooms on foot vs. while driving with unified **`25% – 200%`** click-and-drag sliders (`5%` steps; smaller `%` shows far more road ahead, `100%` = exact vanilla).

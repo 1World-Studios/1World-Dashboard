@@ -2,7 +2,7 @@
 <img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/1world_dashboard_v4_banner.jpg" alt="1World-Dashboard v4.0 — Immersion &amp; Glass UI Overhaul" width="100%" />
 </p>
 
-<h1 align="center">1World-Dashboard <code>v4.1.0</code></h1>
+<h1 align="center">1World-Dashboard <code>v4.2.0</code></h1>
 
 <p align="center">
 <strong>Every vehicle deserves its own cockpit. Built for immersion, styled in frosted glass, and customizable down to every gauge.</strong><br />
@@ -37,11 +37,11 @@ Keep things ultra-minimal with a single clean speedometer in ten seconds, or go 
 | **8 Dedicated Vehicle Cockpits** | Cars *(Petrol & auto-detected EV)*, Motorcycles, Commercial Rigs, Emergency Cruisers, Boats, Planes, Helicopters, and Locomotive Trains — auto-switching on entry. |
 | **15 Core HUD Themes + Infinite DLC** | 15 structurally unique built-in themes in both **Analog & Digital** (**3.7+ billion** per-widget combinations), plus drop-in PNG/JSON **Theme DLC Packs** with live Hot-Reload. |
 | **Frosted-Glass UI & 21 Menu Themes** | Translucent smoked-glass Quick Menu (`PgDn`), Quick Nav (`PgUp`), draggable `940px` Layout Editor toolbar, floating capsules, and custom frosted cursor — across **6 Originals**, **15 HUD-Matched Skins**, and DLC menu packs. |
-| **3 Layers of Customization** | Start with **8 Vehicle Profiles**, flip on **18 Vehicle Class Presets**, or open **`My Garage`** to give any specific car you own its own signature cockpit. |
+| **3 Layers of Customization + 1-Click Showcase** | Start with **8 Vehicle Profiles**, flip on **18 Vehicle Class Presets**, apply the **1-Click Curated Showcase** *(all 15 Core themes in safe zones)*, back up/swap **5 Full-Suite Saved Snapshot Slots**, or open **`My Garage`** for per-car overrides. |
 | **Optional Immersion & Multi-Stop Nav** | **Unified Drive Assist** *(Classic Cruise, Smart Cruise & Autopilot)*, **3-Stop Quick Nav & Live Mission Picker**, **Opt-In Smart GPS Routing** *(Default / Smart / Shortest / Legal + Avoid Highways)*, **Dynamic Minimap Zoom** *(Static & Speed-Scaled)*, **Trip Computer Pro + ETA**, **Live Radio Artist & Song**, **Console Switches**, **Emergency Code 2/3 & Make Way**, and **Driveable Trains** — all optional and Off by default. |
 
 > [!TIP]
-> **New in `v4.1.0` (Navigation & Minimap Upgrade):** Added **Dynamic Minimap Zoom** (`Static` & `Speed-Scaled`, unified `25%–200%` sliders), **Opt-In Smart GPS Routing** (`Default` / `Smart` / `Shortest` / `Legal`, Wrong-Way Roads, Better Side of Pin & Avoid Highways with live controls inside **`PageUp` Quick NAV** and bespoke Route Mode badges across **all 15 GPS Nav Bar themes** in Analog & Digital), clarified Immersion mode toggles to **`[ Off | Immersive | Free ]`**, standardized Theme DLC packs onto the unified **`plugins\1World-Themes\`** folder (future-proofing for upcoming 1World Studios mods, with full backwards compatibility for existing `1World-Dashboard-Themes\` installs), and remapped Layout Editor **Hide Widget** from **`H` → `X`** for seamless Homestead compatibility! Grab the matching **`StarterPack v2.1.0`** at **[1World-Dashboard-DLC](https://github.com/1World-Studios/1World-Dashboard-DLC)**, or read the full [`CHANGELOG.md`](CHANGELOG.md).
+> **New in `v4.2.0` (Curated Showcase & Saved Layout Snapshots):** Added **`Curated Styles & Saved Slots`** inside both **`Profiles`** and **`Presets`** with **1-Click `Apply Curated Showcase`** *(8 unique domain themes in Profiles, or all 18 classes showcasing all 15 Core themes in Presets — positioned strictly in safe zones clear of the minimap & bottom-right phone texts!)*, **1-Click `Reset All to Clean Default`**, **5 Full-Suite Saved Layout Snapshot Slots** *(1-click Save, Load & Delete capturing both Profiles & Presets together, with 2-step overwrite confirmation modals keeping `My Garage` safe)*, **real-time hover/highlight live preview in `Presets`**, **18-class `[V]` cycling inside the Layout Editor**, and hardened in-menu camera look blocking! Read the full [`CHANGELOG.md`](CHANGELOG.md).
 
 ---
 
@@ -56,7 +56,7 @@ Keep things ultra-minimal with a single clean speedometer in ten seconds, or go 
 4. Launch the game, hop into any vehicle, and press **`PageDown`** to open the Quick Menu (or **`PageUp`** for Multi-Stop Quick Nav).
 
 ### Updating From an Earlier Version
-- Replace **only `1World-Dashboard.asi`** and keep all of your existing `.ini` files (`1World-Dashboard.ini`, `Presets.ini`, `Garage.ini`, `Odometer.ini`). Every saved layout, class preset, garage override, keybind, odometer, and `v3.0+` Theme DLC Pack carries over automatically.
+- Replace **only `1World-Dashboard.asi`** and keep all of your existing `.ini` files (`1World-Dashboard.ini`, `Presets.ini`, `Garage.ini`, `Snapshots.ini`, `Odometer.ini`). Every saved layout, class preset, garage override, snapshot slot, keybind, odometer, and `v3.0+` Theme DLC Pack carries over automatically.
 
 ### Installing Theme DLC Packs *(Optional)*
 - Download the official open-source **[Starter Pack & Theme Creator SDK](https://github.com/1World-Studios/1World-Dashboard-DLC)** (or any community pack) and drop its `1World-Themes\` folder into your `plugins\` directory right next to `1World-Dashboard.asi`. No restarts needed — click **`System -> Appearance & Theme Packs -> Reload Theme Packs`** anytime in-game! *(Existing `1World-Dashboard-Themes\` installs remain supported automatically.)*
@@ -143,7 +143,7 @@ To keep this front page easy to browse without hiding a single detail, the full 
 ## Credits
 
 - **LiquidIce** — [Coastline Speedometer](https://gta6-mods.fr/en/coastline-speedometer/): Original inspiration and Coastline Land analog dial design (included with permission).
-- **Tencer386** — Community suggestion behind Vehicle Class Presets.
+- **Tencer386 & Wexx** — Community suggestions behind Vehicle Class Presets (`v2.1.0`) and 1-Click Curated Per-Class/Domain Themes (`v4.2.0`).
 - **Darko593** — Visual design inspiration behind 5 Core themes (`Phosphor 84`, `Autobahn`, `Corsa`, `Cyber 86`, and `Nordic Glass`) and pre-release playtesting.
 - **Skibbii, f3ars & makosrassel-cmd** — Community bug reports (workshop auto-hide and KBM / Raw Input release).
 - **MIT-Licensed Immersion Foundations:** **LoronsoDev & SpurgtFuglen** *(Auto Indicators, Immersive Brake Lights, Radio Volume Control)*, **nilszh** *(Emergency Make Way)*, **The Railroad Engineer authors** *(Driveable Trains foundation)*, **Matiasdelbulla** *(Piloto Automatico autopilot foundation)*, and **Alexr03** *(x3GPS minimap zoom & Smart GPS routing foundation)*.
