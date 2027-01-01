@@ -2,7 +2,7 @@
 <img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/1world_dashboard_v4_banner.jpg" alt="1World-Dashboard v4.0 — Immersion &amp; Glass UI Overhaul" width="100%" />
 </p>
 
-<h1 align="center">1World-Dashboard <code>v4.2.1</code></h1>
+<h1 align="center">1World-Dashboard <code>v4.3.0</code></h1>
 
 <p align="center">
 <strong>Every vehicle deserves its own cockpit. Built for immersion, styled in frosted glass, and customizable down to every gauge.</strong><br />
@@ -44,9 +44,10 @@ Keep things ultra-minimal with a single clean speedometer in ten seconds, or go 
 | **Frosted-Glass UI & 21 Menu Themes** | Translucent smoked-glass Quick Menu (`PgDn`), Quick Nav (`PgUp`), draggable `940px` Layout Editor toolbar, floating capsules, and custom frosted cursor — across **6 Originals**, **15 HUD-Matched Skins**, and DLC menu packs. |
 | **3 Layers of Customization + 1-Click Showcase** | Start with **8 Vehicle Profiles**, flip on **18 Vehicle Class Presets**, apply the **1-Click Curated Showcase** *(all 15 Core themes in safe zones)*, back up/swap **5 Full-Suite Saved Snapshot Slots**, or open **`My Garage`** for per-car overrides. |
 | **Optional Immersion & Multi-Stop Nav** | **Unified Drive Assist** *(Classic Cruise, Smart Cruise & Autopilot)*, **3-Stop Quick Nav & Live Mission Picker**, **Opt-In Smart GPS Routing** *(Default / Smart / Shortest / Legal + Avoid Highways)*, **Dynamic Minimap Zoom** *(Static & Speed-Scaled)*, **Trip Computer Pro + ETA**, **Live Radio Artist & Song**, **Console Switches**, **Emergency Code 2/3 & Make Way**, and **Driveable Trains** — all optional and Off by default. |
+| **Built-In Diagnostic Console (`F8`)** | Translucent frosted-glass drop-down console (`0%` overhead when closed) with plain-English logs, character-by-character highlighting, 1-click **`Copy Log`** / **`Copy Errors`**, live commands, independent Theme Pack & Theme picker, **256 KB rolling log cap**, and automatic standalone **`x3Console.dll`** pass-through. |
 
 > [!TIP]
-> **New in `v4.2.0` (Curated Showcase & Saved Layout Snapshots):** Added **`Curated Styles & Saved Slots`** inside both **`Profiles`** and **`Presets`** with **1-Click `Apply Curated Showcase`** *(8 unique domain themes in Profiles, or all 18 classes showcasing all 15 Core themes in Presets — positioned strictly in safe zones clear of the minimap & bottom-right phone texts!)*, **1-Click `Reset All to Clean Default`**, **5 Full-Suite Saved Layout Snapshot Slots** *(1-click Save, Load & Delete capturing both Profiles & Presets together, with 2-step overwrite confirmation modals keeping `My Garage` safe)*, **real-time hover/highlight live preview in `Presets`**, **18-class `[V]` cycling inside the Layout Editor**, and hardened in-menu camera look blocking! Read the full [`CHANGELOG.md`](CHANGELOG.md).
+> **New in `v4.3.0` (Built-In 1World Diagnostic Console & Better Error Reporting):** Press **`F8`** *(live-rebindable)* anytime in-game to open the frosted-glass **1World Diagnostic Console** for plain-English status logs, live Theme DLC error hints, character-by-character text highlighting, 1-click **`Copy Errors`** / **`Copy Log`**, live commands (`reload`, `status`, `menu`, `update`), and its own independent Theme Pack / Theme / Height / Font / Opacity settings (`1World-Console.ini`). Adapted from **Alexr03's** MIT-licensed `x3Console` specifically for 1World mods — and if you install standalone `x3Console.dll` for full all-mods logging, ours automatically pauses and integrates seamlessly with zero setup! Also adds an automatic **256 KB rolling log cap** on `1World-Dashboard.log`. Read the full [`CHANGELOG.md`](CHANGELOG.md).
 
 ---
 
@@ -58,10 +59,10 @@ Keep things ultra-minimal with a single clean speedometer in ten seconds, or go 
 1. Download the latest archive from **[GitHub Releases](https://github.com/1World-Studios/1World-Dashboard/releases)** (or **[gta6-mods.io](https://gta6-mods.io/mods/1world-dashboard)** / **[gta6-mods.fr](https://gta6-mods.fr/en/world-dashboard-8-dedicated-vehicle-cockpits-15-themes-unlimited-theme-dlc-packs/)** / **[gtaviki.com](https://gtaviki.com/mods/1212/1World-Dashboard)**) and extract it.
 2. Copy **`1World-Dashboard.asi`** and **`1World-Dashboard.ini`** from the archive's `plugins\` folder into your runtime's VISE / ViceHook plugins directory (`plugins\` on native `0.9.x` installs, or `bin\plugins\` alongside `ViceHook.dll` on legacy hosted installs).
 3. Remove or disable any competing speedometer mod (including legacy `1World-SpeedHUD.asi`) so HUDs do not overlap.
-4. Launch the game, hop into any vehicle, and press **`PageDown`** to open the Quick Menu (or **`PageUp`** for Multi-Stop Quick Nav).
+4. Launch the game, hop into any vehicle, and press **`PageDown`** to open the Quick Menu (**`PageUp`** for Multi-Stop Quick Nav, or **`F8`** for the Built-In Diagnostic Console).
 
 ### Updating From an Earlier Version
-- Replace **only `1World-Dashboard.asi`** and keep all of your existing `.ini` files (`1World-Dashboard.ini`, `Presets.ini`, `Garage.ini`, `Snapshots.ini`, `Odometer.ini`). Every saved layout, class preset, garage override, snapshot slot, keybind, odometer, and `v3.0+` Theme DLC Pack carries over automatically.
+- Replace **only `1World-Dashboard.asi`** and keep all of your existing `.ini` files (`1World-Dashboard.ini`, `Presets.ini`, `Garage.ini`, `Snapshots.ini`, `Odometer.ini`, and `1World-Console.ini`). Every saved layout, class preset, garage override, snapshot slot, keybind, console preference, odometer, and `v3.0+` Theme DLC Pack carries over automatically.
 
 ### Installing Theme DLC Packs *(Optional)*
 - Download the official open-source **[Starter Pack & Theme Creator SDK](https://github.com/1World-Studios/1World-Dashboard-DLC)** (or any community pack) and drop its `1World-Themes\` folder into your `plugins\` directory right next to `1World-Dashboard.asi`. No restarts needed — click **`System -> Appearance & Theme Packs -> Reload Theme Packs`** anytime in-game! *(Existing `1World-Dashboard-Themes\` installs remain supported automatically.)*
@@ -151,7 +152,7 @@ To keep this front page easy to browse without hiding a single detail, the full 
 - **Tencer386 & Wexx** — Community suggestions behind Vehicle Class Presets (`v2.1.0`) and 1-Click Curated Per-Class/Domain Themes (`v4.2.0`).
 - **Darko593** — Visual design inspiration behind 5 Core themes (`Phosphor 84`, `Autobahn`, `Corsa`, `Cyber 86`, and `Nordic Glass`) and pre-release playtesting.
 - **Skibbii, f3ars & makosrassel-cmd** — Community bug reports (workshop auto-hide and KBM / Raw Input release).
-- **MIT-Licensed Immersion Foundations:** **LoronsoDev & SpurgtFuglen** *(Auto Indicators, Immersive Brake Lights, Radio Volume Control)*, **nilszh** *(Emergency Make Way)*, **The Railroad Engineer authors** *(Driveable Trains foundation)*, **Matiasdelbulla** *(Piloto Automatico autopilot foundation)*, and **Alexr03** *(x3GPS minimap zoom & Smart GPS routing foundation)*.
+- **MIT-Licensed Foundations:** **LoronsoDev & SpurgtFuglen** *(Auto Indicators, Immersive Brake Lights, Radio Volume Control)*, **nilszh** *(Emergency Make Way)*, **The Railroad Engineer authors** *(Driveable Trains foundation)*, **Matiasdelbulla** *(Piloto Automatico autopilot foundation)*, and **Alexr03** *(x3GPS minimap zoom & Smart GPS routing foundation, plus x3Console diagnostic console architecture & optional standalone `x3Console.dll` C-ABI interop)*.
 - Full acknowledgments and third-party MIT license notices are preserved in [`CREDITS.txt`](CREDITS.txt) and [`THIRD-PARTY-LICENSES.txt`](THIRD-PARTY-LICENSES.txt).
 
 *Official downloads are **GitHub Releases**, **[gta6-mods.io](https://gta6-mods.io/mods/1world-dashboard)**, **[gta6-mods.fr](https://gta6-mods.fr/en/world-dashboard-8-dedicated-vehicle-cockpits-15-themes-unlimited-theme-dlc-packs/)**, and **[gtaviki.com](https://gtaviki.com/mods/1212/1World-Dashboard)**. Report bugs via [GitHub Issues](https://github.com/1World-Studios/1World-Dashboard/issues) or share feedback in [GitHub Discussions](https://github.com/1World-Studios/1World-Dashboard/discussions/categories/ideas).*

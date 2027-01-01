@@ -43,26 +43,66 @@
   .app-shell {
     max-width: 1560px;
     margin: 0 auto;
-    padding: 14px 16px 26px;
+    padding: 14px 16px 32px;
     display: flex;
     flex-direction: column;
     gap: 12px;
   }
 
-  /* Header Bar */
+  /* Shared Static 1World Studios Topbar (Never Floats Over Content) */
   .topbar {
+    position: relative;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 12px;
+    gap: 14px;
     flex-wrap: wrap;
-    padding: 10px 15px;
+    padding: 12px 18px;
+    background: rgba(16, 20, 32, 0.80);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+  }
+  .nav-toggle {
+    display: none;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 13px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: rgba(255, 255, 255, 0.06);
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .btn-active {
+    background: var(--coral-soft);
+    border-color: rgba(255, 140, 114, 0.52);
+    color: #fff;
+  }
+
+  /* Dedicated Builder Action Bar (Mode Switcher + Showcase / Reset / Export) */
+  .builder-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding: 9px 14px;
     background: var(--glass-strong);
     backdrop-filter: blur(18px);
     -webkit-backdrop-filter: blur(18px);
     border: 1px solid var(--border);
-    border-radius: 16px;
-    box-shadow: var(--shadow);
+    border-radius: 14px;
   }
   .brand {
     display: flex;
@@ -175,7 +215,7 @@
     position: relative;
     width: 100%;
     aspect-ratio: 16 / 9;
-    max-height: calc(100vh - 178px);
+    max-height: calc(100vh - 230px);
     margin: 0 auto;
     border-radius: 18px;
     overflow: hidden;
@@ -216,21 +256,26 @@
     cursor: default;
   }
 
-  /* Draggable Frosted-Glass In-Game Layout Editor Toolbar */
+  /* Frosted-Glass Layout Editor Control Deck (Docked Below Canvas by Default; Optional Desktop Float) */
   .editor-toolbar {
+    position: relative;
+    width: 100%;
+    background: rgba(16, 20, 32, 0.88);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 16px;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.48);
+    overflow: hidden;
+  }
+  .editor-toolbar.floating {
     position: absolute;
     top: 12px;
     left: 50%;
     transform: translateX(-50%);
     z-index: 20;
-    width: min(980px, calc(100% - 24px));
-    background: rgba(16, 20, 32, 0.86);
-    backdrop-filter: blur(20px);
-    -webkit-backdrop-filter: blur(20px);
-    border: 1px solid rgba(255, 255, 255, 0.16);
-    border-radius: 15px;
-    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.58);
-    overflow: hidden;
+    width: min(1040px, calc(100% - 24px));
+    box-shadow: 0 18px 46px rgba(0, 0, 0, 0.65);
   }
   .editor-toolbar::before {
     content: "";
@@ -244,21 +289,28 @@
     align-items: center;
     justify-content: space-between;
     gap: 10px;
-    padding: 5px 12px;
+    flex-wrap: wrap;
+    padding: 7px 13px;
     background: rgba(255, 255, 255, 0.035);
     border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-    cursor: grab;
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 0.06em;
     text-transform: uppercase;
     color: var(--text-muted);
   }
-  .tb-drag-bar:active { cursor: grabbing; }
+  .editor-toolbar.floating .tb-drag-bar { cursor: grab; }
+  .editor-toolbar.floating .tb-drag-bar:active { cursor: grabbing; }
   .tb-drag-title { display: flex; align-items: center; gap: 8px; color: var(--text-soft); }
+  .tb-bar-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
   .tb-status {
     font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-    font-size: 11px;
+    font-size: 11.2px;
     color: var(--aqua);
     text-transform: none;
     letter-spacing: 0;
@@ -266,24 +318,24 @@
   .tb-row {
     display: flex;
     align-items: center;
-    gap: 7px;
+    gap: 8px;
     flex-wrap: wrap;
-    padding: 7px 11px;
+    padding: 9px 12px;
   }
   .tb-row + .tb-row {
     border-top: 1px solid rgba(255, 255, 255, 0.07);
-    padding-top: 6px;
   }
   .tb-group {
     display: inline-flex;
     align-items: center;
     gap: 5px;
-    padding: 3px 7px;
-    border-radius: 9px;
-    background: rgba(8, 10, 16, 0.56);
+    padding: 4px 8px;
+    border-radius: 10px;
+    background: rgba(8, 10, 16, 0.58);
     border: 1px solid rgba(255, 255, 255, 0.09);
     font-size: 12px;
   }
+  .tb-group-grow { flex: 1 1 auto; }
   .keycap {
     display: inline-grid;
     place-items: center;
@@ -302,20 +354,39 @@
     font-size: 11.5px;
     font-weight: 650;
     color: var(--text-muted);
+    white-space: nowrap;
   }
   .tb-select, .tb-btn {
     background: rgba(255, 255, 255, 0.06);
     border: 1px solid rgba(255, 255, 255, 0.12);
     color: var(--text);
-    border-radius: 7px;
-    padding: 4px 8px;
-    font-size: 12px;
+    border-radius: 8px;
+    padding: 5px 9px;
+    font-size: 12.2px;
     font-weight: 650;
     cursor: pointer;
     outline: none;
+    touch-action: manipulation;
   }
   .tb-select { background: #141928; }
+  .tb-step {
+    min-width: 30px;
+    padding: 5px 7px;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 800;
+    line-height: 1.1;
+  }
+  .tb-nudge {
+    min-width: 30px;
+    padding: 5px 7px;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 800;
+    line-height: 1.1;
+  }
   .tb-btn:hover, .tb-select:hover { border-color: rgba(255, 255, 255, 0.30); }
+  .tb-btn:active { transform: scale(0.96); }
   .tb-btn.on {
     background: var(--coral-soft);
     border-color: rgba(255, 140, 114, 0.55);
@@ -332,17 +403,20 @@
     color: #ff9cb0;
   }
   .tb-range {
-    width: 78px;
+    width: 84px;
+    flex: 1 1 70px;
     accent-color: var(--coral);
     cursor: pointer;
   }
   .tb-val {
-    min-width: 34px;
+    min-width: 38px;
     text-align: right;
     font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-    font-size: 11.5px;
+    font-size: 11.8px;
     color: var(--gold);
   }
+  .hint-touch { display: none; }
+  .desktop-float-btn { display: inline-flex; }
 
   /* Bottom Widget Strip & Shortcut Legend */
   .dock-bar {
@@ -526,131 +600,255 @@
     border-top: 1px solid var(--border);
     background: rgba(255, 255, 255, 0.02);
   }
+
+  /* Tablet & Touch Screens */
+  @media (max-width: 1024px) {
+    .desktop-float-btn { display: none !important; }
+    .stage-shell { max-height: none; border-radius: 14px; }
+  }
+
+  @media (max-width: 900px), (pointer: coarse) {
+    .keycap { display: none; }
+    .hint-desktop { display: none; }
+    .hint-touch { display: inline; }
+    .tb-btn, .tb-select {
+      min-height: 36px;
+      padding: 6px 10px;
+      font-size: 13px;
+    }
+    .tb-step, .tb-nudge {
+      min-width: 38px;
+      min-height: 36px;
+      font-size: 14px;
+    }
+    .w-pill {
+      min-height: 36px;
+      padding: 7px 12px;
+      font-size: 12.8px;
+    }
+  }
+
+  @media (max-width: 760px) {
+    .app-shell { padding: 10px 10px 28px; gap: 10px; }
+    .topbar { padding: 10px 14px; border-radius: 16px; }
+    .nav-toggle { display: inline-flex; }
+    .nav-links {
+      display: none;
+      width: 100%;
+      flex-direction: column;
+      align-items: stretch;
+      padding-top: 10px;
+      margin-top: 4px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .topbar.nav-open .nav-links { display: flex; }
+    .nav-links .btn { width: 100%; justify-content: flex-start; }
+
+    .builder-bar { padding: 10px; gap: 8px; }
+    .mode-switch { width: 100%; display: grid; grid-template-columns: 1fr 1fr; }
+    .mode-btn { text-align: center; padding: 9px 8px; font-size: 12.2px; }
+    .top-actions { width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
+    .top-actions .btn { width: 100%; padding: 9px 8px; font-size: 12.4px; }
+
+    .dock-bar { padding: 9px 10px; gap: 8px; }
+    .widget-pills {
+      width: 100%;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      padding-bottom: 3px;
+      -webkit-overflow-scrolling: touch;
+    }
+    .w-pill { flex: 0 0 auto; }
+
+    .tb-drag-bar { padding: 8px 10px; gap: 6px; }
+    .tb-status { font-size: 10.8px; }
+    .tb-row { padding: 8px 10px; gap: 7px; }
+    .tb-group {
+      flex: 1 1 100%;
+      justify-content: space-between;
+      padding: 6px 8px;
+    }
+    .tb-group.tb-compact {
+      flex: 1 1 calc(50% - 4px);
+      justify-content: space-between;
+    }
+    .tb-group.tb-pair-btns {
+      flex: 1 1 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+    }
+    .tb-group.tb-pair-btns .tb-btn { width: 100%; }
+    .tb-select { flex: 1 1 auto; min-width: 0; }
+    .tb-range { min-width: 76px; }
+
+    .modal-backdrop { padding: 10px; }
+    .modal { max-height: 92vh; border-radius: 16px; }
+    .modal-head { padding: 13px 14px; }
+    .modal-head h2 { font-size: 16px; }
+    .modal-body { padding: 13px 14px; gap: 10px; }
+    .modal-foot { padding: 12px 14px; flex-direction: column; align-items: stretch; }
+    .modal-foot > div { width: 100%; display: grid !important; grid-template-columns: 1fr 1fr; }
+    .modal-foot .btn { width: 100%; }
+  }
 </style>
 </head>
 <body>
 <div class="app-shell">
 
-  <!-- Top Studio & Mode Bar -->
-  <header class="topbar">
-    <a class="brand" href="../">
+  <!-- Shared Static 1World Studios Navigation Bar -->
+  <header class="topbar" id="global-topbar">
+    <a class="brand" href="https://1world-studios.github.io/">
       <div class="brand-mark">1W</div>
       <div>
-        1World-Dashboard
-        <span class="brand-sub">Interactive HUD Layout Builder</span>
+        1World Studios
+        <span class="brand-sub">Interactive HUD Builder</span>
       </div>
     </a>
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="global-nav">&#9776; Menu</button>
+    <nav class="nav-links" id="global-nav">
+      <a class="btn" href="https://1world-studios.github.io/">Studio Home</a>
+      <a class="btn btn-active" href="https://1world-studios.github.io/mods/">Mod Suite</a>
+      <a class="btn" href="https://1world-studios.github.io/1World-Dashboard-DLC/">Theme Hub</a>
+      <a class="btn" href="https://1world-studios.github.io/Pokemon-Protocol-Zero/">Protocol Zero</a>
+      <a class="btn" href="https://github.com/1World-Studios" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
 
+  <!-- Builder Mode & Actions Bar -->
+  <section class="builder-bar" aria-label="Builder mode and export controls">
     <div class="mode-switch" role="tablist" aria-label="Editor Mode">
-      <button class="mode-btn active" id="mode-profiles" type="button">Profiles Mode (8 Domains)</button>
-      <button class="mode-btn" id="mode-presets" type="button">Presets Mode (18 Classes)</button>
+      <button class="mode-btn active" id="mode-profiles" type="button">Profiles (8 Domains)</button>
+      <button class="mode-btn" id="mode-presets" type="button">Presets (18 Classes)</button>
     </div>
 
     <div class="top-actions">
-      <button class="btn btn-gold" id="btn-curated" type="button" title="Apply v4.2 1-Click Curated Showcase to the active mode">Apply Curated Showcase</button>
+      <button class="btn btn-gold" id="btn-curated" type="button" title="Apply v4.2 1-Click Curated Showcase to the active mode">Curated Showcase</button>
       <button class="btn" id="btn-reset" type="button" title="Reset current vehicle/class back to clean Default">Reset Vehicle</button>
-      <button class="btn btn-primary" id="btn-export" type="button">Export .INI Code</button>
-      <a class="btn btn-aqua" href="../">&larr; Back to Mod Site</a>
+      <button class="btn btn-primary" id="btn-export" type="button">Export .INI</button>
+      <a class="btn btn-aqua" href="../">&larr; Dashboard Site</a>
     </div>
-  </header>
+  </section>
 
-  <!-- 16:9 Interactive Layout Canvas -->
+  <!-- 16:9 Interactive Layout Canvas (100% Unobstructed by Default!) -->
   <main class="stage-shell bg-studio" id="stage-shell">
     <canvas id="hud-canvas"></canvas>
-
-    <!-- Draggable 2-Row In-Game Layout Editor Toolbar -->
-    <div class="editor-toolbar" id="editor-toolbar">
-      <div class="tb-drag-bar" id="tb-drag-bar">
-        <div class="tb-drag-title">
-          <span>&#9776; Layout Editor Toolbar (Drag Anywhere)</span>
-        </div>
-        <span class="tb-status" id="tb-status">Loading real in-game HUD sprites...</span>
-      </div>
-
-      <!-- Row 1: Vehicle/Class, EV toggle, Style, Theme, Scope -->
-      <div class="tb-row">
-        <div class="tb-group">
-          <span class="keycap">V</span>
-          <button class="tb-btn" id="veh-prev" type="button" title="Previous Vehicle / Preset (Shift+V)">&lsaquo;</button>
-          <select class="tb-select" id="veh-select" aria-label="Select vehicle or class"></select>
-          <button class="tb-btn" id="veh-next" type="button" title="Next Vehicle / Preset (V)">&rsaquo;</button>
-        </div>
-
-        <div class="tb-group" id="ev-group">
-          <span class="tb-label">EV:</span>
-          <button class="tb-btn" id="btn-ev" type="button" title="Preview EV Power/Regen Primary Cluster">Off</button>
-        </div>
-
-        <div class="tb-group">
-          <span class="keycap">S</span>
-          <button class="tb-btn" id="btn-style" type="button" title="Toggle Analog / Digital (S)">Analog</button>
-        </div>
-
-        <div class="tb-group">
-          <span class="keycap">T</span>
-          <button class="tb-btn" id="theme-prev" type="button" title="Previous Theme (Shift+T)">&lsaquo;</button>
-          <select class="tb-select" id="theme-select" aria-label="Select HUD Theme"></select>
-          <button class="tb-btn" id="theme-next" type="button" title="Next Theme (T)">&rsaquo;</button>
-        </div>
-
-        <div class="tb-group">
-          <span class="keycap">A</span>
-          <button class="tb-btn" id="btn-scope" type="button" title="Apply Theme & Style to One widget or All widgets (A)">Scope: One</button>
-        </div>
-      </div>
-
-      <!-- Row 2: Scale, Opacity, Hide/Ghosts, Grid, Safe Zones, Backdrop -->
-      <div class="tb-row">
-        <div class="tb-group">
-          <span class="keycap">+/-</span>
-          <span class="tb-label">Scale</span>
-          <input class="tb-range" id="scale-range" type="range" min="50" max="220" step="5" value="100" />
-          <span class="tb-val" id="scale-val">100%</span>
-        </div>
-
-        <div class="tb-group">
-          <span class="keycap">O</span>
-          <span class="tb-label">Opacity</span>
-          <input class="tb-range" id="opacity-range" type="range" min="20" max="100" step="2" value="92" />
-          <span class="tb-val" id="opacity-val">92%</span>
-        </div>
-
-        <div class="tb-group">
-          <span class="keycap">X</span>
-          <button class="tb-btn" id="btn-hide" type="button" title="Hide or Unhide selected widget (X)">Visible</button>
-          <button class="tb-btn on-aqua" id="btn-ghosts" type="button" title="Show hidden widgets as dashed frames">Ghosts: On</button>
-        </div>
-
-        <div class="tb-group">
-          <span class="keycap">G</span>
-          <button class="tb-btn on-aqua" id="btn-grid" type="button" title="Toggle 128x72 Snap Grid (G)">Grid: On</button>
-          <button class="tb-btn on-aqua" id="btn-safe" type="button" title="Show game HUD safe-zone guides (Minimap, Phone Texts, Vitals, Cash)">Safe Zones</button>
-        </div>
-
-        <div class="tb-group">
-          <span class="tb-label">BG</span>
-          <select class="tb-select" id="bg-select" aria-label="Stage backdrop">
-            <option value="studio">Dark Studio</option>
-            <option value="day">Day Coastal</option>
-            <option value="night">Night Neon</option>
-            <option value="custom">Custom Image...</option>
-          </select>
-          <input id="bg-file" type="file" accept="image/*" style="display:none;" />
-        </div>
-      </div>
-    </div>
-
     <div class="loading-pill" id="loading-pill">Loading theme sprites...</div>
   </main>
 
-  <!-- Bottom Widget Quick-Select Dock & Shortcuts -->
-  <section class="dock-bar">
+  <!-- Widget Quick-Select Dock -->
+  <section class="dock-bar" aria-label="Widget quick selector">
     <div class="widget-pills" id="widget-pills"></div>
     <div class="shortcuts-hint">
-      <strong>Drag</strong> widgets on exact 128&times;72 grid &middot;
-      <strong>Wheel</strong> over widget to scale &middot;
-      <strong>Arrows</strong> nudge 1 cell &middot;
-      <strong>S</strong> Style &middot; <strong>T</strong> Theme &middot; <strong>A</strong> Scope &middot; <strong>X</strong> Hide &middot; <strong>V</strong> Vehicle &middot; <strong>G</strong> Grid
+      <span class="hint-desktop">
+        <strong>Drag</strong> widgets on 128&times;72 grid &middot;
+        <strong>Wheel</strong> to scale &middot;
+        <strong>Arrows</strong> nudge 1 cell &middot;
+        <strong>S</strong> Style &middot; <strong>T</strong> Theme &middot; <strong>A</strong> Scope &middot; <strong>X</strong> Hide &middot; <strong>V</strong> Vehicle &middot; <strong>G</strong> Grid
+      </span>
+      <span class="hint-touch">
+        <strong>Tap</strong> a widget chip above, <strong>drag</strong> on canvas, or fine-tune with <strong>&lsaquo;/&rsaquo;</strong>, <strong>&minus;/+</strong> &amp; <strong>&#9664;&#9650;&#9660;&#9654;</strong> below.
+      </span>
+    </div>
+  </section>
+
+  <!-- Full Frosted-Glass Layout Editor Control Deck (Docked by Default; Optional Desktop Float) -->
+  <section class="editor-toolbar" id="editor-toolbar" aria-label="Layout Editor Controls">
+    <div class="tb-drag-bar" id="tb-drag-bar">
+      <div class="tb-drag-title">
+        <span id="tb-title-text">&#9776; Layout Editor Controls</span>
+      </div>
+      <div class="tb-bar-right">
+        <span class="tb-status" id="tb-status">Loading real in-game HUD sprites...</span>
+        <button class="tb-btn desktop-float-btn" id="btn-float-tb" type="button" title="Float toolbar inside the 16:9 canvas like in-game">Float Over Canvas</button>
+      </div>
+    </div>
+
+    <!-- Row 1: Vehicle/Class, EV toggle, Style, Theme, Scope -->
+    <div class="tb-row">
+      <div class="tb-group">
+        <span class="keycap">V</span>
+        <span class="tb-label">Vehicle</span>
+        <button class="tb-btn tb-step" id="veh-prev" type="button" aria-label="Previous Vehicle or Preset" title="Previous Vehicle / Preset (Shift+V)">&lsaquo;</button>
+        <select class="tb-select" id="veh-select" aria-label="Select vehicle or class"></select>
+        <button class="tb-btn tb-step" id="veh-next" type="button" aria-label="Next Vehicle or Preset" title="Next Vehicle / Preset (V)">&rsaquo;</button>
+      </div>
+
+      <div class="tb-group tb-compact" id="ev-group">
+        <span class="tb-label">Power</span>
+        <button class="tb-btn" id="btn-ev" type="button" title="Preview EV Power/Regen Primary Cluster">Petrol</button>
+      </div>
+
+      <div class="tb-group tb-compact">
+        <span class="keycap">S</span>
+        <span class="tb-label">Style</span>
+        <button class="tb-btn" id="btn-style" type="button" title="Toggle Analog / Digital (S)">Analog</button>
+      </div>
+
+      <div class="tb-group">
+        <span class="keycap">T</span>
+        <span class="tb-label">Theme</span>
+        <button class="tb-btn tb-step" id="theme-prev" type="button" aria-label="Previous Theme" title="Previous Theme (Shift+T)">&lsaquo;</button>
+        <select class="tb-select" id="theme-select" aria-label="Select HUD Theme"></select>
+        <button class="tb-btn tb-step" id="theme-next" type="button" aria-label="Next Theme" title="Next Theme (T)">&rsaquo;</button>
+      </div>
+
+      <div class="tb-group tb-compact">
+        <span class="keycap">A</span>
+        <button class="tb-btn" id="btn-scope" type="button" title="Apply Theme &amp; Style to One widget or All widgets (A)">Scope: One</button>
+      </div>
+    </div>
+
+    <!-- Row 2: Scale Steppers, Opacity Steppers, 1-Cell Position Nudge Pad, Visibility, Grid & Backdrop -->
+    <div class="tb-row">
+      <div class="tb-group tb-group-grow">
+        <span class="keycap">+/-</span>
+        <span class="tb-label">Scale</span>
+        <button class="tb-btn tb-step" id="scale-dec" type="button" aria-label="Decrease scale 5%">&minus;</button>
+        <input class="tb-range" id="scale-range" type="range" min="50" max="220" step="5" value="100" aria-label="Widget scale percentage" />
+        <button class="tb-btn tb-step" id="scale-inc" type="button" aria-label="Increase scale 5%">+</button>
+        <span class="tb-val" id="scale-val">100%</span>
+      </div>
+
+      <div class="tb-group tb-group-grow">
+        <span class="keycap">[/]</span>
+        <span class="tb-label">Opacity</span>
+        <button class="tb-btn tb-step" id="opacity-dec" type="button" aria-label="Decrease opacity 4%">&minus;</button>
+        <input class="tb-range" id="opacity-range" type="range" min="20" max="100" step="2" value="92" aria-label="HUD opacity percentage" />
+        <button class="tb-btn tb-step" id="opacity-inc" type="button" aria-label="Increase opacity 4%">+</button>
+        <span class="tb-val" id="opacity-val">92%</span>
+      </div>
+
+      <div class="tb-group">
+        <span class="tb-label">Nudge</span>
+        <button class="tb-btn tb-nudge" id="nudge-left" type="button" aria-label="Nudge widget left 1 cell" title="Nudge Left 1 Cell">&#9664;</button>
+        <button class="tb-btn tb-nudge" id="nudge-up" type="button" aria-label="Nudge widget up 1 cell" title="Nudge Up 1 Cell">&#9650;</button>
+        <button class="tb-btn tb-nudge" id="nudge-down" type="button" aria-label="Nudge widget down 1 cell" title="Nudge Down 1 Cell">&#9660;</button>
+        <button class="tb-btn tb-nudge" id="nudge-right" type="button" aria-label="Nudge widget right 1 cell" title="Nudge Right 1 Cell">&#9654;</button>
+      </div>
+
+      <div class="tb-group tb-pair-btns">
+        <span class="keycap">X</span>
+        <button class="tb-btn" id="btn-hide" type="button" title="Hide or Unhide selected widget (X)">Visible</button>
+        <button class="tb-btn on-aqua" id="btn-ghosts" type="button" title="Show hidden widgets as dashed frames">Ghosts: On</button>
+      </div>
+
+      <div class="tb-group tb-pair-btns">
+        <span class="keycap">G</span>
+        <button class="tb-btn on-aqua" id="btn-grid" type="button" title="Toggle 128x72 Snap Grid (G)">Grid: On</button>
+        <button class="tb-btn on-aqua" id="btn-safe" type="button" title="Show game HUD safe-zone guides (Minimap, Phone Texts, Vitals, Cash)">Safe Zones</button>
+      </div>
+
+      <div class="tb-group">
+        <span class="tb-label">Backdrop</span>
+        <select class="tb-select" id="bg-select" aria-label="Stage backdrop">
+          <option value="studio">Dark Studio</option>
+          <option value="day">Day Coastal</option>
+          <option value="night">Night Neon</option>
+          <option value="custom">Custom Image...</option>
+        </select>
+        <input id="bg-file" type="file" accept="image/*" style="display:none;" />
+      </div>
     </div>
   </section>
 
@@ -1212,36 +1410,141 @@
     setWidgetScale(wc.scale + (e.deltaY < 0 ? 5 : -5));
   }, { passive: false });
 
-  // Draggable Toolbar logic
+  // Mobile Nav Drawer Toggle
+  const topbarEl = document.getElementById("global-topbar");
+  const navToggle = document.getElementById("nav-toggle");
+  if (topbarEl && navToggle) {
+    navToggle.addEventListener("click", () => {
+      const open = topbarEl.classList.toggle("nav-open");
+      navToggle.setAttribute("aria-expanded", String(open));
+      navToggle.innerHTML = open ? "&#10005; Close" : "&#9776; Menu";
+    });
+  }
+
+  // Docked-by-Default / Optional Desktop Floating Draggable Toolbar
+  const toolbarEl   = document.getElementById("editor-toolbar");
+  const appShellEl  = document.querySelector(".app-shell");
+  const btnFloatTb  = document.getElementById("btn-float-tb");
+  const tbTitleText = document.getElementById("tb-title-text");
+  let toolbarFloating = false;
+
+  function setToolbarFloating(floatOn) {
+    if (floatOn && window.innerWidth <= 1024) floatOn = false;
+    toolbarFloating = floatOn;
+    if (floatOn) {
+      stageEl.appendChild(toolbarEl);
+      toolbarEl.classList.add("floating");
+      toolbarEl.style.left = "50%";
+      toolbarEl.style.top = "12px";
+      toolbarEl.style.transform = "translateX(-50%)";
+      btnFloatTb.textContent = "Dock Below";
+      btnFloatTb.classList.add("on-aqua");
+      tbTitleText.innerHTML = "&#9776; Layout Editor Toolbar (Drag Anywhere)";
+    } else {
+      toolbarEl.classList.remove("floating");
+      toolbarEl.style.left = "";
+      toolbarEl.style.top = "";
+      toolbarEl.style.transform = "";
+      appShellEl.appendChild(toolbarEl);
+      btnFloatTb.textContent = "Float Over Canvas";
+      btnFloatTb.classList.remove("on-aqua");
+      tbTitleText.innerHTML = "&#9776; Layout Editor Controls";
+    }
+    resizeCanvas();
+  }
+
+  if (btnFloatTb) {
+    btnFloatTb.addEventListener("click", e => {
+      e.stopPropagation();
+      setToolbarFloating(!toolbarFloating);
+    });
+  }
+
   (() => {
-    const tb = document.getElementById("editor-toolbar");
     const bar = document.getElementById("tb-drag-bar");
     let drag = false, ox = 0, oy = 0;
     bar.addEventListener("pointerdown", e => {
-      if (e.button !== 0) return;
+      if (!toolbarFloating || e.button !== 0) return;
+      if (e.target && e.target.closest("button")) return;
       const sr = stageEl.getBoundingClientRect();
-      const tr = tb.getBoundingClientRect();
-      tb.style.transform = "none";
-      tb.style.left = `${tr.left - sr.left}px`;
-      tb.style.top  = `${tr.top - sr.top}px`;
+      const tr = toolbarEl.getBoundingClientRect();
+      toolbarEl.style.transform = "none";
+      toolbarEl.style.left = `${tr.left - sr.left}px`;
+      toolbarEl.style.top  = `${tr.top - sr.top}px`;
       drag = true;
       ox = e.clientX - tr.left;
       oy = e.clientY - tr.top;
       bar.setPointerCapture(e.pointerId);
     });
     bar.addEventListener("pointermove", e => {
-      if (!drag) return;
+      if (!drag || !toolbarFloating) return;
       const sr = stageEl.getBoundingClientRect();
-      const tr = tb.getBoundingClientRect();
+      const tr = toolbarEl.getBoundingClientRect();
       const nx = clamp(e.clientX - sr.left - ox, 6, Math.max(6, sr.width - tr.width - 6));
       const ny = clamp(e.clientY - sr.top - oy, 6, Math.max(6, sr.height - tr.height - 6));
-      tb.style.left = `${nx}px`;
-      tb.style.top  = `${ny}px`;
+      toolbarEl.style.left = `${nx}px`;
+      toolbarEl.style.top  = `${ny}px`;
     });
     const stop = () => { drag = false; };
     bar.addEventListener("pointerup", stop);
     bar.addEventListener("pointercancel", stop);
   })();
+
+  // Helper: Hold-to-repeat for touch & mouse stepper/nudge buttons
+  function bindRepeatable(el, fn) {
+    if (!el) return;
+    let delayT = null, repT = null;
+    const stop = () => {
+      if (delayT) { clearTimeout(delayT); delayT = null; }
+      if (repT) { clearInterval(repT); repT = null; }
+    };
+    el.addEventListener("pointerdown", e => {
+      if (e.button !== 0) return;
+      e.preventDefault();
+      fn();
+      stop();
+      delayT = setTimeout(() => {
+        repT = setInterval(fn, 75);
+      }, 320);
+    });
+    el.addEventListener("pointerup", stop);
+    el.addEventListener("pointercancel", stop);
+    el.addEventListener("pointerleave", stop);
+  }
+
+  function nudgeSelectedWidget(dxCells, dyCells) {
+    if (!DATA) return;
+    const meta = getActiveMeta();
+    const dc = meta.dc;
+    const r = computeWidgetRect(meta.domainIdx, state.selectedW, dc);
+    const sn = snapToGrid(r.x + dxCells * CELL, r.y + dyCells * CELL, r.usableW, r.usableH);
+    dc.widgets[state.selectedW].posX100 = sn.posX100;
+    dc.widgets[state.selectedW].posY100 = sn.posY100;
+    syncToolbarUI();
+    render();
+  }
+
+  function stepOpacity(delta) {
+    if (!DATA) return;
+    getActiveMeta().dc.opacity = clamp(getActiveMeta().dc.opacity + delta, 20, 100);
+    syncToolbarUI();
+    render();
+  }
+
+  bindRepeatable(document.getElementById("scale-dec"), () => {
+    if (!DATA) return;
+    setWidgetScale(getActiveMeta().dc.widgets[state.selectedW].scale - 5);
+  });
+  bindRepeatable(document.getElementById("scale-inc"), () => {
+    if (!DATA) return;
+    setWidgetScale(getActiveMeta().dc.widgets[state.selectedW].scale + 5);
+  });
+  bindRepeatable(document.getElementById("opacity-dec"), () => stepOpacity(-4));
+  bindRepeatable(document.getElementById("opacity-inc"), () => stepOpacity(4));
+  bindRepeatable(document.getElementById("nudge-left"),  () => nudgeSelectedWidget(-1, 0));
+  bindRepeatable(document.getElementById("nudge-right"), () => nudgeSelectedWidget(1, 0));
+  bindRepeatable(document.getElementById("nudge-up"),    () => nudgeSelectedWidget(0, -1));
+  bindRepeatable(document.getElementById("nudge-down"),  () => nudgeSelectedWidget(0, 1));
 
   // INI Export Generation (100% exact dash_config.h format!)
   function formatDomainIni(sectionName, dc) {
@@ -1503,7 +1806,10 @@
     }
   });
 
-  window.addEventListener("resize", resizeCanvas);
+  window.addEventListener("resize", () => {
+    if (toolbarFloating && window.innerWidth <= 1024) setToolbarFloating(false);
+    else resizeCanvas();
+  });
 
   // Boot
   fetch("builder-data.json", { cache: "no-cache" })

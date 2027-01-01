@@ -23,7 +23,15 @@
 
 ### Camera or Controls Behave Oddly on an Alternate Runner / External M&K Mod
 - Open **`Quick Menu -> System -> Controls & Keybinds`** and toggle **`Block Controls in Menu`** off (or set `BlockGameInput=0` in `1World-Dashboard.ini`).
-- Closing the menu always explicitly releases VISE input capture, `ClipCursor`, and Raw Input handoff cleanly, and menu-scoped native blocking prevents `LB` tab switching from drawing a weapon.
+- `1World-Dashboard` intentionally **never** calls `RegisterRawInputDevices()` so third-party Keyboard & Mouse mods (such as `jf-pc-native-controls` or TrueKeys) never lose Raw Input capture when closing menus.
+- **Note on Alt-Tab / Native Raw Input Mouse-Look:** On native `0.9.x` builds running a dedicated Raw Input mouse-look thread, waking mouse-look outside a menu (or Alt-Tabbing out and back into the game) can allow the background camera to follow mouse movement while a menu is open. All clicks, widget dragging, console text highlighting, and keyboard input inside the menu continue working normally; this is an intentional safety tradeoff to keep third-party M&K mods 100% intact.
+
+### Built-In 1World Diagnostic Console (`F8`) & Standalone `x3Console.dll` Compatibility
+- Press **`F8`** anytime in-game to open the frosted-glass **1World Diagnostic Console** (zero CPU/GPU overhead when closed).
+- **Quick Bug Reporting:** Click **`Copy Errors`** to copy only warnings/errors straight to your clipboard, click **`Copy Log`** for the full session log, or click-and-drag across any lines to highlight text character-by-character and press **`Ctrl+C`**.
+- **Customizing the Console:** Click **`Settings ▾`** inside the console to pick an independent **Theme Pack** & **Theme** (`1World Originals`, `HUD Styles`, or installed DLC packs), adjust **Height (`20%–100%`)**, **Text Size**, **Opacity**, **Debug Lines**, or rebind the **`F8`** toggle key (saved to `plugins\1World-Console.ini`).
+- **Want All-Mods Logging? (`x3Console.dll` Auto-Interop):** Our built-in console is adapted from **Alexr03's** MIT-licensed `x3Console` specifically for 1World Studios mods. If you install standalone **[x3Console.dll](https://github.com/Alexr03/x3Console)** to log every third-party mod in your game, `1World-Dashboard` automatically detects it, pauses its built-in console with zero hotkey conflict, and forwards all ANSI-colored logs, commands (`reload`, `status`, `menu`, `update`), and action buttons directly into `x3Console` automatically.
+- **Disk Space Protection:** `plugins\1World-Dashboard.log` enforces an automatic **256 KB rolling cap**, trimming the oldest entries cleanly so log files never grow unbounded over time.
 
 ### The HUD Disappears When I Alt-Tab, Enter a Mod Shop, or Open the Phone
 - **This is intentional!** The dashboard automatically hides whenever the game window loses focus, during pause menus, maps, cutscenes/cinematics, **Auto Repair / Mod Shops**, Phone, weapon/radio wheels, in-vehicle NPC interaction prompts, and optional First-Person view (`Display -> Hide in First Person`). It reappears automatically as soon as you return to driving.
@@ -37,14 +45,16 @@
 1. Double-check the folder structure sits directly at:
    `plugins\1World-Themes\<YourPackFolder>\pack.json` *(not nested an extra folder deep, and not named `pack.json.txt`)*.
 2. Click **`Quick Menu -> System -> Appearance & Theme Packs -> Reload Theme Packs`** in-game.
-3. Open **`plugins\1World-Dashboard.log`** in Notepad and search for **`ThemeDLC`** — any JSON syntax error or missing PNG path is printed with its exact filename, line number, and column!
+3. Press **`F8`** in-game (or open **`plugins\1World-Dashboard.log`** in Notepad) and check **`ThemeDLC`** lines — any JSON syntax error or missing PNG path is printed with its exact filename, line number, column, and plain-English fix hint!
 
 ### Preserving Your Settings When Updating or Backing Up
-All player configuration lives neatly in four small `.ini` files inside your `plugins\` folder:
+All player configuration lives neatly in small `.ini` files inside your `plugins\` folder:
 - `1World-Dashboard.ini` — Core settings, `Profiles`, Menu Theme, Keybinds, and Immersion preferences.
 - `1World-Dashboard-Presets.ini` — Optional 18-class `Presets` layouts.
 - `1World-Dashboard-Garage.ini` — Per-owned-vehicle `My Garage` overrides.
+- `1World-Dashboard-Snapshots.ini` — 5 Full-Suite Saved Layout Snapshot Slots.
 - `1World-Dashboard-Odometer.ini` — Persistent per-vehicle odometer mileage.
+- `1World-Console.ini` — Independent Diagnostic Console hotkey, theme, height, font size, and opacity.
 
 Replacing only `1World-Dashboard.asi` keeps every single one of those files intact.
 
@@ -55,7 +65,7 @@ Replacing only `1World-Dashboard.asi` keeps every single one of those files inta
 Please open an issue on **[GitHub Issues](https://github.com/1World-Studios/1World-Dashboard/issues)** and include:
 1. Your runtime/runner and VISE/ViceHook version.
 2. Whether you are using Keyboard & Mouse or Controller (and any external M&K control mod).
-3. Your **`plugins\1World-Dashboard.log`** file — it contains safe diagnostic details with zero personal data.
+3. Your diagnostic log — simply press **`F8`** in-game and click **`Copy Errors`** or **`Copy Log`** (or attach **`plugins\1World-Dashboard.log`**); it contains safe diagnostic details with zero personal data.
 
 ---
 

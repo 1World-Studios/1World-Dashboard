@@ -1,4 +1,4 @@
-1World-Dashboard v4.2.1 — Credits & Acknowledgments
+1World-Dashboard v4.3.0 — Credits & Acknowledgments
 ===================================================
 
 CORE INSPIRATION & COASTLINE THEME CREDIT
@@ -58,6 +58,17 @@ license text are preserved in THIRD-PARTY-LICENSES.txt):
    (Default / Smart / Shortest / Legal modes, Wrong-Way Roads, Avoid Highways,
    and Better Side of Pin via GPS Slot 3), integrated into Quick NAV (PageUp)
    and all 15 GPS Nav Bar themes.
+
+8. Built-In 1World Shared Diagnostic Console — Adapted from Alexr03 (x3Console, MIT License)
+   Live in-game frosted-glass diagnostic console (F8) specifically tailored for
+   1World Studios mods, featuring character-by-character text highlighting,
+   1-click Copy Log / Copy Errors, shared multi-mod process bus, live commands
+   & actions, and Theme DLC support. Includes full optional x3console.h C-ABI
+   interoperability: if you want a full all-mods logging console across every
+   third-party mod, install Alexr03's standalone x3Console.dll
+   (https://github.com/Alexr03/x3Console) and 1World-Dashboard's built-in
+   console automatically pauses and forwards all logs, commands, and action
+   buttons straight into x3Console with zero user intervention.
 
 
 MOD PLATFORM & RUNTIME

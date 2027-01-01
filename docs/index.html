@@ -63,11 +63,9 @@
     padding: 26px 22px 68px;
   }
 
-  /* Shared 1World Studios Topbar */
+  /* Shared 1World Studios Topbar (Static — Never Floats Over Content) */
   .topbar {
-    position: sticky;
-    top: 14px;
-    z-index: 40;
+    position: relative;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -81,6 +79,19 @@
     border: 1px solid var(--border);
     border-radius: var(--radius-lg);
     box-shadow: var(--shadow);
+  }
+  .nav-toggle {
+    display: none;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 13px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: rgba(255, 255, 255, 0.06);
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
   }
   .brand {
     display: flex;
@@ -285,10 +296,35 @@
 
   .stats-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
     gap: 12px;
     padding-top: 18px;
     border-top: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  .page-jumps {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    flex-wrap: wrap;
+    margin-bottom: 18px;
+    font-size: 12.5px;
+    color: var(--text-muted);
+  }
+  .jump-pill {
+    padding: 5px 11px;
+    border-radius: var(--radius-pill);
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    color: var(--text-soft);
+    font-size: 12.5px;
+    font-weight: 600;
+    text-decoration: none !important;
+    transition: border-color 0.14s ease, color 0.14s ease, background 0.14s ease;
+  }
+  .jump-pill:hover {
+    color: #fff;
+    border-color: rgba(255, 140, 114, 0.5);
+    background: var(--coral-soft);
   }
   .stat-card {
     padding: 13px 15px;
@@ -359,7 +395,7 @@
   /* Cockpit Viewer */
   .shot-pair {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
     gap: 16px;
     margin-bottom: 16px;
   }
@@ -454,7 +490,7 @@
   /* Feature Explorer Grid */
   .feature-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
     gap: 14px;
   }
   .feat-box {
@@ -486,7 +522,7 @@
   /* Install / Docs Grid */
   .steps-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
     gap: 14px;
     margin-bottom: 18px;
   }
@@ -513,7 +549,7 @@
 
   .docs-row {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
     gap: 12px;
   }
   .doc-link-card {
@@ -537,7 +573,7 @@
   /* Credits & Footer */
   .credits-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
     gap: 14px;
     font-size: 13.4px;
     color: var(--text-soft);
@@ -615,13 +651,35 @@
     cursor: pointer;
   }
   .lb-btn:hover { background: rgba(255, 255, 255, 0.15); }
+
+  @media (max-width: 760px) {
+    .wrap { padding: 14px 14px 48px; }
+    .topbar { padding: 10px 14px; margin-bottom: 18px; }
+    .nav-toggle { display: inline-flex; }
+    .nav-links {
+      display: none;
+      width: 100%;
+      flex-direction: column;
+      align-items: stretch;
+      padding-top: 10px;
+      margin-top: 4px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .topbar.nav-open .nav-links { display: flex; }
+    .nav-links .btn { width: 100%; justify-content: flex-start; }
+    .glass-section { padding: 20px 16px; border-radius: 18px; }
+    .cta-row .btn { flex: 1 1 auto; }
+    .lightbox { padding: 12px; }
+    .lb-bar { flex-direction: column; align-items: stretch; }
+    .lb-nav { justify-content: flex-end; }
+  }
 </style>
 </head>
 <body>
 <div class="wrap">
 
   <!-- Shared 1World Studios Navigation Bar -->
-  <header class="topbar">
+  <header class="topbar" id="global-topbar">
     <a class="brand" href="https://1world-studios.github.io/">
       <div class="brand-mark">1W</div>
       <div>
@@ -629,16 +687,13 @@
         <span class="brand-sub">1World-Dashboard</span>
       </div>
     </a>
-    <nav class="nav-links">
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="global-nav">&#9776; Menu</button>
+    <nav class="nav-links" id="global-nav">
       <a class="btn" href="https://1world-studios.github.io/">Studio Home</a>
-      <a class="btn" href="https://1world-studios.github.io/mods/">Mod Suite</a>
-      <a class="btn btn-active" href="#top">1World-Dashboard</a>
-      <a class="btn btn-aqua" href="./builder/">HUD Builder</a>
+      <a class="btn btn-active" href="https://1world-studios.github.io/mods/">Mod Suite</a>
       <a class="btn" href="https://1world-studios.github.io/1World-Dashboard-DLC/">Theme Hub</a>
-      <a class="btn" href="#cockpits">Cockpits</a>
-      <a class="btn" href="#themes">Themes</a>
-      <a class="btn" href="#features">Features</a>
-      <a class="btn btn-primary" href="https://github.com/1World-Studios/1World-Dashboard/releases/latest" target="_blank" rel="noopener">Download <span id="nav-ver">v4.2.1</span></a>
+      <a class="btn" href="https://1world-studios.github.io/Pokemon-Protocol-Zero/">Protocol Zero</a>
+      <a class="btn" href="https://github.com/1World-Studios" target="_blank" rel="noopener">GitHub</a>
     </nav>
   </header>
 
@@ -649,7 +704,7 @@
     </div>
 
     <div class="hero-top-row">
-      <span class="badge badge-gold">Latest Release: <span id="hero-ver">v4.2.1</span></span>
+      <span class="badge badge-gold">Latest Release: <span id="hero-ver">v4.3.0</span></span>
       <span class="badge badge-aqua">Build 1.0.2.1 &middot; Windows x64 &middot; VISE / ViceHook</span>
     </div>
 
@@ -658,11 +713,11 @@
       A modular, drag-and-drop vehicle dashboard and optional driving immersion suite inside one lightweight DX12
       <code>.asi</code> plugin — zero FPS or Frame Gen stutter, native HDR10/scRGB support, full keyboard/mouse &amp;
       controller menus, <strong>15 structurally unique HUD themes</strong>, <strong>21 Frosted-Glass Menu Themes</strong>,
-      <strong>1-Click Curated Showcase</strong>, and an open <strong>Custom Theme Pack SDK</strong>.
+      <strong>1-Click Curated Showcase</strong>, a built-in <strong>Frosted-Glass Diagnostic Console (<code>F8</code>)</strong>, and an open <strong>Custom Theme Pack SDK</strong>.
     </p>
 
     <div class="cta-row">
-      <a class="btn btn-primary" href="https://github.com/1World-Studios/1World-Dashboard/releases/latest" target="_blank" rel="noopener">Download Latest on GitHub (<span id="cta-ver">v4.2.1</span>)</a>
+      <a class="btn btn-primary" href="https://github.com/1World-Studios/1World-Dashboard/releases/latest" target="_blank" rel="noopener">Download Latest on GitHub (<span id="cta-ver">v4.3.0</span>)</a>
       <a class="btn btn-aqua" href="./builder/">Launch Interactive HUD Builder</a>
       <a class="btn" href="https://1world-studios.github.io/1World-Dashboard-DLC/">Browse Community Theme Packs</a>
       <a class="btn" href="https://github.com/1World-Studios/1World-Dashboard/blob/main/CHANGELOG.md" target="_blank" rel="noopener">Full Changelog</a>
@@ -675,6 +730,16 @@
       <a class="mirror-link" href="https://gta6-mods.io/mods/1world-dashboard" target="_blank" rel="noopener">gta6-mods.io</a>
       <a class="mirror-link" href="https://gta6-mods.fr/en/world-dashboard-8-dedicated-vehicle-cockpits-15-themes-unlimited-theme-dlc-packs/" target="_blank" rel="noopener">gta6-mods.fr</a>
       <a class="mirror-link" href="https://gtaviki.com/mods/1212/1World-Dashboard" target="_blank" rel="noopener">gtaviki.com</a>
+    </div>
+
+    <div class="page-jumps" aria-label="Jump to section">
+      <span>On this page:</span>
+      <a class="jump-pill" href="#cockpits">8 Cockpits</a>
+      <a class="jump-pill" href="#themes">15 Themes &amp; UI</a>
+      <a class="jump-pill" href="#features">Features</a>
+      <a class="jump-pill" href="#install">Install &amp; Guides</a>
+      <a class="jump-pill" href="#credits">Credits</a>
+      <a class="jump-pill" href="#comments">Comments</a>
     </div>
 
     <div class="stats-grid">
@@ -831,7 +896,7 @@
         <strong>nilszh</strong> (Emergency Make Way) &middot;
         <strong>The Railroad Engineer authors</strong> (Trains) &middot;
         <strong>Matiasdelbulla</strong> (Autopilot) &middot;
-        <strong>Alexr03</strong> (Minimap Zoom &amp; Smart GPS).
+        <strong>Alexr03</strong> (x3GPS Minimap Zoom &amp; Smart GPS + x3Console Diagnostic Console architecture &amp; optional interop).
       </div>
     </div>
   </section>
@@ -1059,6 +1124,15 @@
         { kicker: "Zero Extra Binds", title: "Unified Emergency Code 2/3 & Make Way", text: "Cleanly integrates siren Code 2 (lights only) / Code 3 (lights + siren) with automatic Make Way traffic parting so civilian drivers pull over smoothly during pursuits." },
         { kicker: "8th Domain", title: "Driveable Railroad Engineer Trains", text: "Take control of freight and passenger locomotives with realistic weighty acceleration, reverser (R / X), emergency air-brake dump (Space / A), and automatic AI pull-away when you step out." }
       ]
+    },
+    console: {
+      label: "Diagnostic Console (F8)",
+      items: [
+        { kicker: "New in v4.3", title: "Frosted-Glass Shared Console (F8)", text: "Press F8 anytime for plain-English live logs, Theme DLC syntax fix hints, live commands (reload, status, menu, update), and Actions — with zero extra DLLs and 0% FPS overhead when closed." },
+        { kicker: "1-Click Copy", title: "Character Highlighting & Copy Errors", text: "Click and drag to highlight any lines character-by-character (Ctrl+C), or click Copy Errors / Copy Log / Save Snapshot (.txt) for effortless bug reports and Theme DLC debugging." },
+        { kicker: "Independent Style", title: "Dedicated Theme Pack & Layout Settings", text: "Choose any of the 6 Originals, 15 HUD Styles, or installed DLC Menu Themes independently from your PageDown menu, plus Height (20%–100%), Text Size, Opacity, and custom Toggle Key in 1World-Console.ini." },
+        { kicker: "Zero Conflicts", title: "Auto x3Console.dll Interop & 256 KB Cap", text: "Adapted from Alexr03's MIT-licensed x3Console for 1World mods. Installing standalone x3Console.dll automatically pauses ours and forwards all logs/commands seamlessly — while a 256 KB rolling cap keeps disk logs tidy." }
+      ]
     }
   };
 
@@ -1067,18 +1141,18 @@
       { n: 1, title: "Download Release Archive", text: "Grab the latest 1World-Dashboard-x.y.z.zip from GitHub Releases (or gta6-mods.io, gta6-mods.fr, or gtaviki.com) and extract it." },
       { n: 2, title: "Copy Into plugins\\", text: "Open the archive's plugins folder and copy both 1World-Dashboard.asi and 1World-Dashboard.ini into your VISE / ViceHook plugins directory (plugins\\ on native 0.9.x, or bin\\plugins\\ on legacy hosted installs)." },
       { n: 3, title: "Remove Competing Speedometers", text: "Disable or remove any other speedometer mod (including legacy 1World-SpeedHUD.asi) so dashboards do not overlap." },
-      { n: 4, title: "Launch & Press PageDown", text: "Hop into any vehicle and press PageDown for the Frosted-Glass Quick Menu (or PageUp for Multi-Stop Quick Nav). All Immersion features default to Off." }
+      { n: 4, title: "Launch & Press PageDown", text: "Hop into any vehicle and press PageDown for the Quick Menu, PageUp for Multi-Stop Quick Nav, or F8 for the Built-In Diagnostic Console. All Immersion features default to Off." }
     ],
     update: [
       { n: 1, title: "Drop-In .asi Replacement", text: "Replace only 1World-Dashboard.asi inside your plugins folder — no extra DLLs or AppData folders needed." },
-      { n: 2, title: "Keep Every .ini File", text: "Keep your existing 1World-Dashboard.ini, Presets.ini, Garage.ini, Odometer.ini, and Snapshots.ini — all layouts, presets, garage overrides, snapshots, keybinds, and odometers carry over." },
+      { n: 2, title: "Keep Every .ini File", text: "Keep your existing 1World-Dashboard.ini, Presets.ini, Garage.ini, Odometer.ini, Snapshots.ini, and 1World-Console.ini — every layout, preset, snapshot, keybind, console style, and odometer carries over." },
       { n: 3, title: "Theme Packs Stay Safe", text: "100% backwards compatible with all v3.0+ and v4.0+ Theme Packs in plugins\\1World-Themes\\ (and legacy plugins\\1World-Dashboard-Themes\\)." },
       { n: 4, title: "Built-In Update Checker", text: "The System tab checks GitHub once on launch (silent when offline) and lets you know whenever a hotfix or feature release drops." }
     ],
     troubleshoot: [
-      { n: 1, title: "Rebinding Keys & Pad Combos", text: "Open Menu -> System -> Controls & Keybinds to rebind hotkeys or 1–2 button controller combos live in-game (no .ini editing needed)." },
+      { n: 1, title: "Press F8 for Live Diagnostics", text: "Open the built-in 1World Diagnostic Console (F8) to see plain-English warnings, Theme DLC line/column error hints, and 1-click Copy Errors / Copy Log for fast bug reports." },
       { n: 2, title: "Third-Party M&K Mods", text: "1World-Dashboard never calls RegisterRawInputDevices, keeping third-party M&K mods (such as jf-pc-native-controls) 100% compatible. Toggle Block Controls in Menu off if an alternate runner conflicts." },
-      { n: 3, title: "Overlay Fallback Mode", text: "On VISE v0.9.8+, native in-process DX12 rendering runs automatically. Set InProcessOverlay=0 in 1World-Dashboard.ini only if running an older non-VISE host." },
+      { n: 3, title: "Standalone x3Console.dll Support", text: "Want a full all-mods console? Drop in Alexr03's standalone x3Console.dll and 1World-Dashboard automatically pauses its built-in console and forwards all logs & commands seamlessly." },
       { n: 4, title: "Overlapping Immersion Mods", text: "All Immersion features start Off. Disable any standalone autopilot, auto-indicator, GPS arrow, or minimap zoom mod before turning on our built-in versions." }
     ]
   };
@@ -1226,15 +1300,27 @@
   });
   selectInstall("fresh");
 
+  // Mobile Nav Drawer Toggle
+  const topbarEl = document.getElementById("global-topbar");
+  const navToggle = document.getElementById("nav-toggle");
+  if (topbarEl && navToggle) {
+    navToggle.addEventListener("click", () => {
+      const open = topbarEl.classList.toggle("nav-open");
+      navToggle.setAttribute("aria-expanded", String(open));
+      navToggle.innerHTML = open ? "&#10005; Close" : "&#9776; Menu";
+    });
+  }
+
   // Auto-sync live version badge straight from version.json on main
   fetch("https://raw.githubusercontent.com/1World-Studios/1World-Dashboard/main/version.json", { cache: "no-cache" })
     .then(r => r.ok ? r.json() : null)
     .then(v => {
       if (v && v.version) {
         const tag = "v" + String(v.version).replace(/^v/i, "");
-        document.getElementById("nav-ver").textContent = tag;
-        document.getElementById("hero-ver").textContent = tag;
-        document.getElementById("cta-ver").textContent = tag;
+        const heroVer = document.getElementById("hero-ver");
+        const ctaVer  = document.getElementById("cta-ver");
+        if (heroVer) heroVer.textContent = tag;
+        if (ctaVer)  ctaVer.textContent = tag;
       }
     })
     .catch(() => {});
