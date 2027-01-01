@@ -1,4 +1,4 @@
-1World-Dashboard v4.3.0 — Credits & Acknowledgments
+1World-Dashboard v4.3.1 — Credits & Acknowledgments
 ===================================================
 
 CORE INSPIRATION & COASTLINE THEME CREDIT
@@ -60,7 +60,7 @@ license text are preserved in THIRD-PARTY-LICENSES.txt):
    and all 15 GPS Nav Bar themes.
 
 8. Built-In 1World Shared Diagnostic Console — Adapted from Alexr03 (x3Console, MIT License)
-   Live in-game frosted-glass diagnostic console (F8) specifically tailored for
+   Live in-game frosted-glass diagnostic console (~ / Tilde) specifically tailored for
    1World Studios mods, featuring character-by-character text highlighting,
    1-click Copy Log / Copy Errors, shared multi-mod process bus, live commands
    & actions, and Theme DLC support. Includes full optional x3console.h C-ABI

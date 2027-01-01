@@ -1,3 +1,10 @@
+### v4.3.1 - Hotfix (Default Diagnostic Console Hotkey Moved to `~` / Tilde)
+- **Changed Default Console Hotkey From `F8` to `~` (`Tilde` / `VK_OEM_3`):**
+  - Eliminates a default keybind conflict with the host runtime's built-in `F8` Vehicle Camera Auto-Center toggle (which could toggle camera centering when closing the console via `F8`). Still 100% live-rebindable in **`Settings ▾ -> Toggle Key`** inside the console.
+  - **Automatic One-Time Migration (`KeySchema=2` in `1World-Console.ini`):** Existing `v4.3.0` installs still on default `ToggleKey=F8` migrate automatically to `ToggleKey=Tilde` once on launch; any custom hotkey you set afterward (including rebinding back to `F8` if desired) is always preserved.
+- **Hardened Console Toggle-Key Close Grace:**
+  - Extended both `LowLevelKeyProc` and the post-close input capture grace window to guard the configured console toggle key alongside `Esc`, ensuring holding or tapping the toggle key to close never leaks key repeats or releases into the game.
+
 ### v4.3.0 - Built-In 1World Diagnostic Console, Human-Readable Logging & Rolling 256 KB Log Cap
 - **Built-In Frosted-Glass 1World Shared Diagnostic Console (`F8`, Zero Extra DLLs, Zero Overhead When Closed):**
   - Drop-down translucent frosted-glass diagnostic console rendered natively in-process on VISE DX12 (`0%` CPU/GPU overhead when closed, event-driven redraws only when logs or controls change).
