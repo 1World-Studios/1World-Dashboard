@@ -2,7 +2,7 @@
 <img src="https://r2.fivemanage.com/uSbXJlxcL8eE5iDGXa7RQ/1world_dashboard_v4_banner.jpg" alt="1World-Dashboard v4.0 — Immersion &amp; Glass UI Overhaul" width="100%" />
 </p>
 
-<h1 align="center">1World-Dashboard <code>v4.3.1</code></h1>
+<h1 align="center">1World-Dashboard <code>v4.3.2</code></h1>
 
 <p align="center">
 <strong>Every vehicle deserves its own cockpit. Built for immersion, styled in frosted glass, and customizable down to every gauge.</strong><br />
@@ -48,7 +48,7 @@ Keep things ultra-minimal with a single clean speedometer in ten seconds, or go 
 | **Built-In Diagnostic Console (`~`)** | Translucent frosted-glass drop-down console (`0%` overhead when closed) with plain-English logs, character-by-character highlighting, 1-click **`Copy Log`** / **`Copy Errors`**, live commands, independent Theme Pack & Theme picker, **256 KB rolling log cap**, and automatic standalone **`x3Console.dll`** pass-through. |
 
 > [!TIP]
-> **New in `v4.3.1` (Built-In 1World Diagnostic Console & Better Error Reporting):** Press **`~` (Tilde)** *(live-rebindable; moved off `F8` in `v4.3.1` to avoid host camera auto-center conflicts)* anytime in-game to open the frosted-glass **1World Diagnostic Console** for plain-English status logs, live Theme DLC error hints, character-by-character text highlighting, 1-click **`Copy Errors`** / **`Copy Log`**, live commands (`reload`, `status`, `menu`, `update`), and its own independent Theme Pack / Theme / Height / Font / Opacity settings (`1World-Console.ini`). Adapted from **Alexr03's** MIT-licensed `x3Console` specifically for 1World mods — and if you install standalone `x3Console.dll` for full all-mods logging, ours automatically pauses and integrates seamlessly with zero setup! Also adds an automatic **256 KB rolling log cap** on `1World-Dashboard.log`. Read the full [`CHANGELOG.md`](CHANGELOG.md).
+> **New in `v4.3.2` (Pause Game While Editing + Built-In 1World Diagnostic Console):** Toggle **`Pause Game While Editing`** right below the Master HUD switch on both **`Profiles`** and **`Presets`** tabs (`Off` by default) to freeze the in-game clock and slow the world to a near-stop (`0.01x`) while editing inside the Quick Menu (`PageDown`) or `128x72` Layout Editor so time, traffic, and incoming calls/texts wait while you customize. Plus press **`~` (Tilde)** *(live-rebindable)* anytime in-game to open the frosted-glass **1World Diagnostic Console** for plain-English status logs, live Theme DLC error hints, character-by-character text highlighting, 1-click **`Copy Errors`** / **`Copy Log`**, live commands (`reload`, `status`, `menu`, `update`), and its own independent Theme Pack / Theme / Height / Font / Opacity settings (`1World-Console.ini`). Adapted from **Alexr03's** MIT-licensed `x3Console` specifically for 1World mods — and if you install standalone `x3Console.dll` for full all-mods logging, ours automatically pauses and integrates seamlessly with zero setup! Also adds an automatic **256 KB rolling log cap** on `1World-Dashboard.log`. Read the full [`CHANGELOG.md`](CHANGELOG.md).
 
 ---
 

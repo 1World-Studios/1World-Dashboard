@@ -1,3 +1,9 @@
+### v4.3.2 - Hotfix (`Pause Game While Editing` Toggle)
+- **Added `Pause Game While Editing` Toggle (`Off` by Default, `PauseInMenu=0/1` in `1World-Dashboard.ini`):**
+  - Placed right below **`Dashboard Enabled (Master HUD)`** at the top of both **`Profiles`** and **`Presets`** tabs for instant one-click access without digging into submenus.
+  - When enabled, opening the **Quick Menu (`PageDown`)** or **`128x72` Layout Editor** immediately freezes the in-game clock (`CLOCK::PAUSE_CLOCK(true)`) and slows the background world simulation to `0.01x` speed (`MISC::SET_TIME_SCALE(0.01f)` — safely avoiding build `1.0.2.1`'s `0.0` time-scale lock trap while keeping ViceHook's script loop and controller combos 100% responsive) so in-game time, traffic, and incoming phone calls/texts wait while you customize dashboards.
+  - **Safe & Respectful Resume:** Automatically restores `1.0x` simulation speed and resumes the clock the moment you close the menu, toggle the option Off, or unload the mod — while checking `CLOCK::_IS_CLOCK_PAUSED()` first so closing our menu never unfreezes a clock already paused by another mod. Leaves `PageUp` Quick Nav and the `~` Diagnostic Console unpaused so live gameplay tools stay unaffected.
+
 ### v4.3.1 - Hotfix (Default Diagnostic Console Hotkey Moved to `~` / Tilde)
 - **Changed Default Console Hotkey From `F8` to `~` (`Tilde` / `VK_OEM_3`):**
   - Eliminates a default keybind conflict with the host runtime's built-in `F8` Vehicle Camera Auto-Center toggle (which could toggle camera centering when closing the console via `F8`). Still 100% live-rebindable in **`Settings ▾ -> Toggle Key`** inside the console.
